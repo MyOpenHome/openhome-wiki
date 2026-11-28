@@ -1,27 +1,27 @@
 ```markdown
 ---
-title: current-sprint
+title: Roadmap Current Sprint
 entity_type: roadmap
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
 ### what-it-is
-This page outlines the current sprint within the roadmap, detailing features and milestones that are in progress or have been shipped.
+This document outlines the current sprint for the roadmap, detailing what is being worked on, what has been shipped, and upcoming milestones.
 
 ### status
-The status of this sprint is currently unspecified.
+stub
 
 ### why-it-matters
-Understanding the current sprint is crucial for stakeholders to track progress, set expectations, and align resources effectively for upcoming features or milestones.
+Understanding the current sprint is essential for stakeholders to track progress, anticipate releases, and align expectations regarding milestones and feature developments.
 
 ### eta
-No rough timeline is available at this time.
+No specific timeline information is available at this time.
 
-### connects-to
+## connects-to
 [[roadmap]]
-[[features]]
-[[milestones]]
+[[sprint planning]]
+[[feature releases]]
 
-<!-- synthesized: 2026-11-27T19:42:29Z --> 
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

@@ -1,27 +1,28 @@
 ```markdown
 ---
-title: builders/bradymck
-entity_type: builder
+title: bradymck
+entity_type: builders
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
 ### who-they-are
-Brady McK is a community builder known for engaging in various projects within the developer ecosystem.
+Brady McK is an active community builder recognized for contributions within the devkit holder community. He focuses on enabling developers and enhancing community interaction through various initiatives.
 
 ### what-they-built
-Details regarding specific abilities or integrations that Brady McK has shipped are currently unavailable.
+Details on specific abilities or integrations that Brady has shipped are not available at this time.
 
 ### grant-status
 none
 
 ### how-to-reach
-Information on how to reach Brady McK via Discord, GitHub, or X is not provided.
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
 ## connects-to
 [[builders]]
-[[community builders]]
-[[developer ecosystem]]
-
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+[[devkit]]
+[[community]]
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

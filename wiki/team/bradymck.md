@@ -3,21 +3,24 @@
 title: Brady McK
 entity_type: team
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
 ### who-they-are
-Brady McK serves as a member of the OpenHome team, holding an unspecified role. Background information is currently unavailable.
+Role at OpenHome: TBD  
+Background: TBD  
 
 ### what-they-own
-Information regarding the specific areas of the platform that Brady McK leads or owns is not currently documented.
+Areas of the platform they lead: TBD  
 
 ### how-to-reach
-Preferred contact methods for reaching Brady McK have not been provided.
+Discord handle: TBD  
+X/Twitter: TBD  
+Preferred contact: TBD  
 
 ## connects-to
-[[team/jesse]]
-[[team/shannon]]
+[[team/jesse]]  
+[[team/shannon]]  
 
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

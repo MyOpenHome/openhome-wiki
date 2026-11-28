@@ -1,19 +1,19 @@
 ```markdown
 ---
 title: Grant Program
-entity_type: concepts/
+entity_type: concepts
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
 ### definition
-A grant program is a funding initiative designed to provide financial resources to individuals, organizations, or projects that align with specific goals or objectives set forth by the grantor.
+A grant program is a funding initiative that provides financial support to individuals, organizations, or projects that align with specific goals or purposes, often related to innovation, research, or community development.
 
 ### why-it-matters
-Grant programs are crucial to OpenHome as they facilitate innovation, support community initiatives, and enable the development of features or services that enhance the platform's utility. They create opportunities for collaboration and help to accelerate the growth of projects that benefit the ecosystem.
+In the context of OpenHome, grant programs are significant as they can fuel growth, encourage collaboration, and support innovative projects that enhance the platform's ecosystem. They can also facilitate the development of new features or initiatives that resonate with community needs and goals.
 
 ### how-it-manifests
-The concept of a grant program within OpenHome may manifest through formalized funding mechanisms that offer financial assistance for developers, researchers, and community builders. These programs can take various forms, such as grants for specific projects, scholarships for educational initiatives, or sponsorship for community events.
+While specific implementations of grant programs within OpenHome are not detailed, it is expected that such programs could appear as funding opportunities for developers, researchers, or community organizers looking to contribute to the OpenHome ecosystem. This could include monetary grants, resources, or support for projects and initiatives that align with the platform's vision.
 
 ### connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +23,5 @@ The concept of a grant program within OpenHome may manifest through formalized f
 [[concepts/dead-mans-switch]]
 [[concepts/spatial-intelligence]]
 
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

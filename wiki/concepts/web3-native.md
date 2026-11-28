@@ -1,21 +1,21 @@
 ```markdown
 ---
 title: Web3 Native
-entity_type: concepts
+entity_type: concepts/
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
-### definition
-Web3 native refers to applications, protocols, and services built on decentralized technologies such as blockchain, aligning with the principles of Web3, which emphasize user ownership, privacy, and decentralization.
+## definition
+Web3 native refers to an approach and ecosystem that supports decentralized applications (dApps) built on blockchain technology. It emphasizes user ownership, transparency, and community governance, creating a system where users have more control over their data and interactions.
 
-### why-it-matters
-The web3 native paradigm is essential for OpenHome as it enables a user-centric approach to digital interactions. This approach empowers users with control over their data, enhances privacy, and fosters an ecosystem where users can participate in governance and development directly. It aligns with OpenHome's goal of creating an inclusive and participatory digital environment.
+## why-it-matters
+Web3 native principles align with the OpenHome philosophy by promoting user empowerment and privacy. These principles are essential for fostering a trusted environment where user relationships and transactions are decentralized and secure, ensuring that the platform adheres to modern digital rights.
 
-### how-it-manifests
-In the OpenHome platform, web3 native concepts can manifest through decentralized identity management, where users maintain control over their personal information. Additionally, features that incorporate smart contracts for automating interactions and decentralized applications (dApps) that enhance user engagement are significant aspects of this paradigm. By adopting these technologies, OpenHome aims to create a more resilient and user-centric platform.
+## how-it-manifests
+While the specific manifestations of Web3 native concepts within OpenHome are not detailed, they likely include features such as decentralized identity systems, token-based economies, and community-driven governance models. These features would enable users to engage in secure interactions, contribute to the platform's development, and maintain control over their personal data.
 
-### connects-to
+## connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ In the OpenHome platform, web3 native concepts can manifest through decentralize
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

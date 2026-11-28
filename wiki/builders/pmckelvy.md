@@ -3,27 +3,24 @@
 title: pmckelvy
 entity_type: builders/
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
-### who-they-are
-pmckelvy is a member of the active community builders, known for their contributions as a devkit holder focused on developing and integrating new functionalities within the community.
+## who-they-are
+pmckelvy is an active community builder and a devkit holder, involved in developing innovative solutions within the community.
 
-### what-they-built
-Detailed information about specific abilities or integrations shipped by pmckelvy is currently unavailable.
+## what-they-built
+Details regarding specific shipped abilities or integrations by pmckelvy are currently unavailable.
 
-### grant-status
+## grant-status
 none
 
-### how-to-reach
-Discord handle: Not provided  
-GitHub: Not provided  
-X: Not provided  
+## how-to-reach
+Discord handle: Unknown  
+GitHub: Unknown  
+X: Unknown
 
 ## connects-to
-[[abilities]]  
-[[community builders]]  
-[[devkit]]  
-
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+[[wikilinks]]
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

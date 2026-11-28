@@ -1,20 +1,21 @@
-```yaml
+```markdown
+---
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-11-27
-```
+last_updated: 2026-11-28
+---
 
-## definition
-Spatial intelligence refers to the ability to visualize and manipulate objects in a given space, and to understand the relationships between objects in a three-dimensional environment. It encompasses skills such as navigation, spatial reasoning, and the ability to conceptualize spatial configurations.
+### definition
+Spatial intelligence refers to the ability to visualize and manipulate spatial relationships in one’s mind. It encompasses skills related to perceiving, integrating, and interpreting visual information from the environment, allowing individuals to navigate and interact with physical spaces effectively.
 
-## why-it-matters
-Spatial intelligence is crucial for enhancing user experiences in OpenHome. It allows users to better understand and interact with their surroundings and the digital interfaces they encounter. By leveraging spatial intelligence, OpenHome can create more intuitive and engaging environments, optimized for user needs.
+### why-it-matters
+In the context of OpenHome, spatial intelligence is crucial because it enables users to understand and utilize their environments in ways that enhance their interaction with technology. This capability can lead to more intuitive user experiences and facilitate the design of applications that leverage spatial data and layout for functionality.
 
-## how-it-manifests
-In the OpenHome platform, spatial intelligence may manifest through features such as augmented reality (AR) interfaces, interactive spatial mapping, and personalized environments that adapt based on a user’s spatial interactions. These functionalities enrich the platform by offering immersive experiences that align with user preferences and behaviors.
+### how-it-manifests
+While specific applications of spatial intelligence within the OpenHome platform are not detailed, potential manifestations could include features that enhance navigation, augmented reality experiences, or tools that assist users in configuring and managing their environments. This could be integrated into user interfaces that require spatial reasoning.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -22,5 +23,5 @@ In the OpenHome platform, spatial intelligence may manifest through features suc
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

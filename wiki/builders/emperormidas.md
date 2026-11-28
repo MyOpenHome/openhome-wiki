@@ -1,28 +1,28 @@
 ```markdown
 ---
-title: builders/emperormidas
-entity_type: builder
+title: Emperormidas
+entity_type: builders
 status: stub
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 ---
 
 ### who-they-are
-Emperormidas is an active community builder who holds a devkit and is involved in shipping various abilities within the ecosystem.
+Emperormidas is an active member of the builders community, focusing on developing and enhancing capabilities on the platform. They are involved with the devkit and aim to provide valuable contributions to the ecosystem.
 
 ### what-they-built
-Details on specific abilities or integrations built by emperormidas are currently unavailable.
+Currently, there are no specific details available on the abilities or integrations that Emperormidas has shipped.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord handle: Unknown
-- GitHub: Unknown
-- X: Unknown
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-[[Abilities]]
-[[Integrations]]
-
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+[[builders]]
+[[devkit]]
+[[community builders]]
+<!-- synthesized: 2026-11-28T18:33:41Z -->
 ```

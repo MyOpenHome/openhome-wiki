@@ -1,23 +1,27 @@
-```yaml
-title: shoompa
+```markdown
+---
+title: Shoompa
 entity_type: builders
 status: stub
-last_updated: 2026-11-27
-```
+last_updated: 2026-11-28
+---
 
-# who-they-are
-shoompa is an active community builder and a holder of the devkit, contributing to the ongoing development of integration capabilities within the community.
+### who-they-are
+Shoompa is an active community builder within the developer ecosystem, focusing on creating and enhancing user-driven projects. They are known for their involvement in building new capabilities that leverage developer tools and integrations.
 
-# what-they-built
-Details on specific abilities or integrations built by shoompa are currently not available.
+### what-they-built
+Details on the specific abilities or integrations that Shoompa has shipped are currently unavailable. More information may become available as their projects progress.
 
-# grant-status
-none
+### grant-status
+unknown
 
-# how-to-reach
-Details on how to reach shoompa are currently not available.
+### how-to-reach
+Currently, Shoompa's contact information through platforms like Discord, GitHub, or X is not accessible.
 
 ## connects-to
-[[builders]]
+[[abilities]]
+[[community_builders]]
+[[developer_tools]]
 
-<!-- synthesized: 2026-11-27T19:42:29Z -->
+<!-- synthesized: 2026-11-28T18:33:41Z -->
+```
