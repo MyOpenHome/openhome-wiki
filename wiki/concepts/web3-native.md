@@ -1,21 +1,21 @@
 ```markdown
 ---
-title: Web3 Native
-entity_type: concepts/
+title: web3-native
+entity_type: concepts
 status: stub
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
-## definition
-Web3 native refers to an approach and ecosystem that supports decentralized applications (dApps) built on blockchain technology. It emphasizes user ownership, transparency, and community governance, creating a system where users have more control over their data and interactions.
+### definition
+Web3-native refers to platforms, applications, or services that operate on a decentralized web infrastructure, leveraging blockchain technology and decentralized protocols. This approach emphasizes user ownership, privacy, and interoperability.
 
-## why-it-matters
-Web3 native principles align with the OpenHome philosophy by promoting user empowerment and privacy. These principles are essential for fostering a trusted environment where user relationships and transactions are decentralized and secure, ensuring that the platform adheres to modern digital rights.
+### why-it-matters
+Web3-native concepts are relevant to OpenHome as they reflect a significant shift towards user-centric models of ownership and data management. This aligns with OpenHome's vision of harnessing decentralized technologies to enhance user control and participation.
 
-## how-it-manifests
-While the specific manifestations of Web3 native concepts within OpenHome are not detailed, they likely include features such as decentralized identity systems, token-based economies, and community-driven governance models. These features would enable users to engage in secure interactions, contribute to the platform's development, and maintain control over their personal data.
+### how-it-manifests
+In OpenHome, web3-native principles may manifest through functionalities that allow users to manage their own data, interact directly with decentralized applications (dApps), and utilize smart contracts for various purposes, promoting transparency and user empowerment.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ While the specific manifestations of Web3 native concepts within OpenHome are no
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-11-28T18:33:41Z -->
+<!-- synthesized: 2026-11-29T18:55:35Z -->
 ```

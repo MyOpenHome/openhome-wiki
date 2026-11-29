@@ -1,24 +1,24 @@
 ```markdown
 ---
-title: Brian Childers
-entity_type: guides/
+title: brianchilders
+entity_type: guides
 status: stub
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 ### who-they-are
-Brian Childers is a recognized power user within the community, contributing significantly to onboarding resources and guides.
+Brian Childers is a noted power user recognized within the community for his contributions to onboarding new members. His extensive experience and knowledge make him a valuable resource for those seeking guidance.
 
 ### what-they-help-with
-Brian specializes in providing assistance and insights related to commonly used hardware and APIs, aimed at helping new users navigate various technical challenges.
+Brian specializes in diverse areas relevant to community engagement and support, assisting users with various tools, resources, and strategies to enhance their participation and effectiveness.
 
 ### how-to-reach
-You can reach Brian on Discord via his handle.
+You can connect with Brian on Discord. His handle is not provided but can typically be found in community forums or directories.
 
 ## connects-to
 [[guides]]
-[[community]]
-[[onboarding]]
+[[community support]]
+[[onboarding resources]]
 
-<!-- synthesized: 2026-11-28T18:33:41Z -->
+<!-- synthesized: 2026-11-29T18:55:35Z -->
 ```

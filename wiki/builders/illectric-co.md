@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: Illectric Co.
+title: illectric-co
 entity_type: builders
 status: stub
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
-## who-they-are
-Illectric Co. is an active community builder within the Homie ecosystem, focused on developing innovative abilities and integrations that enhance user experiences.
+### who-they-are
+Illectric-co is a community of builders focused on developing and shipping abilities within the ecosystem. They are known for their innovative approach and involvement in various projects.
 
-## what-they-built
-Specific shipped abilities or integrations have not been documented yet.
+### what-they-built
+Information about specific shipped abilities or integrations from illectric-co is currently not available.
 
-## grant-status
-none
+### grant-status
+stub
 
-## how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X (Twitter): Not specified
+### how-to-reach
+Currently, contact information for illectric-co, such as Discord handle, GitHub, or X, is not provided.
 
 ## connects-to
-[[builders]]
-[[Homie]]
-[[abilities]]
-<!-- synthesized: 2026-11-28T18:33:41Z -->
+[[Abilities]]
+[[Community Builders]]
+[[Innovative Projects]]
+
+<!-- synthesized: 2026-11-29T18:55:35Z -->
 ```

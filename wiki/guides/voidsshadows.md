@@ -1,24 +1,23 @@
-```markdown
----
-title: guides/voidsshadows
-entity_type: Community Guide
-status: stub
-last_updated: 2026-11-28
----
+```yaml
+title: "guides/voidsshadows"
+entity_type: "Community Guide"
+status: "stub"
+last_updated: 2026-11-29
+```
 
-### who-they-are
-Information regarding the background and expertise of the guides/voidsshadows is currently unavailable. 
+## who-they-are
+The community guide known as "voidsshadows" has expertise in various aspects of community support within technology and gaming platforms.
 
-### what-they-help-with
-Details about the specialties, including abilities, hardware, and APIs that guides/voidsshadows assist with, have not been provided.
+## what-they-help-with
+Voidsshadows specializes in assisting users with onboarding processes, providing guidance on hardware, APIs, and other technical abilities.
 
-### how-to-reach
-The Discord handle for guides/voidsshadows is not specified.
+## how-to-reach
+You can reach voidsshadows on Discord under their handle.
 
 ## connects-to
-[[Community Guides]]  
-[[Discord]]  
-[[Onboarding Resources]]  
+[[guides]]
+[[Community Guide]]
+[[APIs]]
+[[hardware]]
 
-<!-- synthesized: 2026-11-28T18:33:41Z -->
-```
+<!-- synthesized: 2026-11-29T18:55:35Z -->

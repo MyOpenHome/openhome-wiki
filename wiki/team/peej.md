@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Peej
+title: Team Peej
 entity_type: team
 status: stub
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 ### who-they-are
-Peej is a core team member at OpenHome, holding the role of Admin. Details about their background and experience are currently unavailable.
+Peej is a member of the OpenHome team with a role that has not been specified in the available data.
 
 ### what-they-own
-Peej is responsible for leading specific areas of the OpenHome platform, but further information on these areas has not been provided.
+The specific areas of the OpenHome platform that Peej leads are not detailed in the available data.
 
 ### how-to-reach
-Their preferred contact methods have not been specified.
+Preferred contact information for Peej has not been provided in the available data.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-11-28T18:33:41Z -->
+<!-- synthesized: 2026-11-29T18:55:35Z -->
 ```

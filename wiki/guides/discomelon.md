@@ -3,22 +3,21 @@
 title: guides/discomelon
 entity_type: Community Guide
 status: stub
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 ### who-they-are
-Discomelon is a community guide with expertise in onboarding users within the community. Their background includes extensive experience in user support and community engagement.
+Discomelon is a community guide recognized for providing support and assistance within the Discord community. Their background and expertise in navigating various Discord functionalities contribute to their role as a helpful power user.
 
 ### what-they-help-with
-Discomelon specializes in helping new users navigate the community, providing assistance with understanding various tools, functionality, and best practices. They are knowledgeable in hardware and user interfaces related to the community's resources.
+Discomelon specializes in onboarding new members to Discord by offering guidance on using various features of the platform. This includes navigating server settings, using bots, managing permissions, and understanding community guidelines.
 
 ### how-to-reach
-Discord handle: Not provided.
+You can connect with Discomelon on Discord, though their specific handle is not provided.
 
 ## connects-to
 [[guides]]
-[[community-support]]
-[[user-onboarding]]
-
-<!-- synthesized: 2026-11-28T18:33:41Z -->
+[[community-guides]]
+[[discord-help]]
+<!-- synthesized: 2026-11-29T18:55:35Z -->
 ```

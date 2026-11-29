@@ -1,26 +1,28 @@
-```yaml
-title: Mathieub
+```markdown
+---
+title: builders/mathieub
 entity_type: builders
 status: stub
-last_updated: 2026-11-28
-```
+last_updated: 2026-11-29
+---
 
-## who-they-are
-Mathieub is an active member of the community focused on building innovative solutions and integrations within the ecosystem. As a devkit holder, Mathieub is involved in shipping various abilities that enhance user experience.
+### who-they-are
+Mathieu B. is a community builder known for engaging in various projects within the [Homie](https://homie.org/) ecosystem. He is actively developing innovative solutions aimed at enhancing the user experience in the community.
 
-## what-they-built
-Specific details about the abilities or integrations that Mathieub has shipped are currently unavailable.
+### what-they-built
+Information regarding specific abilities or integrations Mathieu B. has shipped is currently unavailable.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+### how-to-reach
+- Discord handle: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[builders]]
-[[abilities]]
-
-<!-- synthesized: 2026-11-28T18:33:41Z -->
+[[Abilities]]
+[[Integrations]]
+[[Homie Community]]
+<!-- synthesized: 2026-11-29T18:55:35Z -->
+```
