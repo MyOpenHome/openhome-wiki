@@ -3,21 +3,24 @@
 title: Doogriss
 entity_type: team
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-Role at OpenHome: Information not available. Background: Information not available.
+Role at OpenHome: Unknown  
+Background: Unknown  
 
 ### what-they-own
-Areas of the platform they lead: Information not available.
+Areas of the platform they lead: Unknown  
 
 ### how-to-reach
-Contact details: Information not available.
+Discord handle: Unknown  
+X/Twitter: Unknown  
+Preferred contact: Unknown  
 
 ## connects-to
-[[team/jesse]]
-[[team/shannon]]
+[[team/jesse]]  
+[[team/shannon]]  
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

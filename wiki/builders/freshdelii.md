@@ -3,23 +3,28 @@
 title: builders/freshdelii
 entity_type: builders
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-Freshdelii is a project focused on building innovative solutions within a community-driven framework. The team behind Freshdelii comprises passionate developers and creators utilizing their skills to enhance user experiences.
+Freshdelii is a community builder known for their active involvement in the development ecosystem. They focus on integrating various tools and enhancing user experiences through innovative solutions.
 
 ### what-they-built
-Currently, there is no specific information available about the abilities or integrations that Freshdelii has shipped.
+Details on specific abilities or integrations built by Freshdelii are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-Currently, there are no available contact details for reaching out to Freshdelii.
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-There are no known connections available at this time.
+[[abilities]]
+[[community]]
+[[integration]]
+[[tools]]
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

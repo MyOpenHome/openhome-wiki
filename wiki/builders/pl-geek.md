@@ -3,25 +3,23 @@
 title: builders/pl-geek
 entity_type: builders
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-pl-geek is an active community builder focused on developing tools and integrations for the platform. Their background includes experience in software development and community engagement.
+Information about the background and what they are building is currently unavailable.
 
 ### what-they-built
-Currently, there is no detailed information available regarding specific abilities or integrations that pl-geek has shipped.
+Details regarding any shipped abilities or integrations are not provided.
 
 ### grant-status
-none
+No information on grant status is currently available.
 
 ### how-to-reach
-There are no specific contact details available for pl-geek such as Discord handle, GitHub, or X.
+Contact details are not currently available.
 
 ## connects-to
-[[wikilink1]]  
-[[wikilink2]]  
-[[wikilink3]]  
+There are no related abilities available at this time.
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

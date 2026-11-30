@@ -1,24 +1,25 @@
 ```markdown
 ---
-title: bradymck
-entity_type: builders
-status: stub
-last_updated: 2026-11-29
+title: "builders/bradymck"
+entity_type: "community builder"
+status: "stub"
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-Brady McK is an active member of the community, contributing to the development of various projects. Details on his background and the specific focus of his current initiatives are not available.
+bradymck is a participant in the community of developers and builders, focusing on projects related to the devkit. Specific details about their background and what they are currently building are not available.
 
 ### what-they-built
-Information on specific abilities or integrations that Brady McK has shipped is currently lacking. No details on completed projects or contributions have been sourced.
+There is currently no information available regarding the abilities or integrations that bradymck has shipped.
 
 ### grant-status
-No information is provided regarding any grant applications or funding received.
+Unknown
 
 ### how-to-reach
-No contact details such as Discord handle, GitHub, or X have been sourced.
+There is no information available regarding bradymck's contact details, including their Discord handle, GitHub profile, or presence on X.
 
 ## connects-to
-[[builders]]
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+There are no known connections to specific abilities at this time.
+
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

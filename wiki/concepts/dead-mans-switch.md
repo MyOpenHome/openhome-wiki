@@ -1,21 +1,21 @@
 ```markdown
 ---
-title: concepts/dead-mans-switch
+title: Dead Man's Switch
 entity_type: concepts
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
-## definition
-A dead man's switch is a safety mechanism that automatically triggers an action if a user becomes incapacitated or fails to respond within a specified timeframe. It ensures that certain processes continue or cease under particular conditions, effectively preventing unintended outcomes in the absence of user interaction.
+### definition
+A dead man's switch is a safety mechanism that automatically triggers an action if the operator becomes unresponsive or incapacitated. It ensures that certain processes or controls cease to function or switch to a safe state in the absence of direct engagement by the user.
 
-## why-it-matters
-In the context of OpenHome, a dead man's switch can enhance user security and control over data and personal interactions. It reinforces trust in the platform by allowing users to define safety measures that activate when they are unable to manage their accounts or data actively.
+### why-it-matters
+In the context of OpenHome, a dead man's switch is crucial for ensuring user safety and data integrity. It helps prevent unwanted actions or access to sensitive information if a user fails to interact with the system within a defined timeframe, thus enhancing trust in the platform.
 
-## how-it-manifests
-This concept may manifest in user account settings, allowing users to configure options that will take effect in scenarios such as inactivity or a lack of response. For example, if a user does not log in for an extended period, their account could be automatically secured or data could be shared with trusted contacts based on predefined rules.
+### how-it-manifests
+This concept can manifest in various forms within the OpenHome platform, such as in automation features that require user confirmation to proceed with critical processes. For instance, if an automated home management system does not receive input from the user for a specified duration, it might revert to a safe mode or disable certain functions until the user resumes engagement.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ This concept may manifest in user account settings, allowing users to configure 
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

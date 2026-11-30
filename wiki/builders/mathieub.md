@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: builders/mathieub
+title: Builders/mathieub
 entity_type: builders
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-Mathieu B. is a community builder known for engaging in various projects within the [Homie](https://homie.org/) ecosystem. He is actively developing innovative solutions aimed at enhancing the user experience in the community.
+Mathieub is a community builder involved in developing capabilities within the Homie ecosystem. They hold a developer kit and are actively engaged in enhancing community resources.
 
 ### what-they-built
-Information regarding specific abilities or integrations Mathieu B. has shipped is currently unavailable.
+Information on specific abilities or integrations that Mathieub has shipped is currently not available.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord handle: Not provided
-- GitHub: Not provided
-- X: Not provided
+- Discord: Mathieub's handle is not provided.
+- GitHub: Not provided.
+- X: Not provided.
 
 ## connects-to
-[[Abilities]]
-[[Integrations]]
-[[Homie Community]]
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+No links to related abilities are available.
+
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

@@ -3,21 +3,21 @@
 title: Brady McK
 entity_type: team
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-Brady McK is a member of the OpenHome team, holding a significant role but specific details about their background are not available.
+Brady McK serves as a Server Admin at OpenHome. Background details about Brady's professional experience and role within the organization are currently limited.
 
 ### what-they-own
-Brady leads various areas of the OpenHome platform, though concrete details on ownership are currently unspecified.
+Brady is responsible for overseeing specific areas of the OpenHome platform, although precise details regarding these areas are not provided.
 
 ### how-to-reach
-Contact information for Brady McK is not provided, thus details on their Discord handle or any social media presence are unknown.
+Currently, there is no information available regarding Brady's Discord handle or preferred contact methods.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

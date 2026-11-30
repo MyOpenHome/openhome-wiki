@@ -1,28 +1,25 @@
 ```markdown
 ---
-title: Platform Marketplace
+title: platform/marketplace
 entity_type: platform
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### what-it-is
-The platform marketplace is a digital venue within the OpenHome ecosystem where users can browse, purchase, and manage various digital products and services, such as applications, content, and integrations tailored to enhance their OpenHome experience.
+The platform marketplace is a digital space where users can discover, purchase, and interact with various applications and services designed to enhance their experience within the OpenHome ecosystem.
 
 ### how-it-works
-The marketplace operates as an online storefront, allowing users to search for offerings that complement their OpenHome setup. Through a user-friendly interface, users can explore categories, read descriptions, and see user reviews before making purchases. The marketplace also enables developers to submit their own applications and services for approval and distribution, fostering innovation within the OpenHome community.
+The marketplace operates as an integrated component of the OpenHome platform, allowing users to browse a variety of offerings, including third-party applications, plugins, and enhancements. Users can filter and search for specific functionalities that fit their needs, and once found, they can easily make purchases or install applications directly from the marketplace interface. The marketplace also provides a rating and review system, helping users make informed decisions based on community feedback.
 
 ### current-status
 stub
 
-## connects-to
-- [[platform/openhome]]
-- [[platform/speakers]]
-- [[platform/abilities]]
-- [[platform/dashboard]]
-- [[platform/voice-ai]]
-- [[platform/local-link]]
-- [[platform/live-editor]]
+### connects-to
+[[platform/openhome]]  
+[[platform/abilities]]  
+[[platform/dashboard]]  
+[[platform/live-editor]]  
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->  
 ```

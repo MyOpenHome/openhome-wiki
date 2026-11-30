@@ -1,23 +1,22 @@
 ```markdown
 ---
-title: Team Zain
+title: Zain
 entity_type: team
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-Zain holds the role of Server Admin at OpenHome. Background details are currently unavailable.
+Role at OpenHome and background information for Zain are currently unavailable.
 
 ### what-they-own
-Zain leads various areas of the OpenHome platform, though specific ownership details are not provided.
+Areas of the platform that Zain leads are currently unavailable.
 
 ### how-to-reach
-Zain's preferred contact methods and social media handles are currently unknown.
+Contact information including Discord handle and social media presence for Zain are currently unavailable.
 
 ## connects-to
-[[team/jesse]]
-[[team/shannon]]
+[[team/jesse]], [[team/shannon]]
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

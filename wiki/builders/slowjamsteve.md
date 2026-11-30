@@ -3,24 +3,24 @@
 title: SlowJamSteve
 entity_type: builders/
 status: stub
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 ### who-they-are
-SlowJamSteve is a community builder actively engaged in developing abilities within the homie user roles framework. Their background and specific projects they are focused on are not detailed in the available information.
+SlowJamSteve is a community builder involved in developing tools and integrations for the ecosystem. Further details about their background and specific projects are not available at this time.
 
 ### what-they-built
-There is no information regarding specific abilities or integrations that SlowJamSteve has shipped at this time.
+Current information regarding the specific abilities or integrations that SlowJamSteve has shipped is not provided.
 
 ### grant-status
-No grant status information is available for SlowJamSteve.
+none
 
 ### how-to-reach
-Details on how to contact SlowJamSteve are currently unknown. 
+Information on how to reach SlowJamSteve, including Discord handle, GitHub, or X account, is currently unavailable.
 
 ## connects-to
-[[abilities]]
-[[homie roles]]
-
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+[[builders]]
+[[devkit]]
+[[community]]
+<!-- synthesized: 2026-11-30T23:46:16Z -->
 ```

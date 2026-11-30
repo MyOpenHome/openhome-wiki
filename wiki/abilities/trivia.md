@@ -1,28 +1,30 @@
-```yaml
-title: Trivia
+```markdown
+---
+title: Trivia Ability
 entity_type: abilities
-status: stub
-last_updated: 2026-11-29
-```
+status: live
+last_updated: 2026-11-30
+---
 
-## what-it-does
-The Trivia ability presents users with various trivia questions across multiple categories, allowing for interactive learning and entertainment.
+### what-it-does
+The Trivia Ability engages users with interesting and fun trivia questions across various categories. Users can test their knowledge, learn new facts, and compete in a friendly manner.
 
-## how-to-build
-To build this ability, developers can utilize trivia question APIs to fetch questions and implement a user interface that supports answering queries and providing instant feedback. Consider using libraries for interactive elements to enhance user engagement.
+### how-to-build
+Building the Trivia Ability involves creating a question database, implementing a random question selector, and setting up user interaction pathways for answers and scoring.
 
-## category
+### category
 entertainment
 
-## built-by
-[[users/trivia-builder]]
+### built-by
+[[User/DeveloperName]]
 
-## status
-stub
+### status
+live
 
-## connects-to
-[[abilities/aquaprime]]
-[[abilities/deadman-fm]]
+### connects-to
 [[abilities/news-brief]]
+[[abilities/deadman-fm]]
+[[abilities/aquaprime]]
 
-<!-- synthesized: 2026-11-29T18:55:35Z -->
+<!-- synthesized: 2026-11-30T23:46:16Z -->
+```
