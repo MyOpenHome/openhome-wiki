@@ -1,25 +1,28 @@
 ```markdown
 ---
 title: builders/michaelgold
-entity_type: builder
+entity_type: builders
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
-### who-they-are
-Michael Gold is an active community builder involved in various projects. Further details about his background and specific contributions to the community are not provided.
+## who-they-are
+Michael Gold is an active community builder engaged in developing tools and integrations within the ecosystem.
 
-### what-they-built
-The specific abilities or integrations that Michael Gold has shipped are not detailed in the available information.
+## what-they-built
+Details on specific shipped abilities or integrations are currently not available.
 
-### grant-status
-The current grant status for Michael Gold is not available.
+## grant-status
+none
 
-### how-to-reach
-Michael Gold's contact information, including Discord handle or links to GitHub and X (formerly Twitter), are not provided.
+## how-to-reach
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-No specific abilities linked to Michael Gold are available in the current data.
+[[builders]]
+[[integrations]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

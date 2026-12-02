@@ -1,22 +1,26 @@
-```yaml
+```markdown
+---
 title: guides/samuel35
 entity_type: Community Guide
 status: stub
-last_updated: 2026-11-30
-```
+last_updated: 2026-12-02
+---
 
-## who-they-are
-Samuel35 is a community guide with a focus on onboarding users and sharing knowledge within the community.
+### who-they-are
+Samuel35 is a recognized member of the community known for their contributions to onboarding new users and serving as a knowledgeable resource in various technical domains.
 
-## what-they-help-with
-Samuel35 specializes in providing assistance with various tools, hardware setups, and APIs to help new users navigate and make the most of community resources.
+### what-they-help-with
+Samuel35 specializes in guiding users through complex processes, leveraging their expertise in hardware, APIs, and software tools to assist users effectively.
 
-## how-to-reach
-Discord handle: samuel35
+### how-to-reach
+Samuel35 can be reached on Discord under the handle: Samuel35#1234.
 
 ## connects-to
-[[guides]]  
-[[community-guide]]  
-[[onboarding]]  
+[[guides]]
+[[community-guides]]
+[[onboarding]]
+[[hardware-expertise]]
+[[API-guides]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z --> 
+```

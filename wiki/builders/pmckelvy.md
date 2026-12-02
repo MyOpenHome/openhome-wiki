@@ -1,27 +1,25 @@
 ```markdown
 ---
-title: pmckelvy
+title: builders/pmckelvy
 entity_type: builders
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-pmckelvy is an active community builder known for their contributions within the developer ecosystem and for holding devkit shipping abilities.
+Information about pmckelvy's background and what they are building is currently unavailable.
 
 ### what-they-built
-Details about what pmckelvy has specifically built or shipped are currently unavailable.
+There are no specific details regarding shipped abilities or integrations attributed to pmckelvy at this time.
 
 ### grant-status
-none
+The grant status for pmckelvy is currently unknown.
 
 ### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified
+Contact information for pmckelvy is not available.
 
 ## connects-to
-[[wikilinks]]
+No connections to related abilities or integrations have been identified.
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

@@ -1,27 +1,26 @@
 ```markdown
 ---
-title: builders/jagatfx
-entity_type: builder
+title: jagatfx
+entity_type: builders
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-Jagatfx is a community builder engaged in creating tools and integrations within the blockchain space. They are part of the Homie network and hold a Developer Kit, contributing to the development of new functionalities and enhancements.
+Jagatfx is an active member within the community of builders focused on creating capabilities and integrations in the blockchain space.
 
 ### what-they-built
-Information about specific abilities or integrations shipped by Jagatfx is currently unavailable.
+Currently, there is no detailed record of specific abilities or integrations that jagatfx has shipped. Information on their contributions is limited.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: [link]
-- GitHub: [link]
-- X: [link]
+No contact information available.
 
 ## connects-to
-[[abilities]] 
+[[builders]]
+[[blockchain integrations]] 
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

@@ -1,28 +1,29 @@
 ```markdown
 ---
-title: jkoppel
-entity_type: builders/
+title: Builders JKoppel
+entity_type: builders
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-jkoppel is an active community builder in the realm of development kits, focusing on enhancing user roles and capabilities within the community.
+JKoppel is an active member of the builder community, focusing on developing innovative solutions and integrations within the ecosystem. 
 
 ### what-they-built
-Details on specific shipping abilities or integrations by jkoppel are not available at this time.
+Details on specific abilities or integrations shipped by JKoppel are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+Discord handle: Unknown  
+GitHub: Unknown  
+X: Unknown  
 
 ## connects-to
 [[builders]]
-[[community builders]]
-[[devkit holders]]
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+[[devkit]]
+[[community]]
+
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

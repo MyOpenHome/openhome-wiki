@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Kaeden
+title: team/kaeden
 entity_type: team
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-Role at OpenHome and background information about Kaeden is currently unavailable.
+Kaeden is a member of the OpenHome team, holding a role that contributes to the development and management of the platform.
 
 ### what-they-own
-Areas of the platform Kaeden leads are not specified.
+The specific areas of the OpenHome platform that Kaeden leads have not been detailed in the available data.
 
 ### how-to-reach
-Contact details for Kaeden have not been provided.
+Contact information for Kaeden is not provided in the existing data.
 
-## connects-to
-[[team/jesse]]  
+### connects-to
+[[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

@@ -1,25 +1,29 @@
 ```markdown
 ---
-title: "builders/bradymck"
-entity_type: "community builder"
-status: "stub"
-last_updated: 2026-11-30
+title: bradymck
+entity_type: builders
+status: stub
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-bradymck is a participant in the community of developers and builders, focusing on projects related to the devkit. Specific details about their background and what they are currently building are not available.
+bradymck is a community builder associated with the Homie + User roles, focusing on the development and implementation of capabilities within the ecosystem of devkit holders.
 
 ### what-they-built
-There is currently no information available regarding the abilities or integrations that bradymck has shipped.
+There are currently no specific abilities or integrations publicly attributed to bradymck based on available data.
 
 ### grant-status
-Unknown
+none
 
 ### how-to-reach
-There is no information available regarding bradymck's contact details, including their Discord handle, GitHub profile, or presence on X.
+- Discord handle: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-There are no known connections to specific abilities at this time.
+[[abilities]]
+[[community builders]]
+[[devkit holders]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

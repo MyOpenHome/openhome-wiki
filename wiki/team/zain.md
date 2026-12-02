@@ -3,20 +3,21 @@
 title: Zain
 entity_type: team
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-Role at OpenHome and background information for Zain are currently unavailable.
+Zain is a member of the OpenHome team with an unspecified role. Further background information is not available.
 
 ### what-they-own
-Areas of the platform that Zain leads are currently unavailable.
+Currently, there are no specific areas of the platform that Zain is reported to lead.
 
 ### how-to-reach
-Contact information including Discord handle and social media presence for Zain are currently unavailable.
+Contact information for Zain is not available at this time.
 
 ## connects-to
-[[team/jesse]], [[team/shannon]]
+[[team/jesse]]
+[[team/shannon]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

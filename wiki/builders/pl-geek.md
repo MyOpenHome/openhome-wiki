@@ -1,25 +1,26 @@
 ```markdown
 ---
 title: builders/pl-geek
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-Information about the background and what they are building is currently unavailable.
+pl-geek is part of an active community of builders focusing on shipping innovative integrations and abilities utilizing their expertise in development kits.
 
 ### what-they-built
-Details regarding any shipped abilities or integrations are not provided.
+Currently, there is no specific information available regarding the abilities or integrations that pl-geek has shipped.
 
 ### grant-status
-No information on grant status is currently available.
+none
 
 ### how-to-reach
-Contact details are not currently available.
+Information on how to contact pl-geek is not available at this time.
 
 ## connects-to
-There are no related abilities available at this time.
+[[abilities]]
+[[integrations]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

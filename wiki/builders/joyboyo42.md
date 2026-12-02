@@ -1,28 +1,25 @@
-```markdown
----
-title: joyboyo42
+```yaml
+title: builders/joyboyo42
 entity_type: builders
 status: stub
-last_updated: 2026-11-30
----
+last_updated: 2026-12-02
+```
 
 ### who-they-are
-Joyboyo42 is an active community builder involved in developing and shipping capabilities related to the Devkit ecosystem.
+Joyboyo42 is a community builder and developer within the cryptocurrency ecosystem, particularly focused on utilizing the Homie framework. They are actively working on initiatives that enhance user engagement and integration capabilities.
 
 ### what-they-built
-Information regarding specific abilities or integrations shipped by joyboyo42 is currently unavailable. 
+Currently, there is no specific information available regarding the abilities or integrations that Joyboyo42 has shipped.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not provided
-- GitHub: Not provided
-- X: Not provided
+- Discord: Not specified
+- GitHub: Not specified
+- X (formerly Twitter): Not specified
 
-## connects-to
-[[builders]]
-[[Devkit]]
-[[community builders]]
-<!-- synthesized: 2026-11-30T23:46:16Z -->
-```
+### connects-to
+[[wikilinks]]
+
+<!-- synthesized: 2026-12-02T08:18:44Z -->

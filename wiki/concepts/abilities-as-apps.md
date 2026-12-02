@@ -3,17 +3,17 @@
 title: concepts/abilities-as-apps
 entity_type: concepts
 status: live
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
-## definition
-Abilities-as-apps is a concept that frames various functionalities and capabilities within a platform as individual applications. This approach allows users and developers to treat specific abilities—such as voice recognition, home automation, or data access—as standalone modules or apps that can be integrated into larger systems.
+### definition
+Abilities-as-apps is a concept in OpenHome that refers to the modularization of functionalities into discrete applications, allowing users to enable or enhance specific capabilities within their environment.
 
-## why-it-matters
-This concept is significant to OpenHome because it emphasizes modularity and customization. By integrating abilities as apps, users can tailor their experience and deploy specific features according to their needs. This approach not only enhances user engagement but also fosters innovation, as developers can create and share unique applications without disrupting the core platform.
+### why-it-matters
+This approach is significant for OpenHome as it fosters customization and flexibility. Users can select and integrate various abilities based on their personal preferences and specific needs, thus promoting a more user-centric experience.
 
-## how-it-manifests
-In the OpenHome platform, abilities-as-apps appear in the way users interact with various features. Each ability can be activated or deactivated as needed, allowing for a personalized home environment. For example, home automation features might be treated as separate apps, providing users with the flexibility to customize their control over devices.
+### how-it-manifests
+In the OpenHome platform, abilities-as-apps are visible as distinct applications that can be added or removed at will. This modular system not only facilitates user control over their environment but also streamlines updates and maintenance, as individual abilities can be modified without impacting others.
 
 ## connects-to
 [[concepts/voice-first]]
@@ -23,5 +23,5 @@ In the OpenHome platform, abilities-as-apps appear in the way users interact wit
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

@@ -1,25 +1,25 @@
-```markdown
----
-title: Voice-First
-entity_type: concepts/
+```yaml
+title: concepts/voice-first
+entity_type: concepts
 status: stub
-last_updated: 2026-11-30
----
+last_updated: 2026-12-02
+```
 
-### definition
-Voice-first refers to a design approach where voice interactions are prioritized as the primary method for users to interact with technology, often through voice assistants or voice-controlled applications.
+## definition
+Voice-first refers to a design and interaction paradigm where voice is the primary input and output method for users interacting with technology. This concept emphasizes the use of voice recognition and natural language processing to enable seamless communication between users and devices.
 
-### why-it-matters
-Voice-first technology enhances user experience by providing a more natural and intuitive way for individuals to engage with devices and applications. This is particularly relevant to OpenHome as it fosters seamless communication and interaction between users and the platform, making it accessible to a broader audience.
+## why-it-matters
+Voice-first is relevant to OpenHome as it aligns with the platform's goal of creating intuitive, accessible, and user-friendly experiences. By prioritizing voice as a principal mode of interaction, OpenHome can cater to a broader audience, including those with disabilities and users seeking hands-free convenience.
 
-### how-it-manifests
-In the OpenHome platform, voice-first capabilities may be implemented in various features, allowing users to execute commands, retrieve information, and manage tasks through spoken language. This can enhance usability for members who may be less comfortable with traditional interfaces.
+## how-it-manifests
+In OpenHome, the voice-first concept manifests through features that allow users to control various applications and services via voice commands. This includes integration with smart assistants and voice-enabled devices, streamlining access to information and services without reliance on traditional input methods.
 
-### connects-to
+## connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
+[[concepts/dead-mans-switch]]
 [[concepts/spatial-intelligence]]
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
-```
+<!-- synthesized: 2026-12-02T08:18:44Z -->

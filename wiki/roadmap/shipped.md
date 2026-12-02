@@ -1,25 +1,27 @@
 ```markdown
 ---
-title: Roadmap / Shipped
+title: roadmap/shipped
 entity_type: roadmap
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
-### what-it-is
-This page outlines the features or milestones that are part of the roadmap, specifically focusing on those that have been shipped.
+## what-it-is
+Details about features or milestones that have been shipped.
 
-### status
-stub
+## status
+Shipped features or milestones that have been released.
 
-### why-it-matters
-Understanding the features and milestones that have been shipped helps users and stakeholders track the development progress and improvements made within the platform.
+## why-it-matters
+Understanding shipped features or milestones is crucial as they indicate progress in development and functionality enhancements.
 
-### eta
-No specific timelines are available at this time.
+## eta
+Rough timelines for specific features are not available at this time.
 
 ## connects-to
-[[roadmap]], [[features]], [[milestones]]
-
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+[[roadmap/planned]]
+[[roadmap/in-progress]]
+[[roadmap/cancelled]]
+[[roadmap]]
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```

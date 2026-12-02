@@ -1,27 +1,25 @@
-```markdown
----
-title: builders/xtremegamer007
-entity_type: builders
+```yaml
+title: xtremegamer007
+entity_type: builders/
 status: stub
-last_updated: 2026-11-30
----
+last_updated: 2026-12-02
+```
 
-### who-they-are
-XtremeGamer007 is an active community builder within the gaming ecosystem, focusing on enhancing user interaction and gaming experiences.
+## who-they-are
+Xtremegamer007 is a developer in the active community of builders. They hold a devkit and are engaged in building integrations and abilities for the community.
 
-### what-they-built
-Details regarding specific shipped abilities or integrations are currently unavailable.
+## what-they-built
+Details about specific abilities or integrations that Xtremegamer007 has shipped are not available at this time.
 
-### grant-status
-none
+## grant-status
+None
 
-### how-to-reach
-- Discord: Not provided
-- GitHub: Not provided
-- X: Not provided
+## how-to-reach
+- Discord handle: Unknown
+- GitHub: Unknown
+- X: Unknown
 
 ## connects-to
-[[abilities]] 
+[[abilities]]
 
-<!-- synthesized: 2026-11-30T23:46:16Z -->
-```
+<!-- synthesized: 2026-12-02T08:18:44Z -->

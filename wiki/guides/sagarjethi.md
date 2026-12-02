@@ -1,25 +1,23 @@
 ```markdown
 ---
 title: Sagarjethi
-entity_type: guides/
+entity_type: guides
 status: stub
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 ---
 
 ### who-they-are
-Sagarjethi is a community guide known for their expertise in various technical subjects. 
+Sagarjethi is a community guide with background and expertise in providing assistance to users in various topics relevant to the community.
 
 ### what-they-help-with
-They specialize in assisting others with onboarding processes, understanding APIs, and leveraging hardware capabilities.
+Sagarjethi specializes in onboarding new users, offering guidance in navigating community resources effectively.
 
 ### how-to-reach
-Discord handle: Not specified.
+Connect with Sagarjethi on Discord for assistance and inquiries.
 
 ## connects-to
-[[community guides]]
-[[onboarding]]
-[[APIs]]
-[[hardware assistance]]
-
-<!-- synthesized: 2026-11-30T23:46:16Z -->
+[[Community Guides]]
+[[Onboarding]]
+[[User Assistance]]
+<!-- synthesized: 2026-12-02T08:18:44Z -->
 ```
