@@ -2,26 +2,21 @@
 ---
 title: concepts/abilities-as-apps
 entity_type: concepts
-status: live
-last_updated: 2026-12-02
+status: stub
+last_updated: 2026-12-03
 ---
 
 ### definition
-Abilities-as-apps is a concept in OpenHome that refers to the modularization of functionalities into discrete applications, allowing users to enable or enhance specific capabilities within their environment.
+Abilities-as-apps refers to the concept of enabling functional capabilities or skills to be delivered and experienced as discrete applications within a platform. This model allows users to access specific functionalities without the need for extensive integration or development.
 
 ### why-it-matters
-This approach is significant for OpenHome as it fosters customization and flexibility. Users can select and integrate various abilities based on their personal preferences and specific needs, thus promoting a more user-centric experience.
+This concept is crucial to OpenHome as it promotes modularity and flexibility. By treating abilities as standalone applications, users can mix and match functionalities to tailor their experiences, fostering innovation and customization across the platform.
 
 ### how-it-manifests
-In the OpenHome platform, abilities-as-apps are visible as distinct applications that can be added or removed at will. This modular system not only facilitates user control over their environment but also streamlines updates and maintenance, as individual abilities can be modified without impacting others.
+In OpenHome, abilities-as-apps appear as individual applications or modules that users can interact with. This could include everything from voice commands to automated tasks, allowing users to easily access and deploy various functionalities according to their needs.
 
-## connects-to
-[[concepts/voice-first]]
-[[concepts/local-first]]
-[[concepts/web3-native]]
-[[concepts/dead-mans-switch]]
-[[concepts/spatial-intelligence]]
-[[concepts/grant-program]]
+### connects-to
+[[concepts/voice-first]], [[concepts/local-first]], [[concepts/web3-native]], [[concepts/dead-mans-switch]], [[concepts/spatial-intelligence]], [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-02T08:18:44Z -->
+<!-- synthesized: 2026-12-03T12:58:22Z -->
 ```

@@ -1,25 +1,30 @@
 ```markdown
 ---
-title: Shoompa
-entity_type: builders
-status: stub
-last_updated: 2026-12-02
+title: "builders/shoompa"
+entity_type: "builder"
+status: "stub"
+last_updated: 2026-12-03
 ---
 
 ### who-they-are
-Shoompa is an active community builder involved in developing capabilities within the platform. Specific focus and background details about the individual or group are currently unavailable.
+Shoompa is a community builder focused on developing tools and integrations within their ecosystem. They are active participants in the Homie community and hold devkit assets that enable them to enhance the capabilities of the platform.
 
 ### what-they-built
-Information on the specific abilities or integrations that Shoompa has shipped is not currently available.
+Information about specific abilities or integrations shipped by Shoompa is currently unavailable.
 
 ### grant-status
-Unknown at this time.
+none
 
 ### how-to-reach
-No contact information is available for reaching Shoompa through Discord, GitHub, or other platforms.
+Discord handle: Not specified  
+GitHub: Not specified  
+X (formerly Twitter): Not specified  
 
 ## connects-to
-[[wikilinks]]
+[[builders]]
+[[community]]
+[[devkit]]
+[[integrations]]
 
-<!-- synthesized: 2026-12-02T08:18:44Z -->
+<!-- synthesized: 2026-12-03T12:58:22Z -->
 ```

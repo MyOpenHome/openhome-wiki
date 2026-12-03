@@ -1,23 +1,24 @@
 ```markdown
 ---
-title: "Voidsshadows Community Guide"
-entity_type: "guides/"
-status: "stub"
-last_updated: 2026-12-02
+title: voidsshadows
+entity_type: guides/
+status: stub
+last_updated: 2026-12-03
 ---
 
 ### who-they-are
-Information about the individual or group known as Voidsshadows is currently unavailable. 
+Information about the background and expertise of voidsshadows is currently unavailable.
 
 ### what-they-help-with
-The specific specialties or areas of expertise for Voidsshadows have not been detailed. 
+Specific specialties or areas of assistance provided by voidsshadows are not documented.
 
 ### how-to-reach
-Contact information for reaching Voidsshadows is also not provided.
+No contact information, such as a Discord handle, is provided for reaching voidsshadows.
 
 ## connects-to
-[[guides]]
-[[community-guides]]
+[[guides/]]
 [[Discord]]
-<!-- synthesized: 2026-12-02T08:18:44Z -->
+[[Community Guides]]
+
+<!-- synthesized: 2026-12-03T12:58:22Z -->
 ```

@@ -1,23 +1,26 @@
 ```markdown
 ---
-title: Zain
+title: Team Zain
 entity_type: team
 status: stub
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 ### who-they-are
-Zain is a member of the OpenHome team with an unspecified role. Further background information is not available.
+Role at OpenHome: Not specified.  
+Background: Not specified.
 
 ### what-they-own
-Currently, there are no specific areas of the platform that Zain is reported to lead.
+Areas of the platform they lead: Not specified.
 
 ### how-to-reach
-Contact information for Zain is not available at this time.
+Discord handle: Not specified.  
+X/Twitter: Not specified.  
+Preferred contact: Not specified.
 
 ## connects-to
-[[team/jesse]]
+[[team/jesse]]  
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-02T08:18:44Z -->
+<!-- synthesized: 2026-12-03T12:58:22Z -->
 ```
