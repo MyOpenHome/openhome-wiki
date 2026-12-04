@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Kaeden
+title: Team Kaeden
 entity_type: team
 status: stub
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 ### who-they-are
-Kaeden is a member of the OpenHome team holding a role that contributes to the overall mission of the platform. Further details on specific background and qualifications are currently unavailable.
+Kaeden is a core member of the OpenHome team, serving in an administrative role. 
 
 ### what-they-own
-Kaeden leads areas within the OpenHome platform, although specific details about the projects or responsibilities cannot be provided at this time.
+Kaeden is responsible for various aspects of the OpenHome platform, although specific areas of oversight are currently unspecified.
 
 ### how-to-reach
-Preferred contact methods and social media handles for Kaeden have not been disclosed.
+Contact Kaeden through Discord, although the specific handle is not available.
 
-## connects-to
-- [[team/jesse]]
-- [[team/shannon]]
+### connects-to
+[[team/jesse]]  
+[[team/shannon]]
 
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

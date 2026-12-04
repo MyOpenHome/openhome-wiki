@@ -1,26 +1,29 @@
-```yaml
+```markdown
+---
 title: jkoppel
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-03
-```
+last_updated: 2026-12-04
+---
 
 ### who-they-are
-jkoppel is a community builder involved in initiatives related to the Homie ecosystem, utilizing their expertise and resources to foster development and collaboration among users and developers.
+JKoppel is a community builder involved in the development and enhancement of blockchain technologies and integrations.
 
 ### what-they-built
-No specific details are available regarding abilities or integrations that jkoppel has shipped.
+Currently, there are no available details on the specific abilities or integrations that JKoppel has shipped.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
-## connects-to
-[[builders]]  
-[[Homie ecosystem]]
+### connects-to
+[[builders]]
+[[community builders]]
+[[blockchain integrations]]
 
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
+```

@@ -1,27 +1,26 @@
 ```markdown
 ---
-title: Web3 Native
-entity_type: concepts
-status: stub
-last_updated: 2026-12-03
+title: "web3-native"
+entity_type: "concepts/"
+status: "stub"
+last_updated: 2026-12-04
 ---
 
 ### definition
-Web3 native refers to applications and platforms that are built using decentralized technologies, particularly those enabled by blockchain. These solutions prioritize user sovereignty, transparency, and interoperability through decentralized protocols.
+Web3-native refers to applications and platforms built on decentralized technologies that leverage blockchain and other distributed systems. This approach enables greater user control, data ownership, and interoperable services, fostering a more accessible and equitable internet.
 
 ### why-it-matters
-In the context of OpenHome, being web3 native is essential because it aligns with the principles of decentralization and user empowerment. It allows users to have more control over their data and interactions, fostering a trustless environment where participants can engage without relying on centralized intermediaries.
+In the context of OpenHome, the web3-native concept is crucial as it aligns with the platform's mission to empower users through decentralized and user-centric technology. By integrating web3 principles, OpenHome can enhance user trust, increase transparency, and facilitate more direct interactions between users without relying on traditional intermediaries.
 
 ### how-it-manifests
-The concept of being web3 native may appear in OpenHome through the use of decentralized identities, cryptocurrencies, and blockchain-based transactions that enable users to manage their assets and interactions directly. This manifests as features that emphasize privacy, ownership, and collective governance.
+Within the OpenHome platform, web3-native principles may be integrated in features such as decentralized identity management, smart contracts for governance or transactional processes, and user-owned data storage solutions. These functions help ensure that users have more control over their digital experiences and can securely manage their personal information.
 
 ### connects-to
-[[concepts/abilities-as-apps]]  
-[[concepts/voice-first]]  
-[[concepts/local-first]]  
-[[concepts/dead-mans-switch]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]  
+[[concepts/abilities-as-apps]]
+[[concepts/local-first]]
+[[concepts/dead-mans-switch]]
+[[concepts/spatial-intelligence]]
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

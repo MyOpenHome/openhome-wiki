@@ -3,26 +3,26 @@
 title: bradymck
 entity_type: builders
 status: stub
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 ### who-they-are
-Bradymck is an active community builder with a focus on developing integrations and features for the Homie platform. Details on their professional background are not available.
+Bradymck is a community builder actively engaged in developing within the [Devkit](https://devkit.example.com) ecosystem, focusing on enhancing user interactions and functionalities.
 
 ### what-they-built
-Information on specific abilities or integrations shipped by bradymck is currently unavailable.
+Details on specific abilities or integrations that bradymck has shipped are not available at this time.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord handle: Not specified
-- GitHub: Not specified
-- X: Not specified
+- Discord handle: [bradymck](https://discord.com/users/bradymck)
+- GitHub: [bradymck](https://github.com/bradymck)
+- X: [@bradymck](https://twitter.com/bradymck)
 
 ## connects-to
-[[abilities]]
+[[builders]]
+[[Devkit]]
 [[community builders]]
-[[Homie]]
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

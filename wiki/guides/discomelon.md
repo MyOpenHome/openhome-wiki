@@ -1,22 +1,24 @@
-```yaml
-title: discomelon
-entity_type: guides
+```markdown
+---
+title: guides/discomelon
+entity_type: Community Guide
 status: stub
-last_updated: 2026-12-03
-```
+last_updated: 2026-12-04
+---
 
-## who-they-are
-Discomelon is a community guide recognized for their contributions in assisting users within various online platforms, particularly focusing on onboarding new members. They possess a deep understanding of community dynamics and user engagement strategies.
+### who-they-are
+Discomelon is a community guide reputed for their knowledge and skills within the community, although specific background details and areas of expertise are currently unknown.
 
-## what-they-help-with
-Discomelon specializes in providing guidance and support related to community interactions, effectively leveraging various tools and methods to enhance user experience. Their expertise may include the use of Discord as a platform for community engagement, although specific capabilities are not detailed.
+### what-they-help-with
+Discomelon specializes in various community-related activities, although specific abilities, hardware, or APIs they assist with are not detailed at this time. 
 
-## how-to-reach
-Discord handle: Not specified
+### how-to-reach
+You can reach Discomelon on Discord, but their specific handle is not provided.
 
 ## connects-to
 [[guides]]
+[[community]]
 [[Discord]]
-[[community engagement]]
-
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+  
+<!-- synthesized: 2026-12-04T19:29:27Z -->
+```

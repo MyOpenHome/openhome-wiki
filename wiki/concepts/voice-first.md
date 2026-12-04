@@ -1,25 +1,27 @@
-```yaml
+```markdown
+---
 title: Voice-First
 entity_type: concepts
 status: stub
-last_updated: 2026-12-03
+last_updated: 2026-12-04
+---
+
+### definition
+Voice-First is an approach that prioritizes voice interaction as the primary mode of user engagement with technology, emphasizing spoken commands over traditional inputs like keyboards and touchscreens.
+
+### why-it-matters
+Voice-First is significant to OpenHome as it aligns with the growing trend toward natural user interfaces, making technology more accessible and intuitive. It allows users to engage with devices and applications in a way that feels more organic and human-like, potentially enhancing user satisfaction and engagement.
+
+### how-it-manifests
+Within the OpenHome platform, Voice-First can manifest in various ways, including voice-activated commands for home automation, integration with voice assistants, and features that enable users to navigate applications through speech rather than manual inputs.
+
+### connects-to
+[[concepts/abilities-as-apps]]
+[[concepts/local-first]]
+[[concepts/web3-native]]
+[[concepts/dead-mans-switch]]
+[[concepts/spatial-intelligence]]
+[[concepts/grant-program]]
+
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```
-
-## definition
-Voice-first refers to a design approach that prioritizes voice interactions as the primary method for users to communicate with technology. This concept encompasses the use of voice recognition, natural language processing, and speech synthesis to facilitate seamless interactions.
-
-## why-it-matters
-Voice-first is significant for OpenHome as it aligns with the growing trend of enabling more natural and intuitive user experiences. By prioritizing voice interactions, OpenHome can enhance accessibility, streamline user engagement, and transform the way users interact with applications and services.
-
-## how-it-manifests
-While specific implementations within OpenHome are not detailed in the source material, the voice-first concept typically manifests in features like voice-activated commands, conversational interfaces, and integration with smart speakers or voice assistants. These features would allow users to control their environment and access information hands-free.
-
-## connects-to
-[[concepts/abilities-as-apps]]  
-[[concepts/local-first]]  
-[[concepts/web3-native]]  
-[[concepts/dead-mans-switch]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]  
-
-<!-- synthesized: 2026-12-03T12:58:22Z -->

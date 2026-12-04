@@ -1,24 +1,24 @@
 ```markdown
 ---
 title: guides/franci
-entity_type: Community Guide
+entity_type: Community Guides
 status: stub
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 ### who-they-are
-Franci is a community member with a background in user support and onboarding. They possess expertise in guiding new users through various processes and tools within the community.
+Franci is a community guide recognized for their contributions to helping onboard new users. Background details and specific expertise are currently unspecified.
 
 ### what-they-help-with
-Franci specializes in providing assistance with community-related inquiries, helping users navigate hardware and software configurations, and clarifying APIs relevant to community activities.
+Franci assists users primarily in navigating and understanding community tools and resources. Their specialty areas are not explicitly defined, but they are generally recognized for their support in the community.
 
 ### how-to-reach
-You can reach Franci on Discord by their handle: Franci#1234.
+You can reach Franci on Discord, though their specific Discord handle is not provided.
 
 ## connects-to
-[[guides]]
-[[community-support]]
-[[user-onboarding]]
+[[Community Guides]] 
+[[Discord Community]]
+[[Onboarding Resources]]
 
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

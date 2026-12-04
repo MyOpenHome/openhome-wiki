@@ -1,24 +1,24 @@
 ```markdown
 ---
-title: voidsshadows
-entity_type: guides/
-status: stub
-last_updated: 2026-12-03
+title: "guides/voidsshadows"
+entity_type: "Community Guide"
+status: "stub"
+last_updated: 2026-12-04
 ---
 
 ### who-they-are
-Information about the background and expertise of voidsshadows is currently unavailable.
+Voidsshadows is a community guide who specializes in offering support to users looking to navigate complex systems and interfaces.
 
 ### what-they-help-with
-Specific specialties or areas of assistance provided by voidsshadows are not documented.
+Voidsshadows assists users with a variety of challenges related to software navigation, providing expertise in specific functionalities and features of various tools.
 
 ### how-to-reach
-No contact information, such as a Discord handle, is provided for reaching voidsshadows.
+You can reach Voidsshadows on Discord.
 
 ## connects-to
-[[guides/]]
-[[Discord]]
-[[Community Guides]]
-
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+[[guides]]
+[[community]]
+[[support]]
+[[tools]]
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

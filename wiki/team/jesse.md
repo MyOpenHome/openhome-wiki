@@ -1,22 +1,21 @@
 ```markdown
 ---
-title: Jesse
+title: team/jesse
 entity_type: team
 status: live
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 ### who-they-are
-Jesse serves as the CTO at OpenHome. With a strong background in technology and development, he plays a crucial role in shaping the technical direction of the organization.
+Jesse is the Chief Technology Officer (CTO) at OpenHome. With a strong technical background and expertise in software development, Jesse plays a crucial role in the organization's technological strategy.
 
 ### what-they-own
-Jesse leads the development of the platform's core technical infrastructure, ensuring robust performance and scalability.
+Jesse leads the technology department at OpenHome, overseeing the development and implementation of the platform's technical infrastructure and ensuring the integration of innovative technologies.
 
 ### how-to-reach
-- Discord: @jesserank
-- X/Twitter: @jesserank
+You can reach Jesse on Discord with the handle @jesserank.
 
 ### connects-to
 - [[team/shannon]]
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

@@ -2,26 +2,23 @@
 ---
 title: Dead Man's Switch
 entity_type: concepts
-status: live
-last_updated: 2026-12-03
+status: stub
+last_updated: 2026-12-04
 ---
 
-## definition
-A dead man's switch is a safety mechanism designed to prevent unintended consequences if a user becomes incapacitated or unresponsive. It functions by requiring regular, ongoing input from the user; if the input stops, the system triggers a predetermined response to ensure safety or maintain operational integrity.
+### definition
+A dead man's switch is a safety mechanism that is designed to automatically trigger a specific action when a user is incapacitated or unable to perform a task. This can include stopping a process, sending alerts, or ensuring that important tasks are carried out in a timely manner.
 
-## why-it-matters
-In the context of OpenHome, a dead man's switch is critical for ensuring user safety and accountability. It provides peace of mind for users by mitigating risks associated with unexpected events, such as the loss of access to important services or data. Implementing this concept helps develop trust in the platform, as users know there are safeguards in place.
+### why-it-matters
+In the context of OpenHome, the dead man's switch enhances user security and peace of mind by ensuring that important actions can still be taken, even if the user is temporarily unavailable. This concept is crucial for maintaining the continuous operation of home automation systems and ensuring user autonomy.
 
-## how-it-manifests
-Within the OpenHome platform, dead man's switches may appear in various applications such as automated home controls, security systems, or user notifications. For example, if a user does not interact with a device or service within a specified timeframe, the system can automatically perform actions such as locking doors, sending alerts, or activating backup protocols.
+### how-it-manifests
+The dead man's switch may manifest in OpenHome as an automated notification system, halting commands if user interaction is not detected for a specified duration, or triggering failsafe measures to maintain system integrity. Specific implementations may vary, but the essence is to provide a fallback mechanism for user-initialized actions.
 
-## connects-to
-[[concepts/abilities-as-apps]]  
-[[concepts/voice-first]]  
-[[concepts/local-first]]  
-[[concepts/web3-native]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]
+### connects-to
+[[concepts/abilities-as-apps]]
+[[concepts/local-first]]
+[[concepts/web3-native]]
 
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```

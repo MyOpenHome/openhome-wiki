@@ -1,28 +1,30 @@
 ```markdown
 ---
-title: illectric-co
+title: Illectric Co
 entity_type: builders
 status: stub
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 ### who-they-are
-Illectric Co. is an active community builder focusing on developing innovative solutions within the ecosystem. They are engaged in creating tools and integrations that enhance user experiences and capabilities.
+Illectric Co is a community of builders focusing on innovative solutions within the blockchain space. Their team's background includes a mix of developers and enthusiasts actively participating in the evolving landscape of decentralized applications.
 
 ### what-they-built
-Currently, there are no specific shipped abilities or integrations documented for Illectric Co.  
+Information about the specific abilities or integrations that Illectric Co has shipped is currently unavailable.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-- Discord handle: Not specified
+- Discord: Not specified
 - GitHub: Not specified
-- X: Not specified
+- X (formerly Twitter): Not specified
 
 ## connects-to
-[[builders]]
-[[integrations]]
+[[abilities]]
+[[blockchain]]
 [[community]]
-<!-- synthesized: 2026-12-03T12:58:22Z -->
+[[decentralized applications]]
+
+<!-- synthesized: 2026-12-04T19:29:27Z -->
 ```
