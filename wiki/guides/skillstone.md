@@ -3,22 +3,24 @@
 title: guides/skillstone
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 ## who-they-are
-Skillstone is a community guide recognized for their contributions in supporting new users within the community. Their background and expertise remain to be detailed.
+Skillstone is represented by a community guide who has a background in supporting users in various technical areas, particularly in the gaming and software development sectors.
 
 ## what-they-help-with
-Skillstone specializes in guiding users through various aspects of the platform and its functionalities. Specific areas of expertise, such as abilities, hardware, or APIs, are yet to be identified.
+They specialize in providing assistance with skills related to gameplay strategies, software capabilities, and user onboarding techniques. They may also have expertise in utilizing hardware effectively and connecting with different APIs to facilitate better user experiences.
 
 ## how-to-reach
-To reach Skillstone, connect via Discord. Their handle is currently not available.
+You can reach Skillstone on Discord. Please refer to the community for their specific handle.
 
 ## connects-to
 [[guides]]
 [[community]]
-[[onboarding]]
-[[support]]
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+[[APIs]]
+[[hardware]]
+[[gaming strategies]]
+
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```

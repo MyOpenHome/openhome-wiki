@@ -1,22 +1,22 @@
 ```markdown
 ---
-title: Shannon
+title: team/shannon
 entity_type: team
-status: live
-last_updated: 2026-12-04
+status: stub
+last_updated: 2026-12-05
 ---
 
-## who-they-are
-Shannon is the CEO of OpenHome. They have a background in leadership and organizational management within technology-focused environments.
+### who-they-are
+Shannon serves as the CEO of OpenHome. Their background information is currently unavailable.
 
-## what-they-own
-Shannon leads strategic initiatives across various operational aspects of the OpenHome platform, ensuring alignment with the company's vision and goals.
+### what-they-own
+Shannon leads the overall vision and strategy of the OpenHome platform, steering the organization's direction and development efforts.
 
-## how-to-reach
-Discord handle: @openhome
+### how-to-reach
+Preferred contact methods for Shannon are currently unknown. They may be reachable on social media platforms.
 
-## connects-to
+### connects-to
 [[team/jesse]]
 
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```

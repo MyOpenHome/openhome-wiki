@@ -1,28 +1,29 @@
 ```markdown
 ---
 title: builders/nicholas3415
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 ### who-they-are
-Nicholas3415 is a community builder in the Homie ecosystem. They are involved in developing and enhancing functionalities within the platform.
+Nicholas3415 is an active community builder who holds a devkit and is engaged in shipping abilities within the community.
 
 ### what-they-built
-Information on specific shipped abilities or integrations has not been provided.
+Details regarding specific abilities or integrations that Nicholas3415 has shipped are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[builders]]
-[[community]]
-[[Homie]]
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+[[abilities]]
+[[devkits]]
+[[community builders]]
+
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```

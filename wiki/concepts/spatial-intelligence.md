@@ -3,19 +3,19 @@
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
-### definition
-Spatial intelligence refers to the ability to visualize and manipulate objects in a three-dimensional space. It encompasses skills such as understanding spatial relationships, recognizing patterns, and navigating environments effectively.
+## definition
+Spatial intelligence refers to the ability to visualize and manipulate objects in a given space. It encompasses skills such as spatial reasoning, understanding spatial relationships, and visualizing transformations, which are essential in navigating and interacting within environments.
 
-### why-it-matters
-In the context of OpenHome, spatial intelligence is crucial for creating intuitive user experiences that leverage our surroundings. It allows for more effective interaction design, enhancing the way users engage with home automation and digital services by making them more context-aware and responsive to physical spaces.
+## why-it-matters
+In the context of OpenHome, spatial intelligence plays a crucial role as it enhances user interactions with physical spaces through digital interfaces. It facilitates more intuitive navigation within the platform, allowing users to effectively manage their environments and utilize resources in a spatially aware manner.
 
-### how-it-manifests
-Though specific applications of spatial intelligence within the OpenHome platform are not detailed, it can be anticipated that it will manifest in features such as spatial mapping for device control, interactive 3D interfaces, or augmented reality capabilities that enhance user engagement by situating digital interactions within the physical environment.
+## how-it-manifests
+While specific manifestations of spatial intelligence within the OpenHome platform are not detailed, it is likely integrated into features that allow users to visualize their homes, manage layouts, or interact with virtual models of their spaces. These functionalities would benefit from users' spatial reasoning abilities to optimize their experience.
 
-### connects-to
+## connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ Though specific applications of spatial intelligence within the OpenHome platfor
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```

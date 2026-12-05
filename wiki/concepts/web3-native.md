@@ -1,26 +1,27 @@
 ```markdown
 ---
-title: "web3-native"
-entity_type: "concepts/"
-status: "stub"
-last_updated: 2026-12-04
+title: Web3 Native
+entity_type: concepts
+status: stub
+last_updated: 2026-12-05
 ---
 
-### definition
-Web3-native refers to applications and platforms built on decentralized technologies that leverage blockchain and other distributed systems. This approach enables greater user control, data ownership, and interoperable services, fostering a more accessible and equitable internet.
+## definition
+Web3 Native refers to applications and platforms that are built on decentralized protocols and blockchain technologies, emphasizing user autonomy and transparency.
 
-### why-it-matters
-In the context of OpenHome, the web3-native concept is crucial as it aligns with the platform's mission to empower users through decentralized and user-centric technology. By integrating web3 principles, OpenHome can enhance user trust, increase transparency, and facilitate more direct interactions between users without relying on traditional intermediaries.
+## why-it-matters
+Web3 Native concepts are critical to OpenHome as they enable a decentralized approach to user data, enhance security, and promote trust among users by removing intermediaries. This aligns with OpenHome's mission to create a more equitable and user-controlled digital environment.
 
-### how-it-manifests
-Within the OpenHome platform, web3-native principles may be integrated in features such as decentralized identity management, smart contracts for governance or transactional processes, and user-owned data storage solutions. These functions help ensure that users have more control over their digital experiences and can securely manage their personal information.
+## how-it-manifests
+In OpenHome, Web3 Native principles can manifest through decentralized identity systems, user-controlled data storage solutions, and smart contracts that facilitate transactions without centralized authorities. These implementations enhance user experiences while prioritizing privacy and ownership.
 
-### connects-to
+## connects-to
 [[concepts/abilities-as-apps]]
+[[concepts/voice-first]]
 [[concepts/local-first]]
 [[concepts/dead-mans-switch]]
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```

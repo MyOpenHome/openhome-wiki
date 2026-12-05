@@ -1,27 +1,28 @@
 ```markdown
 ---
-title: FreshDelii
+title: builders/freshdelii
 entity_type: builders
 status: stub
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 ### who-they-are
-FreshDelii is a community-focused project aimed at enhancing user experiences in digital environments. Specific details about their background and mission are currently limited.
+Freshdelii is a community builder engaged in developing innovative solutions. Details about their background and specific focus areas are not currently available.
 
 ### what-they-built
-No specific abilities or integrations have been detailed in the available information.
+Information about any shipped abilities or integrations by Freshdelii is also not currently available.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-No contact information such as Discord handle, GitHub, or social media accounts is available at this time.
+Details for reaching Freshdelii, such as their Discord handle, GitHub link, or presence on X, are not available at this time.
 
 ## connects-to
 [[builders]]
-[[abilities]]
-[[integrations]]
+[[community]]
+[[shipping]]
+[[developers]]
 
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```

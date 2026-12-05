@@ -1,27 +1,25 @@
 ```markdown
 ---
-title: Shoompa
+title: builders/shoompa
 entity_type: builders
 status: stub
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 ### who-they-are
-Shoompa is a community builder focused on creating innovative solutions in the developer ecosystem. They are actively engaged in utilizing their devkit to ship new abilities.
+Shoompa is an active community builder engaged in developing innovative solutions within the ecosystem, specifically leveraging the capabilities of devkit holders.
 
 ### what-they-built
-Details about specific abilities or integrations built by Shoompa are currently unavailable.
+Details on specific abilities or integrations that Shoompa has shipped are not currently available.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord: Unknown  
-GitHub: Unknown  
-X: Unknown  
+Information on how to reach Shoompa via Discord handle, GitHub, or X is not provided.
 
 ## connects-to
-[[builders]]
+[[abilities]] 
 
-<!-- synthesized: 2026-12-04T19:29:27Z -->
+<!-- synthesized: 2026-12-05T18:59:12Z -->
 ```
