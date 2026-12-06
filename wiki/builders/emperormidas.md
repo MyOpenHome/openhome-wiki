@@ -1,24 +1,29 @@
 ```markdown
 ---
-title: Emperormidas
-entity_type: builders/
+title: builders/emperormidas
+entity_type: builders
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 ### who-they-are
-Emperormidas is a community builder associated with the development of various tools and integrations. Specific background information and the focus of their current projects remain unspecified.
+Emperor Midas is a member of the active community of builders within the devkit ecosystem, focusing on developing and enhancing capabilities for users and homies.
 
 ### what-they-built
-Currently, there are no details available regarding specific abilities or integrations that Emperormidas has shipped.
+Currently, there is no detailed information available on the specific abilities or integrations that Emperor Midas has shipped.
 
 ### grant-status
 none
 
 ### how-to-reach
-Information on how to reach Emperormidas via Discord, GitHub, or X is currently not available.
+- Discord handle: Unknown
+- GitHub: Unknown
+- X: Unknown
 
 ## connects-to
-[[wikilinks]]
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+[[builders]]
+[[devkit]]
+[[community builders]]
+
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

@@ -3,24 +3,24 @@
 title: pmckelvy
 entity_type: builders
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 ### who-they-are
-pmckelvy is an active community builder within the Homie ecosystem, focusing on developing and shipping abilities for users holding devkits.
+Information about pmckelvy's background and what they are building is currently unavailable.
 
 ### what-they-built
-Information regarding the specific abilities or integrations shipped by pmckelvy is currently not available.
+There are no details available regarding any shipped abilities or integrations by pmckelvy.
 
 ### grant-status
-none
+No grant status information available for pmckelvy.
 
 ### how-to-reach
-Discord handle: Not provided  
-GitHub: Not provided  
-X: Not provided  
+Contact details such as Discord handle, GitHub, and X (formerly Twitter) for pmckelvy are not provided.
 
 ## connects-to
-[[wikilinks]]
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+[[abilities]]
+[[integrations]]
+
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

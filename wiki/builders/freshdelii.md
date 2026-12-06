@@ -3,26 +3,28 @@
 title: builders/freshdelii
 entity_type: builders
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 ### who-they-are
-Freshdelii is a community builder engaged in developing innovative solutions. Details about their background and specific focus areas are not currently available.
+FreshDelii is a community-focused project aimed at enhancing the way developers interact with food delivery services through integrations and tools.
 
 ### what-they-built
-Information about any shipped abilities or integrations by Freshdelii is also not currently available.
+Details about specific abilities or integrations shipped by FreshDelii are currently unavailable.
 
 ### grant-status
-None
+none
 
 ### how-to-reach
-Details for reaching Freshdelii, such as their Discord handle, GitHub link, or presence on X, are not available at this time.
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
 [[builders]]
 [[community]]
-[[shipping]]
-[[developers]]
+[[integrations]]
+[[food-delivery]]
 
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

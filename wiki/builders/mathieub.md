@@ -1,26 +1,29 @@
 ```markdown
 ---
-title: mathieub
-entity_type: builders
+title: builders/mathieub
+entity_type: builder
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 ### who-they-are
-Mathieu B. is an active member of the builders community, engaging with project development and collaboration efforts. Specific details about their background and ongoing projects have not yet been fully documented.
+Mathieu B. is a community builder associated with the devkit holder initiative within the Homie ecosystem. They are engaged in developing new features and capabilities to support user interaction and enhance the overall experience within the community.
 
 ### what-they-built
-Information regarding specific abilities or integrations that Mathieu B. has shipped is currently unavailable.
+Details on specific abilities or integrations built by Mathieu B. are not available at this time. 
 
 ### grant-status
 none
 
 ### how-to-reach
-- **Discord:** Not specified
-- **GitHub:** Not specified
-- **X:** Not specified
+- Discord handle: Not provided
+- GitHub: Not provided
+- X: Not provided
 
-## connects-to
-[[abilities]]
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+### connects-to
+[[builders]]
+[[Homie]]
+[[devkit]]
+
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

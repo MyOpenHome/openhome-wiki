@@ -3,19 +3,19 @@
 title: Web3 Native
 entity_type: concepts
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
-## definition
-Web3 Native refers to applications and platforms that are built on decentralized protocols and blockchain technologies, emphasizing user autonomy and transparency.
+### definition
+Web3 Native refers to applications and platforms that are built to operate within the Web3 ecosystem, leveraging decentralized technologies such as blockchain, smart contracts, and decentralized identity systems.
 
-## why-it-matters
-Web3 Native concepts are critical to OpenHome as they enable a decentralized approach to user data, enhance security, and promote trust among users by removing intermediaries. This aligns with OpenHome's mission to create a more equitable and user-controlled digital environment.
+### why-it-matters
+The relevance of Web3 Native to OpenHome lies in its foundational philosophy of decentralization and user empowerment. By aligning with Web3 principles, OpenHome aims to create an environment where users have greater control over their data and digital interactions, fostering trust and community engagement.
 
-## how-it-manifests
-In OpenHome, Web3 Native principles can manifest through decentralized identity systems, user-controlled data storage solutions, and smart contracts that facilitate transactions without centralized authorities. These implementations enhance user experiences while prioritizing privacy and ownership.
+### how-it-manifests
+In the OpenHome platform, Web3 Native concepts may manifest through features such as decentralized identity management, user-owned data, and token-based incentives for community participation. These elements are designed to enhance user experience and ensure transparency in interactions.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ In OpenHome, Web3 Native principles can manifest through decentralized identity 
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

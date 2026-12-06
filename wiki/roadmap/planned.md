@@ -1,25 +1,26 @@
-```yaml
-title: roadmap/planned
-entity_type: roadmap
+```markdown
+---
+title: Roadmap Planned
+entity_type: roadmap/planned
 status: stub
-last_updated: 2026-12-05
-```
+last_updated: 2026-12-06
+---
 
-## what-it-is
-This page outlines the planned features and milestones for upcoming developments.
+### what-it-is
+Details regarding planned features or milestones that are set to be released in future iterations.
 
-## status
+### status
 stub
 
-## why-it-matters
-Understanding the planned roadmap is crucial for stakeholders and users to anticipate new features and improvements, enabling better planning and expectations.
+### why-it-matters
+Understanding the upcoming features and milestones is crucial for stakeholders to align expectations and prepare for changes, enhancing overall user experience and operational efficiency.
 
-## eta
-No specific timelines or dates are available at this time.
+### eta
+Rough timeline not available at this time.
 
 ## connects-to
-[[features]]
-[[milestones]]
-[[updates]]
-
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+[[roadmap/shipped]]
+[[roadmap/in-progress]]
+[[future-features]]
+<!-- synthesized: 2026-12-06T18:56:28Z -->
+```

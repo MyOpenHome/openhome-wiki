@@ -1,25 +1,25 @@
 ```markdown
 ---
 title: builders/pl-geek
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
-### who-they-are
-Information about "pl-geek" is currently unavailable. Further details regarding their background and the specific projects they are building are not documented.
+## who-they-are
+pl-geek is a community builder who holds a devkit and is engaged in developing and shipping various capabilities for the community.
 
-### what-they-built
-There are no available records regarding any shipped abilities or integrations for "pl-geek."
+## what-they-built
+Details about specific abilities or integrations that pl-geek has shipped are not currently available.
 
-### grant-status
-The grant status for "pl-geek" is not specified.
+## grant-status
+none
 
-### how-to-reach
-Contact details for "pl-geek" are not provided.
+## how-to-reach
+No contact information is available at this time.
 
 ## connects-to
-There are currently no relevant links to related abilities or projects.
+[[wikilink-example]] <!-- Example entry, replace with actual links if available -->
 
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

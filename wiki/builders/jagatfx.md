@@ -1,23 +1,25 @@
-```yaml
-title: jagatfx
-entity_type: builders
-status: stub
-last_updated: 2026-12-05
-```
+```markdown
+---
+title: "JagatFX"
+entity_type: "builders/"
+status: "stub"
+last_updated: 2026-12-06
+---
 
 ### who-they-are
-Jagatfx is a community builder within the devkit ecosystem. Their background and specific projects are not fully detailed in the available information.
+JagatFX is known within the community for actively participating in development and integration projects. However, specific details about their background and the nature of their initiatives are currently unavailable.
 
 ### what-they-built
-Details on specific abilities or integrations that Jagatfx has shipped are not available at this time.
+Information about specific abilities or integrations shipped by JagatFX is not available. Further details may emerge as community discussions continue.
 
 ### grant-status
-unknown
+The grant status for JagatFX is currently unknown.
 
 ### how-to-reach
-No contact information has been provided.
+Details regarding how to reach JagatFX, including their Discord handle, GitHub account, or presence on social media (X), have not been provided.
 
 ## connects-to
-[[builders]]
+[[wikilink-to-abilities]] <!-- replace with actual links if known -->
 
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+<!-- synthesized: 2026-12-06T18:56:28Z -->
+```

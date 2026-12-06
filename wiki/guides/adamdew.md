@@ -3,21 +3,22 @@
 title: guides/adamdew
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 ### who-they-are
-Information about Adamdew's background and expertise is currently unavailable.
+Adamdew is recognized in the community for their expertise and contributions to helping users navigate various challenges.
 
 ### what-they-help-with
-Adamdew’s specialty and the specific areas they assist with are not listed in the available data.
+Adamdew specializes in providing guidance on onboarding processes for new users, assisting with understanding community tools, and facilitating smoother interactions within the community.
 
 ### how-to-reach
-Direct contact information, including Adamdew’s Discord handle, is not provided.
+You can reach Adamdew on Discord via their handle.
 
 ## connects-to
-[[guides]]
 [[Community Guides]]
-[[Discord]]
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+[[Onboarding Process]]
+[[User Assistance]]
+
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```

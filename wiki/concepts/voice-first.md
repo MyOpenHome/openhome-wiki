@@ -1,21 +1,21 @@
 ```markdown
 ---
-title: Voice First
+title: concepts/voice-first
 entity_type: concepts
 status: stub
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
-## definition
-Voice First is a paradigm in technology that prioritizes voice interactions as the primary means of user engagement with digital platforms and devices.
+### definition
+Voice-first refers to a design approach that prioritizes voice commands and responses as the primary means of interaction with technology. This paradigm emphasizes the use of natural language processing and voice recognition to facilitate user engagement.
 
-## why-it-matters
-In the context of OpenHome, Voice First is significant because it facilitates more natural and intuitive user experiences. By allowing users to interact via voice commands, it enhances accessibility and usability, making technology more approachable for a wider range of users.
+### why-it-matters
+Voice-first is relevant to OpenHome as it aligns with the shift towards more natural and intuitive interfaces. By focusing on voice interactions, OpenHome enhances user accessibility and improves the overall experience, particularly for those who may find traditional graphical interfaces less convenient.
 
-## how-it-manifests
-Within the OpenHome platform, Voice First appears in the integration of voice assistants, voice searches, and voice-enabled applications. These features empower users to control devices, retrieve information, and complete tasks using spoken commands rather than traditional input methods.
+### how-it-manifests
+Although specifics are limited, voice-first interactions could be integrated into various features of the OpenHome platform, allowing users to manage their home environment using conversational commands. This may include controlling smart devices, accessing information, or performing tasks through voice recognition technology.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
@@ -23,5 +23,5 @@ Within the OpenHome platform, Voice First appears in the integration of voice as
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-05T18:59:12Z -->
+<!-- synthesized: 2026-12-06T18:56:28Z -->
 ```
