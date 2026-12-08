@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: bradymck
-entity_type: builders
-status: stub
-last_updated: 2026-12-06
+title: "builders/bradymck"
+entity_type: "builders"
+status: "stub"
+last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Brady McK is an active community builder and a holder of development kits, involved in creating innovative solutions within the community.
+Brady McK is a community builder actively involved in shipping abilities related to the development toolkit. Background information about their prior experiences or specific projects they are building are currently not available.
 
 ### what-they-built
-Details about specific abilities or integrations that Brady McK has shipped are currently not available.
+Information about specific abilities or integrations that Brady McK has shipped is not currently available.
 
 ### grant-status
 None
 
 ### how-to-reach
-Discord Handle: Not provided  
-GitHub: Not provided  
-X: Not provided  
+- Discord handle: Not provided
+- GitHub: Not provided
+- X (formerly Twitter): Not provided
 
 ## connects-to
-[[Abilities]]  
-[[Integrations]]  
+[[wikilinks]]
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

@@ -3,26 +3,26 @@
 title: platform/speakers
 entity_type: platform
 status: stub
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 
 ### what-it-is
-The Speakers component of the OpenHome platform refers to the hardware and software integration that facilitates audio playback and communication across various devices within a smart home ecosystem.
+The "speakers" component of the platform refers to the audio output devices that can be integrated with the OpenHome architecture, enabling seamless audio playback and control in various environments.
 
 ### how-it-works
-Speakers within the OpenHome architecture are designed to communicate with other smart devices and services, allowing for synchronized audio playback and control. They utilize protocols that enable them to receive commands from a central hub or directly from user interfaces, integrating voice control and app-based management.
+Speakers within the OpenHome ecosystem work by connecting to an OpenHome network, allowing users to stream audio from connected devices or online services. They leverage protocols defined by OpenHome for communication with other components such as controllers and media sources, ensuring synchronized playback and control across multiple devices.
 
 ### current-status
 stub
 
-## connects-to
-[[platform/openhome]]
-[[platform/abilities]]
-[[platform/dashboard]]
-[[platform/voice-ai]]
-[[platform/local-link]]
-[[platform/marketplace]]
-[[platform/live-editor]]
+### connects-to
+[[platform/openhome]]  
+[[platform/abilities]]  
+[[platform/dashboard]]  
+[[platform/voice-ai]]  
+[[platform/local-link]]  
+[[platform/marketplace]]  
+[[platform/live-editor]]  
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

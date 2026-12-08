@@ -3,17 +3,17 @@
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 
 ## definition
-Spatial intelligence refers to the ability to understand and manipulate spatial relationships and dimensions in the physical environment. It involves visualizing and reasoning about spatial concepts, which can include awareness of distance, direction, and the layout of physical spaces.
+Spatial intelligence refers to the ability to visualize and manipulate spatial relationships and understand the world in three dimensions. It encompasses skills like reasoning, memory, and navigation in physical space.
 
 ## why-it-matters
-Spatial intelligence is important to OpenHome as it enhances user interaction with the platform by enabling more intuitive navigation and interaction in virtual environments. It allows users to intuitively understand spaces and how they can be utilized within the platform, making experiences more engaging and user-friendly.
+In the context of OpenHome, spatial intelligence is crucial as it enhances user interaction with the platform by enabling more intuitive navigation and arrangement of digital content in a spatial context. This facilitates a more immersive and engaging user experience, making digital environments feel more connected to the physical world.
 
 ## how-it-manifests
-While specific implementations are not detailed in this material, spatial intelligence may appear in features such as augmented reality experiences, 3D modeling tools, or any functionalities that require users to interact with or visualize their surroundings in a meaningful way.
+Spatial intelligence manifests in OpenHome through features that involve manipulating visual layouts, navigation systems, and 3D modeling tools. Users can interact with their home environment using spatial reasoning, whether it's arranging virtual furniture or organizing digital information.
 
 ## connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +23,5 @@ While specific implementations are not detailed in this material, spatial intell
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

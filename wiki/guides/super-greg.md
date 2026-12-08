@@ -1,24 +1,24 @@
 ```markdown
 ---
-title: Super Greg
-entity_type: guides/super-greg
+title: super-greg
+entity_type: guides/
 status: stub
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Super Greg is recognized as a Community Guide, known for helping onboard new users within the community. They have developed a reputation for their approachable demeanor and willingness to assist others in navigating the guides and resources available.
+Super-greg is a community guide with expertise in helping new users navigate various platforms and tools. Their background includes extensive experience as a power user, which equips them to assist others effectively.
 
 ### what-they-help-with
-Super Greg specializes in providing guidance on various topics within the community. Their expertise includes understanding community protocols and processes that help new users become acclimated and utilize the available tools effectively.
+Super-greg specializes in onboarding new users onto different systems, helping them understand the available tools and resources. Their abilities focus on user engagement, troubleshooting common issues, and leveraging hardware and APIs.
 
 ### how-to-reach
-You can reach Super Greg on Discord using their handle.
+You can connect with super-greg on Discord.
 
 ## connects-to
-[[community guides]]
-[[onboarding resources]]
-[[community protocols]]
+[[Community Guides]]
+[[User Onboarding]]
+[[Support and Troubleshooting]]
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->   
 ```

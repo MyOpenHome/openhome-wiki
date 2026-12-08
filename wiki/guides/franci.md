@@ -3,22 +3,21 @@
 title: guides/franci
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Franci is a power user who contributes to the community by helping onboard others.
+Franci is a power user within the community, recognized for their expertise in various technical topics and community engagement.
 
 ### what-they-help-with
-Franci specializes in various community guides, offering insights into best practices and onboarding processes.
+Franci specializes in providing assistance with onboarding new users, offering insights into the community's tools, and effectively navigating the platform.
 
 ### how-to-reach
-You can reach Franci on Discord.
+You can contact Franci on Discord. 
 
 ## connects-to
 [[guides]]
-[[community]]
+[[Community Guide]]
 [[onboarding]]
-
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

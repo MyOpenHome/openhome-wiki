@@ -1,23 +1,24 @@
 ```markdown
 ---
-title: "Voidsshadows"
-entity_type: "guides/"
-status: "stub"
-last_updated: 2026-12-06
+title: Void Shadows Community Guide
+entity_type: guides/
+status: stub
+last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Voidsshadows are regarded as power users within the community, known for their expertise in guiding new users through various complexities.
+Void Shadows is a community guide composed of power users who are knowledgeable in various aspects of the platform. They excel in supporting new users and enhancing their onboarding experience.
 
 ### what-they-help-with
-They specialize in providing assistance related to the onboarding process for new users, offering insights into community practices and tools.
+Void Shadows specializes in assisting users with understanding the platform's features, troubleshooting common issues, and navigating the user interface. They provide insights into best practices and useful tips for maximizing user experience.
 
 ### how-to-reach
-You can reach Voidsshadows via their Discord handle.
+Discord handle: Not specified.
 
 ## connects-to
-[[guides]]
-[[community guides]]
+[[guides/]]
+[[community-guides/]]
+[[onboarding-tips/]]
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

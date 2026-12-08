@@ -1,25 +1,27 @@
 ```markdown
 ---
-title: "JagatFX"
-entity_type: "builders/"
-status: "stub"
-last_updated: 2026-12-06
+title: jagatfx
+entity_type: builders
+status: stub
+last_updated: 2026-12-08
 ---
 
-### who-they-are
-JagatFX is known within the community for actively participating in development and integration projects. However, specific details about their background and the nature of their initiatives are currently unavailable.
+## who-they-are
+Jagatfx is a community builder associated with the Homie project, focusing on developing and integrating various capabilities within the ecosystem. Detailed background information and specific projects they are working on are currently unavailable.
 
-### what-they-built
-Information about specific abilities or integrations shipped by JagatFX is not available. Further details may emerge as community discussions continue.
+## what-they-built
+Information on specific abilities or integrations shipped by jagatfx is not provided at this time.
 
-### grant-status
-The grant status for JagatFX is currently unknown.
+## grant-status
+None
 
-### how-to-reach
-Details regarding how to reach JagatFX, including their Discord handle, GitHub account, or presence on social media (X), have not been provided.
+## how-to-reach
+- Discord handle: Not specified
+- GitHub: Not specified
+- X (Twitter): Not specified
 
 ## connects-to
-[[wikilink-to-abilities]] <!-- replace with actual links if known -->
+No related abilities or integrations to link at this moment.
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

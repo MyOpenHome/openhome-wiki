@@ -1,25 +1,23 @@
 ```markdown
 ---
-title: Brady McK
+title: team/bradymck
 entity_type: team
 status: stub
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Brady McK is a member of the OpenHome team, with a significant role that contributes to the overall operations and strategic direction of the platform.
+Brady McK is a member of the OpenHome team, taking on a significant role that contributes to the overall mission of the platform. Further details about their background are currently unavailable.
 
 ### what-they-own
-Brady is responsible for overseeing specific areas of the OpenHome platform, although the exact details of these areas are not specified.
+Currently, there is limited information regarding the specific areas of the platform that Brady leads. Additional insights may be gathered in the future.
 
 ### how-to-reach
-- Discord: Not available
-- X/Twitter: Not available
-- Preferred contact: Not available
+Contact details for Brady McK are not provided at this time.
 
-### connects-to
-- [[team/jesse]]
-- [[team/shannon]]
+## connects-to
+[[team/jesse]]
+[[team/shannon]]
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
+<!-- synthesized: 2026-12-08T00:06:43Z -->
 ```

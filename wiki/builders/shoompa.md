@@ -1,27 +1,25 @@
-```markdown
----
-title: Shoompa
+```yaml
+title: shoompa
 entity_type: builders
 status: stub
-last_updated: 2026-12-06
----
+last_updated: 2026-12-08
+```
 
-### who-they-are
-Shoompa is an active community builder involved in the development of various integrations and capabilities within the ecosystem. They are holders of development kits (devkits) and focus on enhancing user experiences.
+## who-they-are
+shoompa is an active community builder involved in the development of innovative tools and integrations within the Homie ecosystem. Their background and specific projects remain largely undocumented.
 
-### what-they-built
-Information on specific abilities or integrations that Shoompa has shipped is currently not available.
+## what-they-built
+Details about specific abilities or integrations that shoompa has shipped are currently unavailable.
 
-### grant-status
+## grant-status
 none
 
-### how-to-reach
-Details on how to contact Shoompa are not available at this time.
+## how-to-reach
+No contact information has been provided for shoompa, including Discord handle, GitHub, or X.
 
 ## connects-to
-[[builders]]
-[[community builders]]
-[[devkits]]
+[[Homie]]  
+[[Community Builders]]  
+[[Integrations]]
 
-<!-- synthesized: 2026-12-06T18:56:28Z -->
-```
+<!-- synthesized: 2026-12-08T00:06:43Z -->
