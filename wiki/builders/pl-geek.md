@@ -7,19 +7,19 @@ last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Information about the background of builders/pl-geek and what they are currently building is not available.
+Pl-geek is an active member of the builder community, specifically involved in the Homie + User roles. They are engaged with devkit-related initiatives and are focused on shipping capabilities within the ecosystem.
 
 ### what-they-built
-Details on the abilities or integrations shipped by builders/pl-geek are not provided.
+Details about the specific abilities or integrations that Pl-geek has shipped are not currently available.
 
 ### grant-status
-No information regarding the grant status of builders/pl-geek could be found.
+Applied
 
 ### how-to-reach
-Contact details such as Discord handle, GitHub, or X for builders/pl-geek are not available.
+Discord handle, GitHub, and X information for Pl-geek are not currently available.
 
 ## connects-to
-No related links or abilities have been specified.
+[[wikilink-to-abilities]] <!-- You can replace this with relevant wikilinks if known -->
 
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

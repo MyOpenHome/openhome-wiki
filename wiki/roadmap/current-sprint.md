@@ -1,27 +1,26 @@
 ```markdown
 ---
-title: Current Sprint Overview
-entity_type: roadmap/current-sprint
+title: Roadmap Current Sprint
+entity_type: roadmap
 status: stub
 last_updated: 2026-12-08
 ---
 
 ### what-it-is
-The current sprint focuses on ongoing development and feature implementation for upcoming products and services within the roadmap.
+Information about the current sprint's features or milestones.
 
 ### status
-in-progress
+stub
 
 ### why-it-matters
-Understanding what features are currently being worked on helps stakeholders stay informed about product updates and timelines, fostering transparency and collaboration among team members.
+Understanding what is currently in progress is crucial for stakeholders to align their activities with ongoing development.
 
 ### eta
-Rough timelines are yet to be specified as the current sprint is ongoing.
+Not available.
 
 ## connects-to
-[[roadmap/]]
-[[roadmap/current-sprint/faq]]
-[[development/sprints]]
-
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+[[roadmap]]
+[[sprint]]
+[[features]]
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

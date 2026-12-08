@@ -1,18 +1,17 @@
-```markdown
----
-title: local-link
+```yaml
+title: platform/local-link
 entity_type: platform
 status: stub
 last_updated: 2026-12-08
----
+```
 
-### what-it-is
-Local-link is a feature within the OpenHome platform that enables seamless communication and data sharing between devices in close proximity, enhancing user interactions and control within local network environments.
+## what-it-is
+The Local Link platform is a component of the OpenHome ecosystem that facilitates the connection and communication between local devices and services within a home network.
 
-### how-it-works
-Local-link operates by establishing direct connections between compatible devices on the same local network. This allows users to share media, control playback, and synchronize settings without relying on external cloud services. The feature utilizes protocols designed for fast and efficient communication, ensuring minimal latency and high reliability.
+## how-it-works
+Local Link enables devices to discover each other on a local network and facilitates data exchange and control commands. By using standard protocols, it ensures that different devices, regardless of manufacturer, can work together seamlessly. This is particularly useful in smart home environments where interoperability is key for functionality.
 
-### current-status
+## current-status
 stub
 
 ## connects-to
@@ -24,5 +23,4 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-08T00:06:43Z --> 
-```
+<!-- synthesized: 2026-12-08T22:07:07Z -->

@@ -1,26 +1,28 @@
 ```markdown
 ---
-title: pmckelvy
+title: builders/pmckelvy
 entity_type: builders
 status: stub
 last_updated: 2026-12-08
 ---
 
 ### who-they-are
-pmckelvy is an active community builder and a devkit holder who is involved in shipping various abilities within the community.
+Pmckelvy is an active community builder involved in the development of various initiatives within the ecosystem. Further details about their background and specific projects are not yet available.
 
 ### what-they-built
-There is currently no specific information available regarding the abilities or integrations that pmckelvy has shipped.
+Information on shipped abilities or integrations by Pmckelvy has not been documented. There may be projects or contributions in progress that need further clarification.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-There are no available contact details for pmckelvy at this time.
+- Discord handle: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
 [[builders]]
-[[devkit holders]]
+[[community-builders]]
 
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

@@ -1,27 +1,28 @@
 ```markdown
 ---
-title: Illectric Co
+title: Illectric Co.
 entity_type: builders
 status: stub
 last_updated: 2026-12-08
 ---
 
-## who-they-are
-Illectric Co is an active community builder engaged in developing innovative solutions within their sector. They are part of a network of Homie and User roles focusing on shipping abilities and enhancing the community framework.
+### who-they-are
+Illectric Co. is an emerging development team in the community, focusing on innovative solutions and integrations. They are comprised of members holding development kits (devkits) and are working on various projects within the ecosystem.
 
-## what-they-built
-Details about specific abilities or integrations built by Illectric Co are currently not available.
+### what-they-built
+Information on specific abilities or integrations shipped by Illectric Co. is currently unavailable.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-Information regarding their communication and collaboration avenues is not available at this time.
+### how-to-reach
+Information regarding contact details for Illectric Co. is not presently available.
 
 ## connects-to
 [[builders]]
-[[community-building]]
-[[innovations]]
-[[integration]]
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+[[community]]
+[[integrations]]
+[[devkits]]
+
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

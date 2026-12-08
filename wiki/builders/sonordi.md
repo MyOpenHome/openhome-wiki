@@ -7,20 +7,21 @@ last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Sonordi is part of the active community of builders, focusing on developing integrations and abilities for users. They are involved in enhancing the functionality of tools and systems within their scope.
+Sonordi is an active community builder and a holder of developer kits, engaged in creating and enhancing functionalities within the ecosystem.
 
 ### what-they-built
-Specific details about what Sonordi has built are not provided in the available data. 
+Details about specific abilities or integrations that Sonordi has shipped are currently not available.
 
 ### grant-status
-The grant status of Sonordi is not specified in the available information.
+none
 
 ### how-to-reach
-No contact details such as Discord handle, GitHub, or X account are available for Sonordi.
+- Discord: Not listed
+- GitHub: Not listed
+- X: Not listed
 
 ## connects-to
-[[abilities]]
-[[integrations]]
+[[abilities]] 
 
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

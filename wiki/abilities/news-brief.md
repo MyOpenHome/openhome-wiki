@@ -1,22 +1,22 @@
 ```markdown
 ---
-title: "news-brief"
-entity_type: "abilities/"
-status: "stub"
+title: Abilities: News Brief
+entity_type: abilities
+status: stub
 last_updated: 2026-12-08
 ---
 
 ### what-it-does
-The news-brief ability is designed to provide users with concise updates and summaries of current events sourced from various news outlets. It aims to streamline the process of staying informed by delivering key information quickly.
+The News Brief ability provides users with concise updates and summaries of current events and news.
 
 ### how-to-build
-Builder notes and specific API surface details for the news-brief ability are currently not available. Further development and documentation are needed to clarify how users can build or extend this ability.
+Builder notes and API surface details are currently unavailable.
 
 ### category
 utility
 
 ### built-by
-[Builder Name](https://example.com/builder_name)  
+[[User:Unknown]]
 
 ### status
 stub
@@ -25,6 +25,5 @@ stub
 [[abilities/aquaprime]]
 [[abilities/deadman-fm]]
 [[abilities/trivia]]
-
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

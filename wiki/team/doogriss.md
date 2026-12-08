@@ -7,17 +7,18 @@ last_updated: 2026-12-08
 ---
 
 ### who-they-are
-Role at OpenHome is not specified; background information is also not available.
+Role: Unknown  
+Background: Unknown
 
 ### what-they-own
-Areas of the platform they lead are not specified.
+Areas of the platform they lead: Unknown  
 
 ### how-to-reach
-Contact information such as Discord handle and X/Twitter account is not available.
+Contact information: Unknown
 
 ## connects-to
-[[team/jesse]]
-[[team/shannon]]
+[[team/jesse]]  
+[[team/shannon]]  
 
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```

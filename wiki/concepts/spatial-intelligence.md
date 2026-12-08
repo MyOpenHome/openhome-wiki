@@ -1,27 +1,27 @@
 ```markdown
 ---
 title: Spatial Intelligence
-entity_type: concepts
+entity_type: concepts/
 status: stub
 last_updated: 2026-12-08
 ---
 
 ## definition
-Spatial intelligence refers to the ability to visualize and manipulate spatial relationships and understand the world in three dimensions. It encompasses skills like reasoning, memory, and navigation in physical space.
+Spatial intelligence refers to the capacity to perceive, interpret, and manipulate information related to the spatial relationships among objects. It involves the ability to visualize how objects fit together in space, navigate through environments, and understand complex spatial concepts.
 
 ## why-it-matters
-In the context of OpenHome, spatial intelligence is crucial as it enhances user interaction with the platform by enabling more intuitive navigation and arrangement of digital content in a spatial context. This facilitates a more immersive and engaging user experience, making digital environments feel more connected to the physical world.
+In the context of OpenHome, spatial intelligence is crucial for creating intuitive and engaging user experiences. It allows the platform to support applications that require navigation, arrangement, and interaction with physical and digital environments, thereby enhancing the overall usability and user satisfaction.
 
 ## how-it-manifests
-Spatial intelligence manifests in OpenHome through features that involve manipulating visual layouts, navigation systems, and 3D modeling tools. Users can interact with their home environment using spatial reasoning, whether it's arranging virtual furniture or organizing digital information.
+Spatial intelligence manifests in OpenHome through features that enable users to interact with their environment in meaningful ways. This includes functionalities like 3D modeling, spatial mapping, and augmented reality components that help visualize data and objects in a spatial context.
 
 ## connects-to
-[[concepts/abilities-as-apps]]
-[[concepts/voice-first]]
-[[concepts/local-first]]
-[[concepts/web3-native]]
-[[concepts/dead-mans-switch]]
-[[concepts/grant-program]]
+- [[concepts/abilities-as-apps]]
+- [[concepts/voice-first]]
+- [[concepts/local-first]]
+- [[concepts/web3-native]]
+- [[concepts/dead-mans-switch]]
+- [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-08T00:06:43Z -->
+<!-- synthesized: 2026-12-08T22:07:07Z -->
 ```
