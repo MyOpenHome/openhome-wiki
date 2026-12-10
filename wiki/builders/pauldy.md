@@ -1,27 +1,29 @@
 ```markdown
 ---
 title: builders/pauldy
-entity_type: builder
+entity_type: builders
 status: stub
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 ### who-they-are
-Pauldy is an active community builder and developer involved in creating innovative tools and features for the community. Their background includes experience in software development and collaboration within various tech projects.
+Pauldy is a developer who is part of the community of builders utilizing the DevKit. They are engaged in creating various integrations and shipping new abilities to enhance the user experience.
 
 ### what-they-built
-Currently, there is no specific information available regarding the abilities or integrations that Pauldy has shipped.
+Currently, specific details regarding the abilities or integrations Pauldy has shipped are not available. More information may be added as updates become available.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
+- Discord handle: Not specified
 - GitHub: Not specified
 - X: Not specified
 
-### connects-to
+## connects-to
 [[builders]]
+[[integrations]]
+[[abilities]]
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
 ```

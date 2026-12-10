@@ -1,27 +1,27 @@
 ```markdown
 ---
 title: Spatial Intelligence
-entity_type: concepts/
+entity_type: concepts
 status: stub
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 ## definition
-Spatial intelligence refers to the capacity to perceive, interpret, and manipulate information related to the spatial relationships among objects. It involves the ability to visualize how objects fit together in space, navigate through environments, and understand complex spatial concepts.
+Spatial intelligence refers to the ability to visualize and manipulate spatial relationships between objects, which is crucial for tasks that involve navigation, spatial reasoning, and understanding physical environments.
 
 ## why-it-matters
-In the context of OpenHome, spatial intelligence is crucial for creating intuitive and engaging user experiences. It allows the platform to support applications that require navigation, arrangement, and interaction with physical and digital environments, thereby enhancing the overall usability and user satisfaction.
+In the context of OpenHome, spatial intelligence is essential for creating immersive and intuitive user experiences. It enhances how users interact with their environment, enabling smarter home management and improved user interfaces that leverage spatial data. This intelligence can lead to more efficient navigation within digital spaces and better interaction with physical spaces.
 
 ## how-it-manifests
-Spatial intelligence manifests in OpenHome through features that enable users to interact with their environment in meaningful ways. This includes functionalities like 3D modeling, spatial mapping, and augmented reality components that help visualize data and objects in a spatial context.
+Though the specific applications of spatial intelligence on the OpenHome platform are not detailed, it is anticipated that features like augmented reality (AR) interfaces, geolocation services, and interactive spatial mapping tools will utilize spatial intelligence to enhance user engagement and practicality.
 
 ## connects-to
-- [[concepts/abilities-as-apps]]
-- [[concepts/voice-first]]
-- [[concepts/local-first]]
-- [[concepts/web3-native]]
-- [[concepts/dead-mans-switch]]
-- [[concepts/grant-program]]
+[[concepts/abilities-as-apps]]
+[[concepts/voice-first]]
+[[concepts/local-first]]
+[[concepts/web3-native]]
+[[concepts/dead-mans-switch]]
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
 ```

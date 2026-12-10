@@ -1,28 +1,28 @@
 ```markdown
 ---
-title: Illectric Co.
-entity_type: builders
-status: stub
-last_updated: 2026-12-08
+title: "illectric-co"
+entity_type: "builders"
+status: "stub"
+last_updated: 2026-12-10
 ---
 
 ### who-they-are
-Illectric Co. is an emerging development team in the community, focusing on innovative solutions and integrations. They are comprised of members holding development kits (devkits) and are working on various projects within the ecosystem.
+Illectric-co is a community-focused builder engaged in creating innovative integrations and abilities within the development ecosystem.
 
 ### what-they-built
-Information on specific abilities or integrations shipped by Illectric Co. is currently unavailable.
+Currently, no specific shipped abilities or integrations are documented for Illectric-co.
 
 ### grant-status
 none
 
 ### how-to-reach
-Information regarding contact details for Illectric Co. is not presently available.
+Discord: Not available  
+GitHub: Not available  
+X: Not available  
 
 ## connects-to
-[[builders]]
-[[community]]
-[[integrations]]
-[[devkits]]
+[[builders]]  
+[[integrations]]  
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
 ```

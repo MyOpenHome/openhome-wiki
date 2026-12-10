@@ -3,25 +3,25 @@
 title: Web3 Native
 entity_type: concepts
 status: stub
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
-## definition
-Web3-native refers to applications, protocols, and technologies that are built on principles of decentralized networks, primarily using blockchain technology. They emphasize user ownership, transparency, and interoperability across various platforms.
+### Definition
+Web3 Native refers to a set of technologies and principles that prioritize decentralized, peer-to-peer interactions in digital environments, typically associated with blockchain and cryptocurrency applications.
 
-## why-it-matters
-The concept of being web3-native is central to OpenHome's mission to create a decentralized and user-centered internet. It aligns with the goal of empowering users through self-sovereignty and enhanced privacy while maintaining a commitment to transparency.
+### Why It Matters
+The concept of being Web3 Native is crucial to OpenHome as it aligns with the platform's goal of fostering a decentralized ecosystem that empowers users through ownership, transparency, and security. By embracing Web3 principles, OpenHome can enhance user control over their data and interactions.
 
-## how-it-manifests
-In OpenHome, web3-native concepts may manifest through features like decentralized identity management, user-controlled data, and integration with blockchain-based services. These implementations allow users to interact in a secure and private manner, enhancing their experience while utilizing the platform.
+### How It Manifests
+While specific implementations within OpenHome are not detailed in the sources, the principles of Web3 Native may manifest through decentralized applications (dApps), user-owned data, and community governance mechanisms, facilitating direct connections between users without intermediaries.
 
-## connects-to
-[[concepts/abilities-as-apps]]  
-[[concepts/voice-first]]  
-[[concepts/local-first]]  
-[[concepts/dead-mans-switch]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]  
+### Connects To
+[[concepts/abilities-as-apps]]
+[[concepts/voice-first]]
+[[concepts/local-first]]
+[[concepts/dead-mans-switch]]
+[[concepts/spatial-intelligence]]
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
 ```

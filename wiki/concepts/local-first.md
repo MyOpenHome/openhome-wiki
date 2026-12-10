@@ -1,25 +1,24 @@
-```yaml
+```markdown
+---
 title: Local First
 entity_type: concepts
 status: stub
-last_updated: 2026-12-08
-```
+last_updated: 2026-12-10
+---
 
 ## definition
-Local First refers to an approach in software development and design that prioritizes data storage and processing on local devices rather than relying primarily on cloud services. This concept emphasizes the ability to access and manage data offline, ensuring that essential functionality remains intact regardless of internet connectivity.
+Local First refers to an approach to application design and development emphasizing local data storage and processing before synchronization with remote services. This paradigm allows users to interact with their applications even without an active internet connection.
 
 ## why-it-matters
-Local First is significant to OpenHome as it enhances user autonomy and control over personal data. By minimizing dependency on central servers or cloud-based infrastructure, OpenHome can foster a more resilient and privacy-focused environment for users.
+The Local First concept is particularly relevant to OpenHome as it enhances user experience by ensuring that applications remain functional regardless of connectivity status. It empowers users with greater control over their data and fosters resilience in app performance.
 
 ## how-it-manifests
-While specific implementations within the OpenHome platform may not be detailed, the Local First concept can manifest in features that allow users to store their data locally on devices, perform actions without the need for an internet connection, and synchronize updates when connectivity is restored.
+In the OpenHome platform, Local First may be implemented through features that allow applications to save data locally on user devices while offering options for eventual synchronization with cloud services when connectivity is restored.
 
 ## connects-to
 [[concepts/abilities-as-apps]]  
-[[concepts/voice-first]]  
 [[concepts/web3-native]]  
 [[concepts/dead-mans-switch]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]  
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
+```

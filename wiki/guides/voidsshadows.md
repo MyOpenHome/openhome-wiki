@@ -1,26 +1,25 @@
 ```markdown
 ---
-title: voidsshadows
-entity_type: guides/
-status: stub
-last_updated: 2026-12-08
+title: "guides/voidsshadows"
+entity_type: "Community Guide"
+status: "stub"
+last_updated: "2026-12-10"
 ---
 
 ### who-they-are
-Voidshadows are power users within the community who offer guidance and support to newcomers, leveraging their expertise to enhance user experience.
+The Void Shadows are a group of community guides known for their expertise in assisting new users within the community.
 
 ### what-they-help-with
-They specialize in assisting with various aspects of the community, including abilities, hardware configurations, and APIs, ensuring that users can effectively utilize available resources.
+They specialize in providing guidance on various aspects of the platform, including but not limited to capabilities of the system, hardware recommendations, and API integrations.
 
 ### how-to-reach
-Discord handle: information not available.
+To reach the Void Shadows, you can connect with them via Discord.
 
 ## connects-to
-[[guides/]]
-[[community guides]]
-[[abilities]]
-[[hardware]]
-[[APIs]]
+[[guides]]
+[[community-guides]]
+[[api-integrations]]
+[[hardware-recommendations]]
 
-<!-- synthesized: 2026-12-08T22:07:07Z --> 
+<!-- synthesized: 2026-12-10T01:09:11Z -->
 ```

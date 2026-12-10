@@ -1,30 +1,28 @@
 ```markdown
 ---
-title: abilities/trivia
-entity_type: ability
-status: live
-last_updated: 2026-12-08
+title: Trivia
+entity_type: abilities
+status: stub
+last_updated: 2026-12-10
 ---
 
 ### what-it-does
-The trivia ability provides users with a fun and interactive way to test their knowledge on various topics through questions and answers.
+The Trivia ability allows users to engage in trivia games by answering questions on various topics. It serves as a fun way to test knowledge and learn new facts.
 
 ### how-to-build
-Developers can create trivia questions and game formats using a variety of API endpoints that allow for question management, answer validation, and scoring.
+The Trivia ability can be built using a combination of APIs that handle question retrieval, answer validation, and scoring mechanisms. Builders should focus on sourcing questions from reliable databases and implementing a user-friendly interface for interaction.
 
 ### category
 entertainment
 
 ### built-by
-[[User:TriviaCreator]]
+[[User:TriviaBuilder]]
 
 ### status
-live
+stub
 
-## connects-to
-[[abilities/aquaprime]]
-[[abilities/deadman-fm]]
-[[abilities/news-brief]]
+### connects-to
+[[abilities/aquaprime]], [[abilities/deadman-fm]], [[abilities/news-brief]]
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
 ```

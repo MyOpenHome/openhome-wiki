@@ -1,23 +1,27 @@
-```yaml
+```markdown
+---
 title: bradymck
 entity_type: builders
 status: stub
-last_updated: 2026-12-08
-```
+last_updated: 2026-12-10
+---
 
-## who-they-are
-bradymck is an active community builder involved in shipping capabilities as a devkit holder. Specific details about their background or current projects have not been provided.
+### who-they-are
+bradymck is an active community builder involved in the development and integration of tools and abilities within the ecosystem. Details about their background and specific projects they are engaged in are currently limited.
 
-## what-they-built
-There are no specific details available regarding the abilities or integrations that bradymck has shipped.
+### what-they-built
+There is no specific information available on shipped abilities or integrations associated with bradymck.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-No contact information is available for reaching bradymck.
+### how-to-reach
+- Discord: Unknown
+- GitHub: Unknown
+- X: Unknown
 
 ## connects-to
-[[builders]]
+[[abilities]]
 
-<!-- synthesized: 2026-12-08T22:07:07Z -->
+<!-- synthesized: 2026-12-10T01:09:11Z -->
+```
