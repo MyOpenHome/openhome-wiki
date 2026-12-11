@@ -3,26 +3,27 @@
 title: builders/mathieub
 entity_type: builders
 status: stub
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 ### who-they-are
-Mathieub is a developer involved in the community, focusing on creating and integrating abilities within the platform.
+mathieub is a community builder actively engaged in development and integration within the [Homie](https://homie.example.com) ecosystem. They leverage their skills and expertise to contribute to building innovative solutions and enhancing user experiences.
 
 ### what-they-built
-Currently, there are no specific details available on the abilities or integrations they have shipped.
+Specific details regarding the abilities or integrations that mathieub has shipped are currently unavailable. More information may be added as their contributions are documented.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
-## connects-to
-[[abilities]]
-[[integrations]]
+### connects-to
+[[Homie]]
+[[Developers]]
+[[Integrations]]
 
-<!-- synthesized: 2026-12-10T01:09:11Z -->
+<!-- synthesized: 2026-12-11T03:57:51Z -->
 ```

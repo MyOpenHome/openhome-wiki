@@ -1,17 +1,18 @@
-```yaml
-title: Platform Marketplace
+```markdown
+---
+title: platform/marketplace
 entity_type: platform/marketplace
 status: stub
-last_updated: 2026-12-10
-```
+last_updated: 2026-12-11
+---
 
-## what-it-is
-The Platform Marketplace is a digital platform that facilitates the exchange of goods, services, or information among users. It serves as an intermediary that connects buyers and sellers, allowing them to interact and transact within a controlled environment.
+### what-it-is
+The marketplace is a component of the OpenHome platform that facilitates the discovery and acquisition of home automation devices and services.
 
-## how-it-works
-The Platform Marketplace operates by providing a user-friendly interface where sellers can list their offerings and buyers can browse through those listings. It typically includes features such as product categorization, search functionality, user ratings, and secure payment processing to facilitate transactions. The architecture of the marketplace is designed to support scalability, ensuring that it can handle increasing numbers of users and transactions effectively.
+### how-it-works
+The marketplace allows users to browse, purchase, and manage a variety of compatible devices that can be integrated into their OpenHome ecosystem. It serves as a centralized hub for device manufacturers and service providers to offer products that can connect and function seamlessly within the OpenHome environment. Users can search for devices, view specifications, and read reviews before making a purchase.
 
-## current-status
+### current-status
 stub
 
 ## connects-to
@@ -23,4 +24,5 @@ stub
 [[platform/local-link]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-10T01:09:11Z -->
+<!-- synthesized: 2026-12-11T03:57:51Z -->
+```

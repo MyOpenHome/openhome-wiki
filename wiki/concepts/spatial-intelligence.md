@@ -3,19 +3,19 @@
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
-## definition
-Spatial intelligence refers to the ability to visualize and manipulate spatial relationships between objects, which is crucial for tasks that involve navigation, spatial reasoning, and understanding physical environments.
+### definition
+Spatial intelligence refers to the ability to visualize and manipulate objects in a given space. It involves understanding the relationships between objects and the spatial orientation of environments.
 
-## why-it-matters
-In the context of OpenHome, spatial intelligence is essential for creating immersive and intuitive user experiences. It enhances how users interact with their environment, enabling smarter home management and improved user interfaces that leverage spatial data. This intelligence can lead to more efficient navigation within digital spaces and better interaction with physical spaces.
+### why-it-matters
+Spatial intelligence is relevant to OpenHome as it enhances user interaction with the digital environment, facilitating better navigation, organization, and utilization of space in virtual settings. This contributes to an intuitive user experience and can lead to more efficient design solutions.
 
-## how-it-manifests
-Though the specific applications of spatial intelligence on the OpenHome platform are not detailed, it is anticipated that features like augmented reality (AR) interfaces, geolocation services, and interactive spatial mapping tools will utilize spatial intelligence to enhance user engagement and practicality.
+### how-it-manifests
+While specifics on how spatial intelligence is implemented within the OpenHome platform are not provided, it may manifest in features such as spatial mapping, user interface layouts that take advantage of three-dimensional space, and tools that help users visualize their data and interactions more effectively.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ Though the specific applications of spatial intelligence on the OpenHome platfor
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-10T01:09:11Z -->
+<!-- synthesized: 2026-12-11T03:57:51Z -->
 ```

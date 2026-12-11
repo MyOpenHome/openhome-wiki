@@ -3,21 +3,21 @@
 title: guides/adamdew
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 ### who-they-are
-Information regarding the background and expertise of adamdew is not currently available.
+Adam Dew is identified as a Community Guide, providing support and guidance to users within the community.
 
 ### what-they-help-with
-adamdew's specialty and areas of assistance are also not documented at this time.
+Information on the specific areas of expertise, abilities, hardware, and APIs that Adam Dew specializes in is currently not available. More details may be needed to populate this section fully.
 
 ### how-to-reach
-The Discord handle for adamdew has not been provided.
+Adam Dew can be reached on Discord, though specific Discord handle details are presently not available.
 
 ## connects-to
 [[guides]]
 [[Community Guides]]
-
-<!-- synthesized: 2026-12-10T01:09:11Z -->
+[[Discord]]
+<!-- synthesized: 2026-12-11T03:57:51Z -->
 ```

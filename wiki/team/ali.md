@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: team/ali
-entity_type: team
-status: stub
-last_updated: 2026-12-10
+title: "team/ali"
+entity_type: "team"
+status: "stub"
+last_updated: 2026-12-11
 ---
 
 ### who-they-are
-Ali is a member of the Core OpenHome team, holding an important position that contributes to various aspects of the organization's goals. Specific details regarding their background and role responsibilities are currently unavailable.
+Ali is a member of the OpenHome team, holding an unspecified role. Information regarding their background is currently limited.
 
 ### what-they-own
-Ali leads several areas of the OpenHome platform. However, the specific domains or projects that Ali oversees have not been detailed.
+Ali's specific areas of the platform that they lead are not detailed at this time.
 
 ### how-to-reach
-Currently, there is no contact information provided to reach Ali through Discord, X/Twitter, or any preferred contact method.
+There is no available contact information for Ali, including Discord handle or social media accounts.
 
-### connects-to
-[[team/jesse]]  
-[[team/shannon]]  
+## connects-to
+[[team/jesse]]
+[[team/shannon]]
 
-<!-- synthesized: 2026-12-10T01:09:11Z -->
+<!-- synthesized: 2026-12-11T03:57:51Z -->
 ```

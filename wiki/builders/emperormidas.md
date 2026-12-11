@@ -1,30 +1,28 @@
 ```markdown
 ---
 title: builders/emperormidas
-entity_type: builder
+entity_type: builders
 status: stub
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
-### who-they-are
-Emperor Midas is a community builder associated with the development of tools and integrations within the digital ecosystem, primarily as a holder of development kits known as devkits. Their contributions focus on enhancing user interactions and functionality in various applications.
+## who-they-are
+Emperormidas is an active member of the builder community, focusing on developing integrations and shipping abilities for various platforms within the ecosystem.
 
-### what-they-built
-Specific shipped abilities or integrations by Emperor Midas have not been documented in available sources.
+## what-they-built
+Information regarding specific abilities or integrations shipped by emperormidas is currently unavailable.
 
-### grant-status
+## grant-status
 none
 
-### how-to-reach
+## how-to-reach
 - Discord: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
 [[builders]]
-[[devkits]]
-[[community]]
 [[integrations]]
-
-<!-- synthesized: 2026-12-10T01:09:11Z -->
+[[community]]
+<!-- synthesized: 2026-12-11T03:57:51Z -->
 ```
