@@ -1,16 +1,16 @@
 ```markdown
 ---
 title: platform/marketplace
-entity_type: platform/marketplace
+entity_type: platform
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 ### what-it-is
-The marketplace is a component of the OpenHome platform that facilitates the discovery and acquisition of home automation devices and services.
+The OpenHome Marketplace is an online platform designed to facilitate the buying and selling of digital content and services related to OpenHome-compatible devices.
 
 ### how-it-works
-The marketplace allows users to browse, purchase, and manage a variety of compatible devices that can be integrated into their OpenHome ecosystem. It serves as a centralized hub for device manufacturers and service providers to offer products that can connect and function seamlessly within the OpenHome environment. Users can search for devices, view specifications, and read reviews before making a purchase.
+The Marketplace allows users to browse a wide array of products, including software applications, digital contents, and compatible hardware accessories. Users can create accounts to purchase items, manage transactions, and access exclusive offers. Sellers can list their products, set prices, and interact with customers. The platform is built to support seamless integration with various OpenHome services, streamlining the user experience.
 
 ### current-status
 stub
@@ -24,5 +24,5 @@ stub
 [[platform/local-link]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```

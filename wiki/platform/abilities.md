@@ -1,15 +1,15 @@
 ```yaml
-title: platform/abilities
-entity_type: platform
+title: Platform Abilities
+entity_type: platform/abilities
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ```
 
 ## what-it-is
-The platform/abilities refers to the functionalities and features that users can leverage within the OpenHome ecosystem. It encompasses various capabilities that enhance user interactions, allowing seamless integration and operation of connected devices.
+The platform abilities encompass the functionalities and features that extend the capabilities of OpenHome, enabling responsive interactions and enhanced user experiences across various devices.
 
 ## how-it-works
-While specific details on implementation are scarce, the platform/abilities are designed to facilitate communication and functionality across different OpenHome products. This includes the ability to manage speaker settings, control playback, and access various integrations, potentially fostering a rich user experience in smart home environments.
+The platform abilities leverage the core architecture of OpenHome, ensuring seamless integration with supported devices, allowing users to enhance their interaction in various environments. These abilities may include voice control, connectivity options, and automation, which facilitate enhanced performance and user engagement.
 
 ## current-status
 stub
@@ -23,4 +23,4 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->

@@ -1,27 +1,23 @@
-```markdown
----
+```yaml
 title: Voice-First
 entity_type: concepts
-status: live
-last_updated: 2026-12-11
----
+status: stub
+last_updated: 2026-12-12
+```
 
 ## definition
-Voice-first is an approach to technology that prioritizes voice interactions as the primary means of communication between users and devices. This concept relies on natural language processing and voice recognition to facilitate user engagement through spoken commands rather than traditional input methods like typing.
+Voice-first refers to a technology approach where voice input is prioritized as the primary means of interaction with applications and devices. It emphasizes natural language processing and voice recognition, enabling users to communicate and interact with systems through spoken commands rather than traditional input methods like keyboards or touchscreens.
 
 ## why-it-matters
-Voice-first technology is significant to OpenHome as it enhances user experience by making interactions more accessible and intuitive. By allowing users to control devices and access services using their voice, OpenHome can cater to a wider audience, including those who may have difficulty using conventional interfaces. This approach aligns with the trend towards more natural user experiences in technology.
+Voice-first technology is significant to OpenHome as it enhances accessibility and usability. By allowing users to engage with the platform through voice, it reduces barriers for individuals with disabilities and provides a more intuitive interface for all users. This aligns with OpenHome's goal of creating an inclusive and user-friendly environment.
 
 ## how-it-manifests
-In the OpenHome platform, voice-first interactions can manifest in various ways, including virtual assistants, voice-activated applications, and smart home management systems. Users might give commands to control home automation features, inquire about information, or perform tasks, all initiated through voice rather than touch or visual interfaces.
+In the OpenHome platform, voice-first features can be integrated into various applications, enabling users to execute commands, retrieve information, and control devices through voice. This capability could be utilized in smart home applications, virtual assistants, and other interactive experiences designed within the OpenHome ecosystem.
 
 ## connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
-[[concepts/dead-mans-switch]]
 [[concepts/spatial-intelligence]]
-[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
-```
+<!-- synthesized: 2026-12-12T03:48:18Z -->

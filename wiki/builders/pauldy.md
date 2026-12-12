@@ -3,27 +3,24 @@
 title: builders/pauldy
 entity_type: builder
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 ### who-they-are
-Pauldy is a member of the active community of builders, contributing as both a Homie and a User role. They are involved with developing various integrations and functionalities within the ecosystem.
+Pauldy is an active member of the community and a holder of the devkit, contributing to the ecosystem by developing various abilities.
 
 ### what-they-built
-Details of specific abilities or integrations shipped by Pauldy are currently unavailable.
+Currently, there are no specific details available regarding the abilities or integrations that Pauldy has shipped.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not available
-- GitHub: Not available
-- X: Not available
+- Discord handle: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-[[builders]] 
-[[community]] 
-[[integrations]]
-
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+[[wikilinks]]
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```

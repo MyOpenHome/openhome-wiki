@@ -1,29 +1,27 @@
 ```markdown
 ---
-title: builders/mathieub
+title: mathieub
 entity_type: builders
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 ### who-they-are
-mathieub is a community builder actively engaged in development and integration within the [Homie](https://homie.example.com) ecosystem. They leverage their skills and expertise to contribute to building innovative solutions and enhancing user experiences.
+Mathieu is an active community builder associated with the Homie project. He holds devkit status and is engaged in developing and enhancing various capabilities within the community.
 
 ### what-they-built
-Specific details regarding the abilities or integrations that mathieub has shipped are currently unavailable. More information may be added as their contributions are documented.
+Specific details about what Mathieu has shipped or built are currently not available.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-- Discord: Not provided
-- GitHub: Not provided
-- X: Not provided
+Discord handle: Not specified  
+GitHub: Not specified  
+X: Not specified  
 
-### connects-to
+## connects-to
+[[builders]]  
 [[Homie]]
-[[Developers]]
-[[Integrations]]
-
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```

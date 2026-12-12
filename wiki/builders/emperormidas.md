@@ -3,26 +3,25 @@
 title: builders/emperormidas
 entity_type: builders
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
-## who-they-are
-Emperormidas is an active member of the builder community, focusing on developing integrations and shipping abilities for various platforms within the ecosystem.
+### who-they-are
+Emperormidas is an active community builder in the Homie ecosystem, recognized as a devkit holder. They are engaged in collaborative efforts aimed at shipping innovative abilities.
 
-## what-they-built
-Information regarding specific abilities or integrations shipped by emperormidas is currently unavailable.
+### what-they-built
+Currently, there is no specific information available regarding the abilities or integrations that Emperormidas has shipped.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+### how-to-reach
+No contact information is available for Emperormidas at this time.
 
 ## connects-to
 [[builders]]
-[[integrations]]
-[[community]]
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+[[devkit]]
+[[Homie]]
+
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```

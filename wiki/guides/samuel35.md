@@ -3,21 +3,22 @@
 title: guides/samuel35
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
-## who-they-are
-Information about the background and expertise of samuel35 is currently unavailable.
+### who-they-are
+Samuel35 is a knowledgeable member of the community known for assisting others with various technical aspects.
 
-## what-they-help-with
-samuel35's specialty and areas of assistance have not been specified.
+### what-they-help-with
+Samuel35 specializes in providing guidance and support related to community tools and technologies, including their intricacies and practical applications.
 
-## how-to-reach
-Details regarding how to reach samuel35 are not provided.
+### how-to-reach
+You can reach Samuel35 on Discord for assistance.
 
 ## connects-to
 [[guides]]
-[[Community Guides]]
+[[community-support]]
+[[technical-assistance]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```

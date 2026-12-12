@@ -1,25 +1,27 @@
-```yaml
-title: Roadmap
-entity_type: roadmap/shipped
+```markdown
+---
+title: roadmap/shipped
+entity_type: roadmap
 status: stub
-last_updated: 2026-12-11
-```
+last_updated: 2026-12-12
+---
 
-## what-it-is
-The roadmap outlines the features and milestones associated with the development process, detailing what is coming, what is in progress, and what has been shipped.
+### what-it-is
+The "roadmap/shipped" section includes features or milestones that have been completed or are scheduled for release.
 
-## status
-Currently classified as stub due to insufficient available information.
+### status
+stub
 
-## why-it-matters
-A clear roadmap is essential for guiding development efforts, informing stakeholders of progress, and prioritizing tasks in alignment with user needs and business goals.
+### why-it-matters
+Understanding the features or milestones that have been shipped helps stakeholders track progress and plan for future developments.
 
-## eta
-No specific timelines or estimates are provided in the available information.
+### eta
+Not available.
 
 ## connects-to
+[[roadmap]]
 [[features]]
-[[development]]
-[[project_management]] 
+[[milestones]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->
+```

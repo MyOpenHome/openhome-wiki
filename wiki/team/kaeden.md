@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: "Kaeden"
-entity_type: "team/"
-status: "stub"
-last_updated: 2026-12-11
+title: Kaeden
+entity_type: team
+status: stub
+last_updated: 2026-12-12
 ---
 
 ### who-they-are
-Kaeden is a member of the OpenHome team.
+Kaeden is a core team member at OpenHome, holding the role of Admin. Information about Kaeden's background is currently unavailable.
 
 ### what-they-own
-Information regarding specific areas of the platform that Kaeden leads is not currently available.
+Kaeden leads several areas of the OpenHome platform, but specific details on these areas are not provided at this time.
 
 ### how-to-reach
-Details on reaching Kaeden, including Discord handle or social media accounts, are not currently available.
+Contact information for Kaeden is not currently available.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```

@@ -1,24 +1,22 @@
 ```markdown
 ---
-title: guides/sira
-entity_type: Community Guide
+title: Guides/Sira
+entity_type: guides
 status: stub
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
-## who-they-are
-Sira is a community guide known for their expertise in onboarding new users within the community. They leverage their extensive background and experience to assist others in navigating various challenges.
+### who-they-are
+Information regarding the background and expertise of Sira is currently unavailable.
 
-## what-they-help-with
-Sira specializes in providing guidance related to community tools and best practices for engagement. They are particularly knowledgeable in utilizing specific hardware and APIs that facilitate improved user experience.
+### what-they-help-with
+Sira's specific areas of specialty and the capabilities they offer assistance with remain unspecified at this time.
 
-## how-to-reach
-You can reach Sira on Discord. Their handle is not specified in the current information.
+### how-to-reach
+Sira can be reached via Discord, but specific handle details are not provided.
 
 ## connects-to
-* [[guides]]
-* [[community]]
-* [[onboarding]]
+[[guides]], [[community guides]]
 
-<!-- synthesized: 2026-12-11T03:57:51Z -->
+<!-- synthesized: 2026-12-12T03:48:18Z -->
 ```
