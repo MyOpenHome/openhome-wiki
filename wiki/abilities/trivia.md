@@ -1,30 +1,30 @@
 ```markdown
 ---
-title: Trivia Abilities
+title: abilities/trivia
 entity_type: abilities
 status: stub
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 ### what-it-does
-Trivia abilities provide users with fun and engaging trivia questions and answers, facilitating entertainment and knowledge enhancement during interactions.
+The trivia ability allows users to engage in trivia games and quizzes, testing their knowledge across various topics in an interactive format.
 
 ### how-to-build
-Details on how to create trivia abilities have not been specified. Generally, this would involve integrating a database of trivia questions, a scoring mechanism, and a user interface for interaction.
+Builder notes for creating the trivia ability are currently unspecified.
 
 ### category
 entertainment
 
 ### built-by
-[[builders/trivia-creator]] (placeholder for builder page)
+[[builder page for trivia]]
 
 ### status
 stub
 
-## connects-to
+### connects-to
 [[abilities/aquaprime]]
 [[abilities/deadman-fm]]
 [[abilities/news-brief]]
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

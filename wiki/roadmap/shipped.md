@@ -2,26 +2,26 @@
 ---
 title: roadmap/shipped
 entity_type: roadmap
-status: stub
-last_updated: 2026-12-12
+status: live
+last_updated: 2026-12-13
 ---
 
 ### what-it-is
-The "roadmap/shipped" section includes features or milestones that have been completed or are scheduled for release.
+The "roadmap/shipped" section outlines features or milestones that have been completed and delivered.
 
 ### status
-stub
+shipped
 
 ### why-it-matters
-Understanding the features or milestones that have been shipped helps stakeholders track progress and plan for future developments.
+This section is important as it tracks the progress of developments and helps users understand what has been accomplished within the roadmap.
 
 ### eta
-Not available.
+N/A
 
 ## connects-to
-[[roadmap]]
-[[features]]
-[[milestones]]
+[[roadmap]]  
+[[features]]  
+[[milestones]]  
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

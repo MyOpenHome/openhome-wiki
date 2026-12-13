@@ -3,24 +3,27 @@
 title: builders/freshdelii
 entity_type: builders
 status: stub
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 ### who-they-are
-Freshdeli is a community-focused builder within the Devkit ecosystem, engaging with users and contributing to various projects.
+Freshdelii is a community builder focusing on enhancing interactions within decentralized applications (dApps). They are actively engaged in projects that aim to improve user experience and functionality within the decentralized ecosystem.
 
 ### what-they-built
-Details on specific abilities or integrations that Freshdelii has shipped are currently unavailable.
+As of the last update, there are no specific shipped abilities or integrations documented for Freshdelii. Further detail about their contributions or projects may develop in the future.
 
 ### grant-status
-None
+none
 
 ### how-to-reach
-Discord handle: N/A  
-GitHub: N/A  
-X: N/A  
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[wikilinks]]
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+[[builders]]
+[[decentralized-applications]]
+[[community-initiatives]]
+
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

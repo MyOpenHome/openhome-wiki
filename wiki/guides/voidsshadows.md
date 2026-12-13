@@ -1,25 +1,23 @@
 ```markdown
 ---
-title: Voidsshadows
-entity_type: guides/
-status: stub
-last_updated: 2026-12-12
+title: "guides/voidsshadows"
+entity_type: "Community Guide"
+status: "stub"
+last_updated: 2026-12-13
 ---
 
 ### who-they-are
-Voidsshadows is a community guide known for their expertise and contributions in engaging with other users, particularly in gaming or technical contexts.
+Voidsshadows is a community guide known for their expertise in various domains within the community landscape. Details regarding their personal background and specific qualifications remain unspecified.
 
 ### what-they-help-with
-Voidsshadows specializes in providing support related to unique gaming mechanics, character builds, and optimization strategies that enhance user experience in various games. Their knowledge may also extend to suitable hardware configurations and available APIs.
+Voidsshadows specializes in onboarding new users to the community by providing guidance on relevant tools and resources. However, specific specialties related to abilities, hardware, or APIs have not been detailed.
 
 ### how-to-reach
-You can reach Voidsshadows on Discord.
+Voidsshadows can be contacted through their Discord handle, which has not been provided.
 
 ## connects-to
-[[guides]]  
-[[community-guides]]  
-[[gaming-strategies]]  
-[[hardware-optimization]]  
-
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+[[guides]]
+[[community-guides]]
+[[onboarding]]
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

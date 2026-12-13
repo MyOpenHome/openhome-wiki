@@ -1,28 +1,28 @@
 ```markdown
 ---
 title: builders/shookdt
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 ### who-they-are
-Shookdt is an active developer and community builder in the Homie ecosystem, focusing on enhancing user experiences and functionalities through innovative software solutions.
+Shookdt is an active community builder involved in developing tools and capabilities for the Homie ecosystem. They focus on enhancing the user experience for devkit holders and fostering innovation within the community.
 
 ### what-they-built
-Currently, there are no specific shipped abilities or integrations publicly documented for Shookdt.
+Details about specific abilities or integrations shipped by Shookdt are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-* Discord: Not available
-* GitHub: Not available
-* X: Not available
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
 ## connects-to
-[[Homie]] 
-[[User roles]] 
-[[Devkit]]
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+[[abilities]]
+[[Homie]]
+[[devkit]]
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

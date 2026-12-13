@@ -1,23 +1,26 @@
-```yaml
+```markdown
+---
 title: Voice-First
 entity_type: concepts
 status: stub
-last_updated: 2026-12-12
-```
+last_updated: 2026-12-13
+---
 
 ## definition
-Voice-first refers to a technology approach where voice input is prioritized as the primary means of interaction with applications and devices. It emphasizes natural language processing and voice recognition, enabling users to communicate and interact with systems through spoken commands rather than traditional input methods like keyboards or touchscreens.
+Voice-first refers to the design philosophy where voice interactions are prioritized over traditional interfaces, such as screens and keyboards. It emphasizes the use of voice recognition and natural language processing to facilitate user interactions with technology.
 
 ## why-it-matters
-Voice-first technology is significant to OpenHome as it enhances accessibility and usability. By allowing users to engage with the platform through voice, it reduces barriers for individuals with disabilities and provides a more intuitive interface for all users. This aligns with OpenHome's goal of creating an inclusive and user-friendly environment.
+In the context of OpenHome, adopting a voice-first approach can enhance user experience by making interactions more intuitive and accessible. It allows users to interact with the platform using natural language, which can lower the barrier to entry for less tech-savvy individuals and create a more inclusive digital environment.
 
 ## how-it-manifests
-In the OpenHome platform, voice-first features can be integrated into various applications, enabling users to execute commands, retrieve information, and control devices through voice. This capability could be utilized in smart home applications, virtual assistants, and other interactive experiences designed within the OpenHome ecosystem.
+The voice-first concept may be implemented in various features of the OpenHome platform, including voice commands to control applications, advanced voice search functionalities, and conversational interfaces that allow users to engage with the platform seamlessly through speech.
 
 ## connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
 [[concepts/spatial-intelligence]]
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+<!-- synthesized: 2026-12-13T02:26:27Z -->
+```

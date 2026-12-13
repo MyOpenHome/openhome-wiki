@@ -1,27 +1,25 @@
 ```markdown
 ---
 title: guides/skillstone
-entity_type: Community Guide
+entity_type: guides
 status: stub
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 ### who-they-are
-Skillstone guides are a community-driven group of power users who specialize in onboarding new users to various tools and technologies. They come from diverse backgrounds, bringing expertise in different domains to help others enhance their skills.
+Skillstone is associated with power users within the community who contribute their expertise and experience to help onboard other users.
 
 ### what-they-help-with
-Skillstone guides primarily assist with understanding and navigating the intricacies of various skills and tools. Their specialty includes providing insights into abilities, hardware, APIs, and more.
+They specialize in various aspects such as the use of abilities, hardware, and APIs, making them valuable resources for understanding technical components and user capabilities.
 
 ### how-to-reach
-Connect with Skillstone guides through Discord for assistance and guidance.
+Discord handle information is currently unavailable.
 
 ## connects-to
 [[guides]]
-[[community]]
-[[onboarding]]
 [[abilities]]
 [[hardware]]
 [[APIs]]
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

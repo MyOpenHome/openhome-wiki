@@ -1,27 +1,26 @@
-```markdown
----
-title: "builders/bradymck"
-entity_type: "builders"
-status: "stub"
-last_updated: 2026-12-12
----
+```yaml
+title: bradymck
+entity_type: builders
+status: stub
+last_updated: 2026-12-13
+```
 
-### who-they-are
-Brady McK is an active community builder and developer involved in various projects within the digital ecosystem.
+## who-they-are
+bradymck is a community builder actively engaged in developing integrations and tools within the Homie ecosystem, focusing on enhancing user experiences and capabilities.
 
-### what-they-built
-Specific details about what Brady McK has built or shipped are currently unavailable.
+## what-they-built
+Specific details about the abilities or integrations that bradymck has shipped are not available at this time.
 
-### grant-status
-none
+## grant-status
+stub
 
-### how-to-reach
+## how-to-reach
 - Discord: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
-[[wikilinks]]
+[[users/bradymck]]
+[[ecosystem/homie]]
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
-```
+<!-- synthesized: 2026-12-13T02:26:27Z -->

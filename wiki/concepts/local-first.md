@@ -2,26 +2,26 @@
 ---
 title: Local First
 entity_type: concepts
-status: live
-last_updated: 2026-12-12
+status: stub
+last_updated: 2026-12-13
 ---
 
 ## definition
-Local First refers to an approach where applications prioritize local storage and processing on a user's device over relying on cloud infrastructure. This concept emphasizes offline functionality and data sovereignty, allowing users to access their data regardless of internet connectivity.
+Local First refers to a design philosophy that emphasizes the importance of local data processing and storage, enabling applications to function without a constant internet connection. This approach prioritizes handling data on the user's device before synchronizing with remote servers, ensuring that users maintain control over their data and can access it at any time.
 
 ## why-it-matters
-Local First is relevant to OpenHome because it enhances user control, privacy, and security by minimizing the need for data to be stored or processed in the cloud. By prioritizing local interactions, users can experience more reliable access to their applications and data, even in situations with poor or no internet connectivity.
+In the context of OpenHome, Local First is relevant because it empowers users to have a seamless experience regardless of network conditions. By prioritizing local processing, OpenHome can ensure that users have access to their tools and data at all times, fostering greater autonomy and enhancing user privacy.
 
 ## how-it-manifests
-In the OpenHome platform, Local First manifests through features that enable users to create, modify, and manage their data locally. This approach is implemented in user interfaces and applications that allow for seamless offline use, auto-syncing changes once an internet connection is available. This ensures that user actions are preserved and respected, further enhancing the user experience.
+This concept appears in the OpenHome platform through applications that store user preferences, settings, and data locally while allowing for intermittent synchronization with cloud services. Features such as offline access, rapid response times, and reduced dependency on continuous internet connectivity exemplify the Local First approach within the platform.
 
 ## connects-to
-[[concepts/abilities-as-apps]]
-[[concepts/voice-first]]
-[[concepts/web3-native]]
-[[concepts/dead-mans-switch]]
-[[concepts/spatial-intelligence]]
-[[concepts/grant-program]]
+[[concepts/abilities-as-apps]]  
+[[concepts/voice-first]]  
+[[concepts/web3-native]]  
+[[concepts/dead-mans-switch]]  
+[[concepts/spatial-intelligence]]  
+[[concepts/grant-program]]  
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```

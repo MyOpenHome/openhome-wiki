@@ -1,27 +1,28 @@
 ```markdown
 ---
 title: builders/emperormidas
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 ### who-they-are
-Emperormidas is an active community builder in the Homie ecosystem, recognized as a devkit holder. They are engaged in collaborative efforts aimed at shipping innovative abilities.
+EmperorMidas is a member of the active community builders, holding both Homie and User roles. They are involved in developing integrations that enhance the user experience and functionality within their ecosystem.
 
 ### what-they-built
-Currently, there is no specific information available regarding the abilities or integrations that Emperormidas has shipped.
+No specific abilities or integrations have been documented as shipped by EmperorMidas at this time.
 
 ### grant-status
 none
 
 ### how-to-reach
-No contact information is available for Emperormidas at this time.
+Discord handle: Not provided  
+GitHub: Not provided  
+X: Not provided  
 
 ## connects-to
-[[builders]]
-[[devkit]]
-[[Homie]]
+[[Abilities]]
+[[Integrations]]
 
-<!-- synthesized: 2026-12-12T03:48:18Z -->
+<!-- synthesized: 2026-12-13T02:26:27Z -->
 ```
