@@ -3,17 +3,17 @@
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 ### definition
-Spatial intelligence refers to the ability to visualize and manipulate spatial relationships and navigate through environments effectively. It encompasses skills related to understanding physical spaces and the relationships between objects within those spaces.
+Spatial intelligence refers to the ability to visualize and manipulate objects and space in three dimensions. It involves understanding how objects relate to one another within an environment and conceptualizing space in a way that allows for effective navigation and problem-solving.
 
 ### why-it-matters
-In the context of OpenHome, spatial intelligence is crucial for enhancing user interaction with the platform. It enables seamless navigation through digital environments, allowing users to comprehend and interact with spatial layouts intuitively.
+In the context of OpenHome, spatial intelligence is crucial as it enhances user experience through intuitive interactions with spatial data and physical environments. This concept bridges the physical and digital worlds, enabling users to interact with their homes and surroundings in a more meaningful way.
 
 ### how-it-manifests
-While specific implementations of spatial intelligence within OpenHome are not detailed, it is anticipated that features leveraging this concept will facilitate better user experiences, such as improved navigation, augmented reality applications, or spatial mapping functionalities.
+While specific applications of spatial intelligence within the OpenHome platform are not detailed, it can be inferred that features such as spatial navigation in smart home configurations, augmented reality applications for home design, or physical space representation in virtual environments would embody this concept.
 
 ### connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +23,5 @@ While specific implementations of spatial intelligence within OpenHome are not d
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-13T02:26:27Z -->
+<!-- synthesized: 2026-12-14T02:13:36Z -->
 ```

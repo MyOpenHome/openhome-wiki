@@ -3,17 +3,17 @@
 title: Local First
 entity_type: concepts
 status: stub
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 ## definition
-Local First refers to a design philosophy that emphasizes the importance of local data processing and storage, enabling applications to function without a constant internet connection. This approach prioritizes handling data on the user's device before synchronizing with remote servers, ensuring that users maintain control over their data and can access it at any time.
+Local first is a design philosophy that prioritizes storing data and performing operations on users' devices rather than relying heavily on cloud services. This approach ensures that applications can operate with greater speed and resilience, minimizing the impact of network disruptions.
 
 ## why-it-matters
-In the context of OpenHome, Local First is relevant because it empowers users to have a seamless experience regardless of network conditions. By prioritizing local processing, OpenHome can ensure that users have access to their tools and data at all times, fostering greater autonomy and enhancing user privacy.
+Local first is relevant to OpenHome as it enhances user autonomy and control over their data. By enabling applications to work effectively offline, this concept supports the goal of a more decentralized and user-empowered environment, improving accessibility and usability in diverse contexts.
 
 ## how-it-manifests
-This concept appears in the OpenHome platform through applications that store user preferences, settings, and data locally while allowing for intermittent synchronization with cloud services. Features such as offline access, rapid response times, and reduced dependency on continuous internet connectivity exemplify the Local First approach within the platform.
+Within the OpenHome platform, the local first approach can be seen in features that allow applications to function independently without consistent internet access, facilitating seamless transitions between online and offline modes.
 
 ## connects-to
 [[concepts/abilities-as-apps]]  
@@ -23,5 +23,5 @@ This concept appears in the OpenHome platform through applications that store us
 [[concepts/spatial-intelligence]]  
 [[concepts/grant-program]]  
 
-<!-- synthesized: 2026-12-13T02:26:27Z -->
+<!-- synthesized: 2026-12-14T02:13:36Z -->
 ```

@@ -1,27 +1,25 @@
 ```markdown
 ---
 title: pmckelvy
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
-### who-they-are
-pmckelvy is an active community builder within the devkit ecosystem. They are involved in enhancing the capabilities and functions available to users and developers.
+## who-they-are
+Information about pmckelvy's background and what they are building is currently unavailable.
 
-### what-they-built
-Details on specific abilities or integrations shipped by pmckelvy are currently not available.
+## what-they-built
+Details on the abilities or integrations shipped by pmckelvy are not currently documented.
 
-### grant-status
-none
+## grant-status
+Status of grant applications or funding for pmckelvy is unknown.
 
-### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+## how-to-reach
+No contact information, such as Discord handle or links to GitHub or X, is currently available.
 
 ## connects-to
-[[abilities]] 
+[[wikilink to related abilities]] 
 
-<!-- synthesized: 2026-12-13T02:26:27Z -->
+<!-- synthesized: 2026-12-14T02:13:36Z -->
 ```

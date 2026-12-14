@@ -1,27 +1,25 @@
-```markdown
----
+```yaml
 title: builders/pauldy
 entity_type: builder
 status: stub
-last_updated: 2026-12-13
----
+last_updated: 2026-12-14
+```
 
-### who-they-are
-Pauldy is a member of the builders community, holding a devkit and engaged in shipping abilities within the ecosystem.
+## who-they-are
+Pauldy is an active member of the community involved in building and developing integrations for the platform. Further details about their background or specific projects are not available at this time.
 
-### what-they-built
-Details on specific abilities or integrations developed by Pauldy are currently unavailable.
+## what-they-built
+Information on specific abilities or integrations that Pauldy has shipped is currently lacking.
 
-### grant-status
-None
+## grant-status
+none
 
-### how-to-reach
-- Discord: Not provided
-- GitHub: Not provided
-- X: Not provided
+## how-to-reach
+Discord handle, GitHub, and X accounts are not provided.
 
 ## connects-to
-[[abilities]] 
+[[builders]]  
+[[community]]  
+[[integrations]]
 
-<!-- synthesized: 2026-12-13T02:26:27Z -->
-```
+<!-- synthesized: 2026-12-14T02:13:36Z -->

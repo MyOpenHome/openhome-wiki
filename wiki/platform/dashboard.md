@@ -1,18 +1,18 @@
 ```markdown
 ---
 title: Platform Dashboard
-entity_type: platform
+entity_type: platform/dashboard
 status: stub
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
-### what-it-is
-The platform/dashboard is a central interface for managing and overseeing the functionalities and features of the OpenHome ecosystem.
+## what-it-is
+The Platform Dashboard is a user interface component of the OpenHome ecosystem, designed to provide users with a central location to view and manage their connected devices and services.
 
-### how-it-works
-The dashboard provides users with a visual representation of various data and settings related to the OpenHome platform. It allows users to configure devices, monitor system performance, and access additional tools that enhance user experience. The exact functionalities and user interactions within the dashboard are currently unspecified.
+## how-it-works
+While detailed functionality is not provided, the dashboard typically enables users to interact with various elements of the OpenHome platform, showcasing settings, alerts, and device statuses.
 
-### current-status
+## current-status
 stub
 
 ## connects-to
@@ -24,5 +24,5 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-13T02:26:27Z -->
+<!-- synthesized: 2026-12-14T02:13:36Z -->
 ```

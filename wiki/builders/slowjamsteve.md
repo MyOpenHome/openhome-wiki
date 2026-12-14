@@ -1,24 +1,26 @@
 ```markdown
 ---
-title: slowjamsteve
-entity_type: builders/
+title: builders/slowjamsteve
+entity_type: builder
 status: stub
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
-## who-they-are
-Slowjamsteve is an active community builder in the homies ecosystem. Their background and specific focus on what they are building is currently unspecified.
+### who-they-are
+Slowjamsteve is an active community builder involved in various initiatives. Additional specific background details and the types of projects they are focused on have yet to be documented.
 
-## what-they-built
-Information regarding the specific abilities or integrations that Slowjamsteve has shipped is not available at this time.
+### what-they-built
+Currently, there are no specific shipped abilities or integrations attributed to Slowjamsteve. Further contributions and projects are pending documentation.
 
-## grant-status
-The grant status for Slowjamsteve is not known.
+### grant-status
+none
 
-## how-to-reach
-Details for reaching Slowjamsteve, including their Discord handle, GitHub, and X, are currently unavailable.
+### how-to-reach
+- Discord handle: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
 [[wikilinks]]
-<!-- synthesized: 2026-12-13T02:26:27Z -->
+<!-- synthesized: 2026-12-14T02:13:36Z -->
 ```
