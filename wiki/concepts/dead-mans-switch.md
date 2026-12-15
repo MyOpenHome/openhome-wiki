@@ -3,17 +3,17 @@
 title: Dead Man's Switch
 entity_type: concepts
 status: stub
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 ### definition
-A dead man's switch is a safety feature that ensures a system or process is maintained or terminated if a specific condition is not met, typically involving an operator's presence or activity. In a digital context, it serves as a mechanism to activate certain actions or notifications in the absence or inactivity of the user.
+A dead man's switch is a mechanism that triggers an action if the operator becomes incapacitated or unresponsive. This concept is typically used for ensuring the continuity of operations or activating safeguards that depend on the presence or activity of a user.
 
 ### why-it-matters
-In the context of OpenHome, a dead man's switch can be crucial for ensuring user control and maintaining the integrity and security of automated processes. It can prevent unauthorized access and ensure that actions contingent on user engagement are properly managed to uphold user agency and system reliability.
+In the context of OpenHome, a dead man's switch is significant as it can provide assurances and safety measures for users. It can serve to protect user data or prevent unauthorized access in the event that the user is unable to interact with their account or device, enhancing overall security and trust in the platform.
 
 ### how-it-manifests
-Within the OpenHome platform, the dead man's switch concept may arise in various user interactions or automated processes where user presence is critical for operation, such as automated home systems. It could be implemented in applications that require confirmation of user intent over a period to trigger certain actions or to secure personal data.
+While specific implementations within the OpenHome platform may not be documented, the dead man's switch concept can theoretically appear in scenarios where user verification is required for access or when certain automated processes need to be validated by user interaction. For example, a user might configure settings to trigger notifications or data destruction if they stop interacting with the platform over a defined period.
 
 ### connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +23,5 @@ Within the OpenHome platform, the dead man's switch concept may arise in various
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+<!-- synthesized: 2026-12-15T08:04:14Z -->
 ```

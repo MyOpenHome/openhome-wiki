@@ -3,27 +3,27 @@
 title: bradymck
 entity_type: builders
 status: stub
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 ## who-they-are
-bradymck is an active community builder engaged in enhancing the development ecosystem. They participate as a Homie and hold developer kit tokens, focusing on delivering innovative solutions and integrations.
+bradymck is an active community builder involved in the development and integration of tools and capabilities within the ecosystem.
 
 ## what-they-built
-Details about specific shipped abilities or integrations by bradymck are currently unavailable.
+Information about specific abilities or integrations that bradymck has shipped is currently unavailable.
 
 ## grant-status
 none
 
 ## how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Discord: Unknown  
+GitHub: Unknown  
+X: Unknown  
 
 ## connects-to
-[[developers]]  
-[[community builders]]  
-[[Homie]]  
+[[builders]]
+[[abilities]]
+[[integrations]]
 
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+<!-- synthesized: 2026-12-15T08:04:14Z -->
 ```

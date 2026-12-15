@@ -1,29 +1,29 @@
 ```markdown
 ---
 title: builders/xtremegamer007
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 ### who-they-are
-xtremegamer007 is an active member of the builders community, identified by their Homie and User roles, and is known for holding devkits. 
+XtremeGamer007 is an active member of the builders community, recognized for their contributions and engagement. They are working on various projects related to gaming and integration within the community.
 
 ### what-they-built
-Information regarding specific abilities or integrations that xtremegamer007 has shipped is currently unavailable.
+Currently, there are no specific details available regarding the abilities or integrations that XtremeGamer007 has shipped. Further information might be provided with additional updates.
 
 ### grant-status
-None
+none
 
 ### how-to-reach
-- Discord handle: Not provided
-- GitHub: Not provided
-- X (formerly Twitter): Not provided
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
-## connects-to
+### connects-to
 [[builders]]
-[[devkit]]
-[[community builders]]
+[[gaming integrations]]
+[[community contributions]]
 
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+<!-- synthesized: 2026-12-15T08:04:14Z -->
 ```

@@ -1,25 +1,28 @@
 ```markdown
 ---
-title: Emperormidas
+title: "Emperor Midas"
 entity_type: builders
 status: stub
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 ### who-they-are
-Emperormidas is a member of the active community of builders within the DevKit ecosystem. Details about their background and specific initiatives they are pursuing have not been provided.
+Emperor Midas is a community builder known for engaging with devkit holders and contributing to the builder ecosystem. Specific details about their background and current projects remain limited.
 
 ### what-they-built
-There is currently no information available regarding the abilities or integrations that Emperormidas has shipped.
+No specific abilities or integrations that they have shipped are documented at this time.
 
 ### grant-status
-The grant status for Emperormidas is not specified.
+none
 
 ### how-to-reach
-Emperormidas' contact information, such as their Discord handle, GitHub, or X accounts, is not available at this time.
+- Discord handle: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-There are no related pages to connect to at this moment.
-
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+[[devkit]]
+[[community builders]]
+[[integrations]]
+<!-- synthesized: 2026-12-15T08:04:14Z -->
 ```

@@ -1,19 +1,19 @@
 ```markdown
 ---
-title: OpenHome
+title: OpenHome Platform
 entity_type: platform
-status: live
-last_updated: 2026-12-14
+status: beta
+last_updated: 2026-12-15
 ---
 
-## what-it-is
-OpenHome is a platform designed for creating and managing interconnected home devices and services, offering seamless communication and integration across various smart home products.
+### what-it-is
+OpenHome is an innovative platform designed to facilitate seamless integration and interaction among various smart devices, particularly within the home environment. It aims to enhance the connected home experience by providing compatibility and interoperability among different devices and services.
 
-## how-it-works
-OpenHome operates by providing a unified framework that enables different devices and applications to communicate over a shared network. It utilizes standard protocols which allow for the integration of diverse components, including speakers, voice assistants, and other smart devices. Through a centralized dashboard, users can manage their devices, set preferences, and create automation routines to enhance their home environment.
+### how-it-works
+OpenHome operates by employing a range of protocols and standards that allow devices to communicate and share functionalities. It emphasizes user-friendliness, enabling users to control their devices through various interfaces including mobile apps and web dashboards. The platform supports multiple device types and functionalities, making it possible for users to create customized automated routines that enhance their living spaces. 
 
-## current-status
-live
+### current-status
+beta
 
 ## connects-to
 [[platform/speakers]]
@@ -24,5 +24,5 @@ live
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+<!-- synthesized: 2026-12-15T08:04:14Z -->
 ```

@@ -1,28 +1,29 @@
 ```markdown
 ---
-title: mathieub
-entity_type: builders
+title: builders/mathieub
+entity_type: builder
 status: stub
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
-### who-they-are
-Mathieub is a member of the builders community, distinguished by their role as a developer and holder of a development kit. They are focused on creating innovative integrations and capabilities within their domain.
+# who-they-are
+mathieub is an active member of the community involved in developing innovative solutions using Devkit technologies. Their focus appears to be on enhancing user engagement and building effective integrations.
 
-### what-they-built
-Specific details regarding the abilities or integrations that Mathieub has shipped are currently unavailable.
+# what-they-built
+Detailed information about specific abilities or integrations that mathieub has shipped is currently unavailable.
 
-### grant-status
+# grant-status
 none
 
-### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+# how-to-reach
+Discord: Not Specified  
+GitHub: Not Specified  
+X: Not Specified  
 
 ## connects-to
 [[builders]]
-[[integrations]]
-[[devkit]]
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+[[Devkit]]
+[[community builders]]
+
+<!-- synthesized: 2026-12-15T08:04:14Z -->
 ```

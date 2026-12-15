@@ -1,25 +1,27 @@
-```yaml
+```markdown
+---
 title: builders/joyboyo42
 entity_type: builder
 status: stub
-last_updated: 2026-12-14
-```
+last_updated: 2026-12-15
+---
 
-## who-they-are
-Joyboyo42 is an active community builder and devkit holder, contributing to the development of various abilities within the community.
+### who-they-are
+Joyboyo42 is an active community builder who holds a devkit and is involved in creating various tools and integrations within the community.
 
-## what-they-built
-Detailed information on specific abilities or integrations that Joyboyo42 has shipped is currently unavailable.
+### what-they-built
+Specific details about the abilities or integrations shipped by Joyboyo42 are currently unavailable.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-- Discord: Not specified
+### how-to-reach
+- Discord handle: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
 [[abilities]]
-
-<!-- synthesized: 2026-12-14T02:13:36Z -->
+[[community_builders]]
+<!-- synthesized: 2026-12-15T08:04:14Z -->
+```
