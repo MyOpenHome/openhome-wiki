@@ -1,21 +1,21 @@
 ```markdown
 ---
-title: Dead Man's Switch
+title: concepts/dead-mans-switch
 entity_type: concepts
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
-### definition
-A dead man's switch is a mechanism that triggers an action if the operator becomes incapacitated or unresponsive. This concept is typically used for ensuring the continuity of operations or activating safeguards that depend on the presence or activity of a user.
+## definition
+A dead man's switch is a safety mechanism that automatically triggers an action when a user is unable to perform it, typically due to incapacitation or death. In digital contexts, it ensures tasks and responsibilities continue in the absence of their primary executor.
 
-### why-it-matters
-In the context of OpenHome, a dead man's switch is significant as it can provide assurances and safety measures for users. It can serve to protect user data or prevent unauthorized access in the event that the user is unable to interact with their account or device, enhancing overall security and trust in the platform.
+## why-it-matters
+In the realm of OpenHome, dead man's switches are relevant for continuity and reliability, particularly in environments where system control and data must remain accessible or functional even when the primary user is no longer present. This concept is crucial for ensuring the resilience and dependability of user-controlled systems.
 
-### how-it-manifests
-While specific implementations within the OpenHome platform may not be documented, the dead man's switch concept can theoretically appear in scenarios where user verification is required for access or when certain automated processes need to be validated by user interaction. For example, a user might configure settings to trigger notifications or data destruction if they stop interacting with the platform over a defined period.
+## how-it-manifests
+While specific implementations of dead man's switches within the OpenHome platform are not detailed, the concept can appear in scenarios such as automated task management, asset control, or data sharing protocols, where automatic decision-making processes kick in if the user fails to respond or engage over a predetermined period.
 
-### connects-to
+## connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
@@ -23,5 +23,5 @@ While specific implementations within the OpenHome platform may not be documente
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

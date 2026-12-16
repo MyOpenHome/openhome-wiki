@@ -1,28 +1,23 @@
-```markdown
----
+```yaml
 title: platform/live-editor
-entity_type: platform
+entity_type: wiki_page
 status: stub
-last_updated: 2026-12-15
----
+last_updated: 2026-12-16
+```
 
 ### what-it-is
-The live editor is a feature within the OpenHome platform that allows users to make real-time edits and adjustments to their setup and configurations.
+The Live Editor is a component of the OpenHome platform that allows users to create and modify content in real time.
 
 ### how-it-works
-The live editor provides an interactive user interface that connects to various components of the OpenHome ecosystem, enabling dynamic changes without requiring a full system restart or redeployment.
+Details on the technical functionality and user interactions of the Live Editor are not specified in the available information, leading to an incomplete understanding of its specific features and implementation.
 
 ### current-status
 stub
 
 ## connects-to
 [[platform/openhome]]
-[[platform/speakers]]
-[[platform/abilities]]
 [[platform/dashboard]]
-[[platform/voice-ai]]
-[[platform/local-link]]
 [[platform/marketplace]]
+[[platform/abilities]]
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
-```
+<!-- synthesized: 2026-12-16T04:52:51Z -->

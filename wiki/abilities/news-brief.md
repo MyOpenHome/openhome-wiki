@@ -3,22 +3,22 @@
 title: abilities/news-brief
 entity_type: abilities
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
-### what-it-does
-The "news-brief" ability provides users with succinct summaries of current events and news articles, designed to keep them informed without requiring extensive reading.
+## what-it-does
+The "news-brief" ability provides users with brief summaries of the latest news updates. It aims to keep users informed with concise information from various sources.
 
-### how-to-build
-Details on the specific API surface and building instructions for the "news-brief" ability are currently unavailable.
+## how-to-build
+Details on the API surface and specific building instructions for the "news-brief" ability are currently not available.
 
-### category
+## category
 utility
 
-### built-by
-[[Builder Name Placeholder]]
+## built-by
+[[builder page not provided]]
 
-### status
+## status
 stub
 
 ## connects-to
@@ -26,5 +26,5 @@ stub
 [[abilities/deadman-fm]]
 [[abilities/trivia]]
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

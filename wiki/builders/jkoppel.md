@@ -1,25 +1,28 @@
 ```markdown
 ---
-title: Builders: jkoppel
+title: jkoppel
 entity_type: builders
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-jkoppel is an active member of the community focused on building and shipping abilities within the platform. Details about their background and specific projects currently in development are not available.
+jkoppel is an active community builder focused on developing and enhancing integration capabilities within the community.
 
 ### what-they-built
-Information on specific abilities or integrations that jkoppel has shipped is not provided.
+Specific details on abilities or integrations that jkoppel has shipped are currently not available.
 
 ### grant-status
-Unknown
+none
 
 ### how-to-reach
-Contact details for jkoppel, including Discord handle, GitHub, or X, are not disclosed.
+Discord: Not provided  
+GitHub: Not provided  
+X: Not provided  
 
 ## connects-to
-No connections to abilities available.
+[[abilities]]  
+[[integrations]]  
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

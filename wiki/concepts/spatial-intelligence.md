@@ -1,27 +1,27 @@
 ```markdown
 ---
 title: Spatial Intelligence
-entity_type: concepts/
+entity_type: concepts
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ## definition
-Spatial intelligence refers to the ability to visualize and manipulate spatial relationships and understand the spatial arrangement of objects. It encompasses skills such as mental mapping, navigation, and the ability to think in three dimensions.
+Spatial intelligence refers to the ability to visualize and manipulate spatial relationships among objects, which can involve understanding and reasoning about distances, areas, volumes, and spatial transformations.
 
 ## why-it-matters
-In the context of OpenHome, spatial intelligence is crucial for creating intuitive user experiences that facilitate navigation and interaction within virtual environments. It enhances the capability of users to engage with the platform in a meaningful way, thereby improving usability and accessibility.
+Spatial intelligence is critical for enhancing user interactions within OpenHome, allowing users to manipulate and interact with their environment effectively. It contributes to creating intuitive user experiences that are rooted in how users perceive and move through space.
 
 ## how-it-manifests
-While specific implementations of spatial intelligence within OpenHome are not detailed, it can be expected to appear in features related to location-based services, augmented reality interactions, and the overall design of spatial interfaces that users engage with. Effectively harnessing spatial intelligence can significantly impact how users perceive and utilize diverse spatial data.
+In the OpenHome platform, spatial intelligence may manifest in features related to augmented reality (AR), virtual reality (VR), and various interfaces that allow users to navigate and interact with their spatial environment. This includes functionalities that enable mapping physical spaces and creating interactive elements that users can engage with based on their physical location.
 
 ## connects-to
-- [[concepts/abilities-as-apps]]
-- [[concepts/voice-first]]
-- [[concepts/local-first]]
-- [[concepts/web3-native]]
-- [[concepts/dead-mans-switch]]
-- [[concepts/grant-program]]
+[[concepts/abilities-as-apps]]  
+[[concepts/voice-first]]  
+[[concepts/local-first]]  
+[[concepts/web3-native]]  
+[[concepts/dead-mans-switch]]  
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

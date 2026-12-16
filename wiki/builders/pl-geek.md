@@ -3,27 +3,25 @@
 title: builders/pl-geek
 entity_type: builders
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-pl-geek is an active community builder involved in developing integrations and abilities for the platform.
+pl-geek is an active community builder known within the Homie ecosystem, focusing on shipping various integrations and capabilities that enhance user experiences.
 
 ### what-they-built
-Information on specific abilities or integrations that pl-geek has shipped is currently not available.
+Details on specific abilities or integrations that pl-geek has shipped are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not provided  
-GitHub: Not provided  
-X: Not provided  
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[builders]]
-[[community]]
-[[integrations]]
-
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+[[wikilink-to-related-ability-1]]
+[[wikilink-to-related-ability-2]]
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

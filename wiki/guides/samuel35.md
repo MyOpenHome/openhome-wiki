@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Samuel35
-entity_type: guides/
+title: guides/samuel35
+entity_type: Community Guide
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Samuel35 is a community guide known for helping onboard new users within the community. While specific background and expertise details are not available, he is recognized for contributing to the community's collective knowledge.
+Samuel35 is a power user within the community, known for their extensive experience and expertise.
 
 ### what-they-help-with
-Details regarding Samuel35's specialties, such as abilities, hardware, and APIs, have not been provided. More specific information about his areas of expertise is needed to fully understand what he focuses on within the community.
+They specialize in onboarding new users, providing assistance with various tools and resources available in the community. Their specific areas of expertise are currently unspecified.
 
 ### how-to-reach
-Samuel35 can be reached through Discord; however, his specific Discord handle is not available in the data provided.
+Connect with Samuel35 on Discord to seek assistance or guidance.
 
 ## connects-to
-[[guides]]
-[[community guides]]
-[[onboarding]]
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+[[guides]]  
+[[community-guide-role]]  
+
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

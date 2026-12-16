@@ -1,28 +1,28 @@
 ```markdown
 ---
-title: "Emperor Midas"
+title: Emperormidas
 entity_type: builders
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Emperor Midas is a community builder known for engaging with devkit holders and contributing to the builder ecosystem. Specific details about their background and current projects remain limited.
+Emperormidas is an active community builder who holds DevKit abilities within the Homie ecosystem. Their contributions focus on enhancing community engagement and collaborating on project developments.
 
 ### what-they-built
-No specific abilities or integrations that they have shipped are documented at this time.
+Information regarding specific abilities or integrations shipped by Emperormidas is currently not available.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord handle: Not specified
+- Discord: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
-[[devkit]]
-[[community builders]]
-[[integrations]]
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+[[Homie]]
+[[DevKit]]
+
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

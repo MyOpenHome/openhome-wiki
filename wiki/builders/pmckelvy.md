@@ -1,28 +1,25 @@
 ```markdown
 ---
 title: pmckelvy
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-pmckelvy is recognized as an active community builder involved in developing innovative projects within their ecosystem. Information about their specific background or the exact nature of their projects is currently limited.
+No specific background information available on pmckelvy. Information on what they are building is also not provided.
 
 ### what-they-built
-Details regarding specific abilities or integrations that pmckelvy has shipped are not available at this time.
+Details about any shipped abilities or integrations by pmckelvy are not available.
 
 ### grant-status
-None
+No information is available regarding grant status for pmckelvy.
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Contact information is not provided for pmckelvy.
 
 ## connects-to
-[[wikilink-to-ability1]]
-[[wikilink-to-ability2]]
+No connections or relevant links to abilities are available.
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

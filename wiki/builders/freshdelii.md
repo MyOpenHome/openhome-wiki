@@ -1,28 +1,25 @@
 ```markdown
 ---
 title: builders/freshdelii
-entity_type: community_builder
+entity_type: builders
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Freshdelii is a community builder involved in shipping abilities within the developer kit ecosystem.
+Freshdelii is an active member of the community of builders focused on creating innovative structures and solutions within the developer ecosystem.
 
 ### what-they-built
-Details on specific shipped abilities or integrations are currently unavailable.
+Further details on specific abilities or integrations built by Freshdelii are not currently available.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+Currently lacking specific contact information for Freshdelii, including Discord handles, GitHub, or other platforms.
 
 ## connects-to
-[[abilities]]
-[[developer_community]]
-[[shipping]]
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+[[wikilink to abilities]]
+
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

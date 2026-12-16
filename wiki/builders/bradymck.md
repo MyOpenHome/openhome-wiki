@@ -3,27 +3,26 @@
 title: bradymck
 entity_type: builders
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
-## who-they-are
-bradymck is an active community builder involved in the development and integration of tools and capabilities within the ecosystem.
+### who-they-are
+bradymck is a community builder involved in the development of various digital tools and integrations within the ecosystem.
 
-## what-they-built
-Information about specific abilities or integrations that bradymck has shipped is currently unavailable.
+### what-they-built
+Currently, there are no specific details available regarding the abilities or integrations that bradymck has shipped.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-Discord: Unknown  
-GitHub: Unknown  
-X: Unknown  
+### how-to-reach
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-[[builders]]
 [[abilities]]
 [[integrations]]
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

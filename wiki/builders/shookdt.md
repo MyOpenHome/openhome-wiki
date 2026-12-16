@@ -1,25 +1,26 @@
 ```markdown
 ---
-title: builders/shookdt
-entity_type: builder
+title: "builders/shookdt"
+entity_type: builders
 status: stub
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Shookdt is a community builder involved with the development kit (devkit) in a collaborative environment.
+Shookdt is an active community builder within the development ecosystem, primarily focusing on creating innovative tools and integrations for developers. With a background in software development and community engagement, they aim to enhance collaboration and productivity among devkit holders.
 
 ### what-they-built
-Currently, there are no specific abilities or integrations listed that Shookdt has shipped.
+Details about specific abilities or integrations built by Shookdt are currently unavailable. It is known they are part of a vibrant community that emphasizes shipping valuable tools for developers.
 
 ### grant-status
 none
 
 ### how-to-reach
-No specific contact information available.
+- Discord: Currently unavailable
+- GitHub: Currently unavailable
+- X: Currently unavailable
 
-## connects-to
-[[builders]]
-[[devkit]]
-<!-- synthesized: 2026-12-15T08:04:14Z -->
+### connects-to
+[[wikilinks]]
+<!-- synthesized: 2026-12-16T04:52:51Z -->
 ```

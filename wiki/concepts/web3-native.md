@@ -1,19 +1,18 @@
-```markdown
----
-title: Web3 Native
+```yaml
+title: Web3-Native
 entity_type: concepts
 status: stub
-last_updated: 2026-12-15
----
+last_updated: 2026-12-16
+```
 
 ## definition
-Web3 native refers to applications and platforms that are built directly on decentralized protocols and technologies, emphasizing user ownership, privacy, and peer-to-peer interactions. In a Web3 native ecosystem, users have more control over their data and digital identities compared to traditional web platforms.
+Web3-native refers to applications, platforms, and technologies that are built using decentralized protocols and are designed to operate in a Web3 ecosystem, which emphasizes user ownership, privacy, and blockchain integration.
 
 ## why-it-matters
-Web3 native concepts are crucial to OpenHome as they align with the principles of decentralization and user empowerment. By prioritizing user ownership and engagement, OpenHome aims to create an ecosystem that fosters trust and transparency among its users.
+Web3-native concepts are essential within OpenHome as they align with the platform's vision of decentralization and user empowerment. By utilizing Web3 technologies, OpenHome can provide users with enhanced control over their data and interactions, fostering a more transparent and secure environment.
 
 ## how-it-manifests
-On the OpenHome platform, the web3-native approach is reflected in features that allow users to have ownership over their content, engage with decentralized applications, and interact with a community that prioritizes privacy and security. This includes functionalities related to self-sovereign identity and secure data exchanges.
+In OpenHome, web3-native features may manifest through the integration of decentralized identity systems, user-controlled data storage, and blockchain-based transactions that facilitate trustless interactions among users. This enables a seamless experience while ensuring that users maintain ownership of their digital assets.
 
 ## connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +22,4 @@ On the OpenHome platform, the web3-native approach is reflected in features that
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-15T08:04:14Z -->
-```
+<!-- synthesized: 2026-12-16T04:52:51Z -->
