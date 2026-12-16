@@ -7,17 +7,16 @@ last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Samuel35 is a power user within the community, known for their extensive experience and expertise.
+Samuel35 is a community guide known for their contributions in assisting new users within the community.
 
 ### what-they-help-with
-They specialize in onboarding new users, providing assistance with various tools and resources available in the community. Their specific areas of expertise are currently unspecified.
+Samuel35 specializes in onboarding new members and providing guidance on utilizing various community resources effectively.
 
 ### how-to-reach
-Connect with Samuel35 on Discord to seek assistance or guidance.
+You can reach Samuel35 on Discord.
 
 ## connects-to
-[[guides]]  
-[[community-guide-role]]  
+[[guides]]
 
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

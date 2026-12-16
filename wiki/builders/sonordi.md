@@ -1,27 +1,26 @@
 ```markdown
 ---
-title: builders/sonordi
-entity_type: builders
-status: stub
+title: "builders/sonordi"
+entity_type: "builder"
+status: "stub"
 last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Sonordi is an active member of the community, participating in various developmental efforts. They are engaged in creating innovative solutions within the ecosystem.
+Sonordi is an active community builder involved in developing capabilities within the ecosystem, focusing on integrating and enhancing user experiences.
 
 ### what-they-built
-Details on specific shipped abilities or integrations by Sonordi are currently unavailable.
+Details about specific abilities or integrations that Sonordi has shipped are currently unavailable.
 
 ### grant-status
-Grant status information for Sonordi is unknown at this time.
+none
 
 ### how-to-reach
 - Discord handle: Not provided
 - GitHub: Not provided
-- X (formerly Twitter): Not provided
+- X: Not provided
 
-### connects-to
-Currently, there are no known connections to specific abilities or integrations.
-
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+## connects-to
+[[wikilinks]]
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

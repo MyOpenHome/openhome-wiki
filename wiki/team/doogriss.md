@@ -7,17 +7,17 @@ last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Doogriss is a member of the OpenHome team, serving in an administrative role. Background information regarding their previous experience and expertise is currently not available.
+Role at OpenHome: Not specified. Background: Not specified.
 
 ### what-they-own
-Details about the specific areas of the OpenHome platform that Doogriss leads are not provided at this time.
+Areas of the platform they lead: Not specified.
 
 ### how-to-reach
-No contact information is available for reaching Doogriss, including Discord handle or X/Twitter account.
+Contact details: Not specified.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-16T04:52:51Z --> 
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

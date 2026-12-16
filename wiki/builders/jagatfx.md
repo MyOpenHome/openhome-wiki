@@ -1,29 +1,28 @@
 ```markdown
 ---
-title: Builders Jagatfx
+title: builders/jagatfx
 entity_type: builders
 status: stub
 last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Jagatfx is a community builder known for their engagement and contributions to the development ecosystem. They are part of a vibrant group focused on enhancing functionalities within various projects, particularly those involving devkit technologies.
+Jagatfx is an active member of the community, recognized for their contributions and involvement within the builder ecosystem.
 
 ### what-they-built
-Specific information regarding the abilities or integrations shipped by Jagatfx is currently unavailable.
+Information regarding specific abilities or integrations built by Jagatfx is not available at this time.
 
 ### grant-status
-none
+Stub
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+- Discord: Unknown
+- GitHub: Unknown
+- X: Unknown
 
 ## connects-to
-[[abilities]]
-[[community builders]]
-[[devkit integrations]]
+[[builders]]
+[[community-builders]]
 
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

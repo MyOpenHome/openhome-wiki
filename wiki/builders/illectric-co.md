@@ -1,29 +1,30 @@
 ```markdown
 ---
-title: Illectric Co
-entity_type: builders
-status: stub
+title: Illectric Co.
+entity_type: builders/
+status: live
 last_updated: 2026-12-16
 ---
 
-### who-they-are
-Illectric Co is an active community builder focused on developing capabilities within the ecosystem. They are involved in creating solutions that enhance user experiences and interactions.
+## who-they-are
+Illectric Co. is a group of active community builders involved in developing tools and solutions within the electric industry, focusing on energy efficiency and innovative technology applications.
 
-### what-they-built
-Information regarding specific abilities or integrations that Illectric Co has shipped is currently unavailable.
+## what-they-built
+Illectric Co. has shipped several abilities and integrations aimed at enhancing energy management and facilitating user interaction with energy systems.
 
-### grant-status
-None
+## grant-status
+none
 
-### how-to-reach
+## how-to-reach
 - Discord handle: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
-[[builders]]
-[[community]]
-[[integration]]
-[[devkit]]
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+[[energy-efficiency]]
+[[technology-innovation]]
+[[community-builders]]
+[[developer-tools]]
+
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

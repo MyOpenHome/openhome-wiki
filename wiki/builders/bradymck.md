@@ -7,22 +7,20 @@ last_updated: 2026-12-16
 ---
 
 ### who-they-are
-bradymck is a community builder involved in the development of various digital tools and integrations within the ecosystem.
+bradymck is an active community builder involved in the development of various integrations within the platform. Specific details about their background or the exact nature of their projects are currently not available.
 
 ### what-they-built
-Currently, there are no specific details available regarding the abilities or integrations that bradymck has shipped.
+No specific shipped abilities or integrations have been documented for bradymck at this time.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Discord handle: Not specified  
+GitHub: Not specified  
+X: Not specified  
 
 ## connects-to
-[[abilities]]
-[[integrations]]
-
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+[[wikilinks]]
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

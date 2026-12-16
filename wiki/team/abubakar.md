@@ -7,17 +7,20 @@ last_updated: 2026-12-16
 ---
 
 ### who-they-are
-Abubakar is a core member of the OpenHome team, contributing as a Server Admin.
+Role at OpenHome: Not specified  
+Background: Not specified  
 
 ### what-they-own
-Abubakar leads various initiatives within the server management domain of the OpenHome platform.
+Areas of the platform they lead: Not specified  
 
 ### how-to-reach
-Preferred contact information for Abubakar is currently unavailable.
+Discord handle: Not specified  
+X/Twitter: Not specified  
+Preferred contact: Not specified  
 
 ## connects-to
-[[team/jesse]]
-[[team/shannon]]
+[[team/jesse]]  
+[[team/shannon]]  
 
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

@@ -1,27 +1,27 @@
 ```markdown
 ---
 title: Grant Program
-entity_type: concepts
+entity_type: concepts/
 status: stub
 last_updated: 2026-12-16
 ---
 
 ### definition
-A grant program is a structured initiative through which financial support is provided to individuals, organizations, or projects to facilitate specific outcomes or advancements within a designated field or sector.
+A grant program is a funding initiative designed to support projects or operations that align with the mission of OpenHome. It typically involves the distribution of funds or resources to individuals or organizations that propose creative and innovative solutions within the OpenHome ecosystem.
 
 ### why-it-matters
-Grant programs are essential to OpenHome as they provide the necessary funding and resources for innovative projects and developments that align with OpenHome's mission. They encourage creativity, foster collaboration, and support the growth of initiatives that can enhance the platform's capabilities and community involvement.
+This concept is crucial for fostering innovation and collaboration among developers, researchers, and community members who wish to contribute to the growth and development of OpenHome. By providing financial resources, the grant program enables diverse projects that can enhance the platform's capabilities and its user experience.
 
 ### how-it-manifests
-In the OpenHome platform, the grant program may be embedded as a feature that allows users and developers to apply for financial support for projects that contribute to the platform’s ecosystem. This could potentially involve a transparent application process, evaluation criteria, and funding disbursement to approved projects.
+The grant program may manifest in various forms, including open calls for proposals, specific funding rounds for targeted projects, or ongoing support for activities that resonate with OpenHome's strategic goals. It can also involve partnerships with other organizations or initiatives to amplify its impact.
 
 ### connects-to
-[[concepts/abilities-as-apps]]
-[[concepts/voice-first]]
-[[concepts/local-first]]
-[[concepts/web3-native]]
-[[concepts/dead-mans-switch]]
-[[concepts/spatial-intelligence]]
+- [[concepts/abilities-as-apps]]
+- [[concepts/voice-first]]
+- [[concepts/local-first]]
+- [[concepts/web3-native]]
+- [[concepts/dead-mans-switch]]
+- [[concepts/spatial-intelligence]]
 
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```

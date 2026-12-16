@@ -7,19 +7,21 @@ last_updated: 2026-12-16
 ---
 
 ### definition
-Voice-first is a design philosophy that prioritizes voice interactions as the primary means of user engagement with technology, enabling users to communicate naturally through spoken language.
+Voice-first is an interaction paradigm that prioritizes voice as the primary means of communication and control with technology, emphasizing spoken language over traditional inputs like keyboard and mouse.
 
 ### why-it-matters
-In the context of OpenHome, adopting a voice-first approach enhances accessibility and user experience, allowing individuals to interact with the platform using their natural speaking abilities. This aligns with the growing trend of using voice-activated devices and applications, making OpenHome more user-friendly and inclusive.
+Voice-first approaches are relevant to OpenHome as they facilitate more natural and intuitive user experiences. They enable users to engage with their environments using conversational cues, making technology accessible and efficient, especially in hands-free scenarios.
 
 ### how-it-manifests
-Voice-first can be implemented within the OpenHome ecosystem through voice-enabled applications and interfaces, enabling tasks to be executed via spoken commands. For example, users might manage their home settings, control devices, or access information simply by speaking to the system.
+In the OpenHome platform, voice-first functionality can be seen in various applications and features where users can issue commands or queries vocally, enhancing the usability of the system. This can include voice-activated assistants, voice control of smart home devices, and conversational interfaces that help users navigate services or access information seamlessly.
 
 ### connects-to
-[[concepts/abilities-as-apps]]
-[[concepts/local-first]]
-[[concepts/web3-native]]
-[[concepts/spatial-intelligence]]
+- [[concepts/abilities-as-apps]]
+- [[concepts/local-first]]
+- [[concepts/web3-native]]
+- [[concepts/dead-mans-switch]]
+- [[concepts/spatial-intelligence]]
+- [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-16T04:52:51Z -->
+<!-- synthesized: 2026-12-16T20:04:57Z -->
 ```
