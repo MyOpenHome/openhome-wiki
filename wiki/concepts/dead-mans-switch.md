@@ -1,24 +1,27 @@
 ```markdown
 ---
-title: Dead Man's Switch
-entity_type: concepts
-status: stub
-last_updated: 2026-12-16
+title: "Dead Man's Switch"
+entity_type: "concepts"
+status: "stub"
+last_updated: 2026-12-17
 ---
 
 ### definition
-A dead man's switch is a safety mechanism that automatically triggers a specific action if the user becomes incapacitated or fails to respond. In digital contexts, it can act as a safeguard for sensitive data, accounts, or systems, ensuring they do not remain active or accessible indefinitely if the user is unresponsive.
+A dead man's switch is a safety mechanism that automatically triggers an action after a predetermined period of inactivity or when a specific condition is met. It ensures that if a user fails to respond or carry out a required action, an alternative outcome occurs, often for safety or security reasons.
 
 ### why-it-matters
-In the context of OpenHome, implementing dead man's switches is essential for user autonomy and security. It allows users to maintain control over their digital assets and ensures their preferences are respected, even in the event of unforeseen circumstances that may incapacitate them.
+In the context of OpenHome, a dead man's switch plays a crucial role in ensuring user safety and system reliability. It can safeguard against malicious actions or failures by ensuring that systems revert to a safe state if no active input is received from the user, thereby enhancing trust in the platform.
 
 ### how-it-manifests
-The concept of a dead man's switch could manifest in OpenHome through features such as automated account and data management. For example, if a user becomes inactive for a predetermined period, their account could either lock or alert designated contacts to take action on their behalf, thus ensuring data privacy and security. 
+Within OpenHome, the dead man's switch can be integrated into various applications, particularly those related to home security, automation, and remote operation. For instance, if a user operates a connected device remotely, the mechanism can automatically shut down the device or revert to a safer setting if it detects inactivity for a specified duration.
 
 ### connects-to
-[[concepts/abilities-as-apps]]
-[[concepts/local-first]]
-[[concepts/web3-native]]
+- [[concepts/abilities-as-apps]]
+- [[concepts/voice-first]]
+- [[concepts/local-first]]
+- [[concepts/web3-native]]
+- [[concepts/spatial-intelligence]]
+- [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-16T20:04:57Z -->
+<!-- synthesized: 2026-12-17T16:58:46Z -->
 ```

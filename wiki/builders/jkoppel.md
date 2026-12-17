@@ -3,14 +3,14 @@
 title: builders/jkoppel
 entity_type: builder
 status: stub
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 ### who-they-are
-jkoppel is an active community builder and a holder of devkit, engaging in efforts to enhance and contribute to the ecosystem.
+jkoppel is a community builder involved in developing and enhancing digital tools and applications. Their focus is on leveraging technology to create user-centered designs that improve functionality and accessibility.
 
 ### what-they-built
-Details on specific abilities or integrations built by jkoppel are currently unavailable.
+Details about specific abilities or integrations that jkoppel has shipped are currently not available.
 
 ### grant-status
 none
@@ -20,9 +20,8 @@ none
 - GitHub: Not specified
 - X: Not specified
 
-## connects-to
-[[Abilities]]
-[[Integrations]]
+### connects-to
+[[wikilinks]]
 
-<!-- synthesized: 2026-12-16T20:04:57Z -->
+<!-- synthesized: 2026-12-17T16:58:46Z -->
 ```

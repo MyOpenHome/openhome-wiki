@@ -1,29 +1,29 @@
 ```markdown
 ---
-title: builders/michaelgold
-entity_type: builder
+title: Builders - MichaelGold
+entity_type: builders/
 status: stub
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
-### who-they-are
-Michael Gold is an active member of the builders community, participating as a Homie and holding User roles. Details about his background and specific projects he is involved in are currently not available.
+## who-they-are
+MichaelGold is an active community builder, part of the Homie and User roles within the builder ecosystem. He is focused on developing and integrating tools that facilitate enhanced interactions and capabilities for users.
 
-### what-they-built
-Information on any shipped abilities or integrations by Michael Gold is currently unavailable.
+## what-they-built
+Information on specific abilities or integrations that MichaelGold has shipped is currently unavailable.
 
-### grant-status
-Applied
+## grant-status
+None
 
-### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+## how-to-reach
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[abilities/1]] <!-- Placeholder for abilities links -->
-[[abilities/2]] <!-- Placeholder for abilities links -->
-[[abilities/3]] <!-- Placeholder for abilities links -->
+[[builders/]]
+[[Homie]]
+[[User roles]]
 
-<!-- synthesized: 2026-12-16T20:04:57Z -->
+<!-- synthesized: 2026-12-17T16:58:46Z -->
 ```

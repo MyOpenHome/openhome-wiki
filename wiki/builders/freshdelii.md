@@ -1,29 +1,29 @@
 ```markdown
 ---
-title: FreshDelii
+title: builders/freshdelii
 entity_type: builders
 status: stub
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 ### who-they-are
-FreshDelii is a community builder involved with enhancing the user experience in the development ecosystem. They are focused on integrating various features and services that enhance the capabilities of the platform.
+FreshDelii is a community-driven initiative focused on building innovative solutions within the developer ecosystem. They are known for engaging with the community and leveraging technology to enhance user experiences.
 
 ### what-they-built
-As of now, specific shipped abilities or integrations from FreshDelii have not been documented. Further details on their contributions are pending.
+Details regarding specific abilities or integrations that FreshDelii has launched are currently not available.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not provided
-- GitHub: Not provided
-- X: Not provided
+Discord: Not Available  
+GitHub: Not Available  
+X: Not Available  
 
 ## connects-to
-[[builders]]
-[[devkit]]
+[[abilities]]
 [[community]]
-[[integrations]]
-<!-- synthesized: 2026-12-16T20:04:57Z -->
+[[developer ecosystem]]
+
+<!-- synthesized: 2026-12-17T16:58:46Z -->
 ```
