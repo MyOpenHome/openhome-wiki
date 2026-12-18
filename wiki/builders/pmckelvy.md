@@ -3,25 +3,24 @@
 title: pmckelvy
 entity_type: builders/
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 ### who-they-are
-pmckelvy is a community builder known for their contributions within the developer ecosystem. They are involved in creating innovative solutions and capabilities aimed at enhancing user experiences.
+pmckelvy is a community builder involved in the development of tools and integrations within the ecosystem. Specific details about their background and ongoing projects are currently not available.
 
 ### what-they-built
-Specific shipped abilities or integrations created by pmckelvy are currently not documented.
+Information regarding specific abilities or integrations that pmckelvy has shipped is unavailable at this time.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not available  
-GitHub: Not available  
-X: Not available  
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-[[builders/]]
-
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+[[wikilinks]]
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

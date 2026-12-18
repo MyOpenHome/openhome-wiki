@@ -3,19 +3,19 @@
 title: concepts/abilities-as-apps
 entity_type: concepts
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
-### definition
-Abilities-as-apps refers to the concept of encapsulating various functionalities or capabilities within the OpenHome platform as distinct applications. This means that users can access a wide range of functionalities through separate, modular apps designed to perform specific tasks or provide unique user experiences.
+## definition
+Abilities-as-apps refers to the concept of encapsulating functionalities or capabilities within individual application modules, enabling seamless integration and interaction within the OpenHome ecosystem.
 
-### why-it-matters
-This concept is crucial to OpenHome as it allows for greater flexibility and customization. By treating abilities as standalone applications, it empowers users to choose and tailor their experience according to their specific needs. This modular approach also facilitates easier updates and the inclusion of new functionalities, fostering innovation and enhancing user engagement within the ecosystem.
+## why-it-matters
+This concept is crucial to OpenHome as it allows users to access various functionalities easily, fostering a modular approach to home automation and enhancing the user experience by simplifying how users interact with multiple services.
 
-### how-it-manifests
-Abilities-as-apps manifest within the OpenHome platform through various interfaces that allow users to activate and manage these functionalities seamlessly. Users may interact with these features through a centralized application or possibly through a voice interface, reflecting the voice-first nature of the platform. This modular approach ensures that each ability can be developed, updated, and utilized independently, maximizing user satisfaction.
+## how-it-manifests
+Within the OpenHome platform, abilities-as-apps can be seen in the way different applications or services are designed to operate independently yet cohesively. This modular design allows users to combine different abilities and services tailored to their specific needs.
 
-### connects-to
+## connects-to
 [[concepts/voice-first]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
@@ -23,5 +23,5 @@ Abilities-as-apps manifest within the OpenHome platform through various interfac
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

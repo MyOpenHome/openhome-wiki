@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: "guides/discomelon"
-entity_type: "Community Guides"
-status: "stub"
-last_updated: 2026-12-17
+title: Discomelon
+entity_type: guides/
+status: stub
+last_updated: 2026-12-18
 ---
 
 ### who-they-are
-Discomelon is a community guide known for assisting users within the community, although specific background information and expertise details are currently unavailable.
+Discomelon is a community guide within the platform, though specific details about their background and expertise are currently not available.
 
 ### what-they-help-with
-Discomelon specializes in providing guidance and support related to various aspects of community engagement, although specific abilities and technologies familiar to them have not been detailed.
+The specific areas of specialty and the types of assistance provided by Discomelon remain unspecified. 
 
 ### how-to-reach
-You can reach Discomelon on Discord, but their exact handle has not been provided.
+To contact Discomelon, please reach out via their Discord handle; however, this information is not currently accessible.
 
 ## connects-to
 [[guides]]
-[[Community Guides]]
-[[Discord]]
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+[[community-guides]]
+
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

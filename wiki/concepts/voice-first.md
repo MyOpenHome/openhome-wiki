@@ -1,20 +1,21 @@
-```yaml
-title: Voice-First
+```markdown
+---
+title: concepts/voice-first
 entity_type: concepts
 status: stub
-last_updated: 2026-12-17
-```
+last_updated: 2026-12-18
+---
 
-## definition
-Voice-first is an approach to user interaction that prioritizes voice commands and audio responses over traditional text-based inputs and outputs. It emphasizes the use of voice as the primary means of communication with devices and applications.
+### definition
+Voice-first refers to the design philosophy and approach in technology that prioritizes voice as the primary interaction method for users. This concept emphasizes the use of voice commands and responses as the primary means of engaging with digital interfaces, rather than traditional input methods like keyboards or touchscreens.
 
-## why-it-matters
-Voice-first technology is significant for OpenHome as it enhances accessibility and user engagement. By allowing users to interact with the platform through natural language, it caters to a broader audience, including those who may struggle with conventional input methods. This aligns with OpenHome's goal of creating inclusive and user-friendly interfaces.
+### why-it-matters
+Voice-first technology enhances accessibility and usability, making interactions more intuitive for users. It is particularly relevant to OpenHome because it aligns with the goal of creating user experiences that are seamless and natural. The shift towards voice-first interfaces is integral to increasing user engagement and enabling diverse ways of interacting with digital content.
 
-## how-it-manifests
-In OpenHome, voice-first manifests in features such as voice-activated commands, speech recognition for inputs, and audio feedback for interactions. These functionalities enable users to perform tasks, retrieve information, and control components of the platform hands-free.
+### how-it-manifests
+In the OpenHome platform, voice-first experiences can manifest through voice-activated applications and features that allow users to control functionalities, access information, and communicate within the system by simply using their voice. This includes integration with smart speakers and other voice-responsive devices, enhancing user interaction and engagement.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
@@ -22,4 +23,5 @@ In OpenHome, voice-first manifests in features such as voice-activated commands,
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->
+```

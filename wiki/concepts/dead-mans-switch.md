@@ -1,27 +1,27 @@
 ```markdown
 ---
-title: "Dead Man's Switch"
-entity_type: "concepts"
-status: "stub"
-last_updated: 2026-12-17
+title: Dead Man's Switch
+entity_type: concepts
+status: stub
+last_updated: 2026-12-18
 ---
 
 ### definition
-A dead man's switch is a safety mechanism that automatically triggers an action after a predetermined period of inactivity or when a specific condition is met. It ensures that if a user fails to respond or carry out a required action, an alternative outcome occurs, often for safety or security reasons.
+A dead man's switch is a safety mechanism designed to automatically trigger an action if the operator becomes incapacitated or fails to respond. It ensures that certain processes or systems remain controlled or are halted, preventing unintended consequences.
 
 ### why-it-matters
-In the context of OpenHome, a dead man's switch plays a crucial role in ensuring user safety and system reliability. It can safeguard against malicious actions or failures by ensuring that systems revert to a safe state if no active input is received from the user, thereby enhancing trust in the platform.
+In the context of OpenHome, a dead man's switch can enhance user safety and control by ensuring that automation systems do not operate unchecked if a user cannot respond due to an emergency or absence. This mechanism can foster trust in automated environments, as users can have confidence that their preferences or safety protocols will remain enforced in their absence.
 
 ### how-it-manifests
-Within OpenHome, the dead man's switch can be integrated into various applications, particularly those related to home security, automation, and remote operation. For instance, if a user operates a connected device remotely, the mechanism can automatically shut down the device or revert to a safer setting if it detects inactivity for a specified duration.
+This concept could manifest within the OpenHome framework by integrating a dead man's switch into user-controlled automation settings. For example, if a user is relying on devices to manage home systems (like alarms, heating, or lighting), the dead man's switch could automatically deactivate these systems or send alerts if user engagement is detected as lacking for a specified period.
 
 ### connects-to
-- [[concepts/abilities-as-apps]]
-- [[concepts/voice-first]]
-- [[concepts/local-first]]
-- [[concepts/web3-native]]
-- [[concepts/spatial-intelligence]]
-- [[concepts/grant-program]]
+[[concepts/abilities-as-apps]]
+[[concepts/voice-first]]
+[[concepts/local-first]]
+[[concepts/web3-native]]
+[[concepts/spatial-intelligence]]
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

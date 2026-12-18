@@ -1,25 +1,27 @@
 ```markdown
 ---
 title: builders/pl-geek
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 ### who-they-are
-Information about the background or what they are building for "pl-geek" has not been provided.
+pl-geek is recognized as an active community builder involved in enhancing developmental tools and features for the platform. They hold a devkit and are committed to fostering community engagement and innovation.
 
 ### what-they-built
-No specific shipped abilities or integrations for "pl-geek" have been disclosed.
+Details on specific shipped abilities or integrations by pl-geek are currently not available. Further information on their contributions to the platform's ecosystem may be required.
 
 ### grant-status
-None
+none
 
 ### how-to-reach
-No contact information, such as Discord handle, GitHub, or X, has been provided.
+Currently, there are no specific contact details available for reaching pl-geek such as Discord handle, GitHub profile, or X (formerly Twitter) account.
 
-## connects-to
-[[wikilinks]]
+### connects-to
+[[builders]]
+[[community builders]]
+[[devkit holders]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

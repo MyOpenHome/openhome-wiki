@@ -1,23 +1,26 @@
 ```markdown
 ---
-title: team/doogriss
+title: Doogriss
 entity_type: team
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 ### who-they-are
-Doogriss is a member of the OpenHome team, holding an admin role. Further details regarding their background are currently unspecified.
+Role at OpenHome: Unknown  
+Background: Unknown
 
 ### what-they-own
-The specific areas of the platform that Doogriss leads have not been documented yet.
+Areas of the platform they lead: Unknown
 
 ### how-to-reach
-At this time, no contact information or social media handles for Doogriss are available.
+Discord handle: Unknown  
+X/Twitter: Unknown  
+Preferred contact: Unknown
 
 ## connects-to
-[[team/jesse]]
+[[team/jesse]]  
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

@@ -1,27 +1,27 @@
 ```markdown
 ---
 title: builders/pauldy
-entity_type: community builder
+entity_type: builder
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 ### who-they-are
-Pauldy is a community builder involved in developing tools and integrations for the Homie platform. Further details about their background and specific projects are not available at this time.
+Pauldy is an active community builder involved in creating and enhancing various features and tools within a developer ecosystem. 
 
 ### what-they-built
-Details regarding specific abilities or integrations that Pauldy has shipped are not currently accessible.
+Details about specific abilities or integrations that Pauldy has shipped are currently unavailable.
 
 ### grant-status
-Applied
+none
 
 ### how-to-reach
-- Discord: Unknown
-- GitHub: Unknown
-- X: Unknown
+Currently, there is no public information available regarding Pauldy's Discord handle, GitHub, or X (formerly Twitter) accounts.
 
 ## connects-to
-[[builders]]
-[[Homie]]
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+[[wikilink1]]
+[[wikilink2]]
+[[wikilink3]]
+
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

@@ -1,15 +1,15 @@
 ```yaml
 title: platform/abilities
-entity_type: wiki
+entity_type: page
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ```
 
 ## what-it-is
-The "platform/abilities" refers to the various functional features and services offered by the OpenHome platform that enhance user interaction and device capabilities.
+The platform/abilities page outlines the various functionalities and capabilities that can be integrated or utilized within the OpenHome ecosystem.
 
 ## how-it-works
-Details on how the abilities of the OpenHome platform function are currently insufficient. Typically, a platform's abilities may include features such as device interoperability, voice recognition, automation orchestration, and customization options that allow users to tailor their experiences based on personal preferences.
+Details regarding the specific operations, interactions, or integrations of platform abilities within OpenHome are currently not available. Further information from relevant sources or documentation is needed to elaborate on the mechanisms and technical specifications that define how platform/abilities function in conjunction with other components of the OpenHome architecture.
 
 ## current-status
 stub
@@ -23,4 +23,4 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->

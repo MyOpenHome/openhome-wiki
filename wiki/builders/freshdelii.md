@@ -3,27 +3,24 @@
 title: builders/freshdelii
 entity_type: builders
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 ### who-they-are
-FreshDelii is a community-driven initiative focused on building innovative solutions within the developer ecosystem. They are known for engaging with the community and leveraging technology to enhance user experiences.
+FreshDelii is an active participant in the community, involved in developing innovative solutions and integrations using the Homie and User roles. They are known for their commitment to enhancing the platform through creative initiatives and community engagement.
 
 ### what-they-built
-Details regarding specific abilities or integrations that FreshDelii has launched are currently not available.
+Details on the specific abilities or integrations shipped by FreshDelii are currently not available. Further updates will provide insights on their contributions and the impact of their work in the community.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord: Not Available  
-GitHub: Not Available  
-X: Not Available  
+No official contact information such as Discord handle, GitHub, or X is currently available for FreshDelii.
 
 ## connects-to
-[[abilities]]
-[[community]]
-[[developer ecosystem]]
-
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+[[builders]]
+[[integrations]]
+[[community engagement]]
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```

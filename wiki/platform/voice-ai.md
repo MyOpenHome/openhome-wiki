@@ -1,18 +1,18 @@
 ```markdown
 ---
-title: "Voice AI"
-entity_type: platform/voice-ai
+title: Voice AI
+entity_type: platform
 status: stub
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
-## what-it-is
-Voice AI is a technology that enables devices to understand and respond to human speech, facilitating natural language processing and interaction.
+### what-it-is
+Voice AI is a technology platform that enables voice interaction through artificial intelligence, allowing users to communicate with devices using natural language.
 
-## how-it-works
-Voice AI operates using machine learning algorithms and natural language processing to convert spoken language into text, analyze the context, and generate appropriate responses. It leverages a combination of voice recognition, speech synthesis, and AI-driven decision-making to create an interactive user experience.
+### how-it-works
+Voice AI leverages advanced natural language processing (NLP) algorithms to interpret user commands and questions spoken through a microphone. The platform can process spoken input, understand context, and generate appropriate responses or actions. By integrating with various devices and applications, Voice AI facilitates a more conversational user experience, enabling hands-free control and access to services.
 
-## current-status
+### current-status
 stub
 
 ## connects-to
@@ -24,5 +24,5 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-17T16:58:46Z -->
+<!-- synthesized: 2026-12-18T16:31:06Z -->
 ```
