@@ -3,24 +3,26 @@
 title: builders/sonordi
 entity_type: builders
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-Sonordi is a community builder involved in developing integrations and capabilities within the platform. They hold a devkit and are actively engaged in enhancing user experiences.
+Sonordi is a community builder involved in the development of various integrations and capabilities within the ecosystem. Their background includes a focus on shipping abilities through the use of devkits.
 
 ### what-they-built
-Details regarding specific abilities or integrations that Sonordi has shipped are currently unavailable.
+Specific abilities or integrations developed by Sonordi are currently not documented.
 
 ### grant-status
 none
 
 ### how-to-reach
-Currently, there is no available information on Sonordi's contact details such as Discord handle, GitHub, or X.
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
 [[abilities]]
 [[integrations]]
-
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+[[community builders]]
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

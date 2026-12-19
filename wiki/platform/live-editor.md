@@ -1,16 +1,16 @@
 ```markdown
 ---
-title: platform/live-editor
-entity_type: page
+title: Live Editor
+entity_type: platform
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### what-it-is
-Platform live-editor is a component within the OpenHome ecosystem, designed to facilitate real-time content editing and management directly through the platform.
+The Live Editor is a component of the OpenHome platform that allows users to create and edit content in real-time, facilitating a collaborative environment for development and design.
 
 ### how-it-works
-The live-editor offers users an interface to edit content dynamically. It allows for live updates, providing immediate feedback on changes made during the editing process, fostering an interactive experience for content creators. This tool streamlines publishing workflows, enhancing user productivity and engagement with the platform.
+The Live Editor operates within the OpenHome ecosystem, enabling dynamic editing of content. It likely features user-friendly tools and interfaces that support simultaneous collaboration among multiple users, ensuring immediate updates and changes are reflected in real time.
 
 ### current-status
 stub
@@ -19,10 +19,10 @@ stub
 [[platform/openhome]]
 [[platform/dashboard]]
 [[platform/marketplace]]
-[[platform/speakers]]
-[[platform/voice-ai]]
 [[platform/abilities]]
+[[platform/voice-ai]]
 [[platform/local-link]]
+[[platform/speakers]]
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

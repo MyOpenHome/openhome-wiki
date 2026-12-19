@@ -3,25 +3,22 @@
 title: Roadmap Current Sprint
 entity_type: roadmap
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### what-it-is
-This section is intended to provide information about the features or milestones currently tracked in the current sprint of the roadmap.
+Information on the current sprint of the roadmap, detailing features and milestones being addressed.
 
 ### status
-The current status of the roadmap for the current sprint is classified as a stub due to insufficient information available.
+stub
 
 ### why-it-matters
-Understanding what features or milestones are being pursued in the current sprint is critical for planning and resource allocation within development teams.
+Understanding the current sprint is essential for stakeholders to know what developments are prioritized and what progress is being made.
 
 ### eta
-There is no estimated timeline available as there is not enough information to provide specific dates.
+Timelines for completion are currently unavailable.
 
 ## connects-to
 [[roadmap]]
-[[sprint planning]]
-[[development milestones]]
-
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

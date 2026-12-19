@@ -1,19 +1,19 @@
 ```markdown
 ---
-title: builders/mathieub
+title: mathieub
 entity_type: builders
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-Mathieu B. is a member of a community focused on building tools and applications that leverage various development kits. Details on his specific background and the projects he's working on remain undisclosed.
+Mathieu B. is a builder in the active community focused on developing integrations and abilities within the platform.
 
 ### what-they-built
-Currently, there is no available information about the specific abilities or integrations that Mathieu B. has shipped.
+Details regarding specific abilities or integrations shipped by mathieub are currently unavailable.
 
 ### grant-status
-none
+Grant status information for mathieub is not provided.
 
 ### how-to-reach
 - Discord: Not specified
@@ -21,8 +21,8 @@ none
 - X: Not specified
 
 ## connects-to
-[[abilities]]
-[[integrations]]
-
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+[[builders]]
+[[developers]]
+[[community]]
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

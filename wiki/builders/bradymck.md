@@ -3,25 +3,23 @@
 title: bradymck
 entity_type: builders
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-Brady McK is a community builder known for involvement in the development and expansion of collaborative projects within the tech space.
+bradymck is recognized as an active community builder within the Homie ecosystem. Specific details regarding their background and current projects are currently unavailable.
 
 ### what-they-built
-Currently, there is no specific information available regarding the abilities or integrations created by Brady McK.
+Information about the specific abilities or integrations that bradymck has shipped is not yet documented.
 
 ### grant-status
-none
+Status regarding grants applied for or received is not available.
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Details on how to contact bradymck, including their Discord handle, GitHub, or X (formerly Twitter) accounts, are currently not provided.
 
 ## connects-to
-[[builders]]
+No connections to specific abilities or integrations are documented.
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

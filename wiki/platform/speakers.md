@@ -1,27 +1,26 @@
 ```yaml
-title: Speakers
-entity_type: platform/speakers
+title: platform/speakers
+entity_type: platform
 status: stub
-last_updated: 2026-12-18
----
+last_updated: 2026-12-19
+```
 
-### what-it-is
-The Speakers platform refers to the component of OpenHome that facilitates audio playback and management across multiple devices within a connected home environment.
+## what-it-is
+The speakers component of the OpenHome platform encompasses various smart audio devices integrated into a home network for enhanced sound experiences.
 
-### how-it-works
-While specific technical details about the Speakers platform are currently limited, it typically encompasses various functionalities such as the ability to control speaker settings, stream audio content, and manage playback across multiple speakers within a network. It enables users to create multi-room audio experiences, allowing synchronized playback of music and other audio sources.
+## how-it-works
+While specific details about the functionality and integration of the speakers within OpenHome are limited, it is expected that they operate by connecting to the OpenHome ecosystem, allowing for synchronized audio playback and control via a centralized interface.
 
-### current-status
+## current-status
 stub
 
 ## connects-to
-[[platform/openhome]]
-[[platform/abilities]]
-[[platform/dashboard]]
-[[platform/voice-ai]]
-[[platform/local-link]]
-[[platform/marketplace]]
-[[platform/live-editor]]
+[[platform/openhome]]  
+[[platform/abilities]]  
+[[platform/dashboard]]  
+[[platform/voice-ai]]  
+[[platform/local-link]]  
+[[platform/marketplace]]  
+[[platform/live-editor]]  
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
-```
+<!-- synthesized: 2026-12-19T15:37:46Z -->

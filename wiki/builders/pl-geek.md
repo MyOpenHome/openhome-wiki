@@ -1,27 +1,29 @@
 ```markdown
 ---
 title: builders/pl-geek
-entity_type: builder
+entity_type: builders
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-pl-geek is recognized as an active community builder involved in enhancing developmental tools and features for the platform. They hold a devkit and are committed to fostering community engagement and innovation.
+pl-geek is a member of the active development community focused on building innovative solutions using the Homie framework and other development kits. 
 
 ### what-they-built
-Details on specific shipped abilities or integrations by pl-geek are currently not available. Further information on their contributions to the platform's ecosystem may be required.
+Details on specific abilities or integrations that pl-geek has shipped are currently not available.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-Currently, there are no specific contact details available for reaching pl-geek such as Discord handle, GitHub profile, or X (formerly Twitter) account.
+- Discord: Not provided
+- GitHub: Not provided
+- X: Not provided
 
-### connects-to
-[[builders]]
-[[community builders]]
-[[devkit holders]]
+## connects-to
+[[Homie Framework]]
+[[Development Kits]]
+[[Active Development Community]]
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

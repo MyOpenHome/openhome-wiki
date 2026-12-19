@@ -3,24 +3,21 @@
 title: guides/franci
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-Franci is a community guide known for their extensive experience and expertise within the community. Their contributions assist newcomers in navigating various aspects of the platform.
+Franci is a community guide with a strong background in assisting new users in navigating various tools and platforms effectively. Their expertise lies in understanding user needs and providing tailored solutions.
 
 ### what-they-help-with
-Franci specializes in onboarding users, providing guidance on using specific hardware, software applications, and APIs. They are well-versed in various tools and practices that enhance user engagement and productivity.
+Franci specializes in onboarding new community members, offering insights into best practices for using community tools and encouraging engagement. They help users understand features, troubleshoot issues, and connect with others in the community.
 
 ### how-to-reach
-Franci can be reached on Discord, although specific handle details are not provided.
+Franci can be reached via their Discord handle.
 
 ## connects-to
 [[guides]]
-[[community]]
+[[community_support]]
 [[onboarding]]
-[[hardware]]
-[[APIs]]
-
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

@@ -2,18 +2,18 @@
 ---
 title: Voice AI
 entity_type: platform
-status: stub
-last_updated: 2026-12-18
+status: beta
+last_updated: 2026-12-19
 ---
 
-### what-it-is
-Voice AI is a technology platform that enables voice interaction through artificial intelligence, allowing users to communicate with devices using natural language.
+## what-it-is
+Voice AI is a component of the OpenHome platform that enables voice recognition and natural language processing. It allows users to interact with devices and applications through spoken commands, enhancing user experience and accessibility.
 
-### how-it-works
-Voice AI leverages advanced natural language processing (NLP) algorithms to interpret user commands and questions spoken through a microphone. The platform can process spoken input, understand context, and generate appropriate responses or actions. By integrating with various devices and applications, Voice AI facilitates a more conversational user experience, enabling hands-free control and access to services.
+## how-it-works
+Voice AI leverages advanced machine learning algorithms to interpret and respond to voice commands. It processes audio input, converts speech to text, and uses natural language understanding to fulfill requests or control connected devices. This interaction can be facilitated through various devices, such as smart speakers and mobile applications, enabling seamless communication between users and technology.
 
-### current-status
-stub
+## current-status
+beta
 
 ## connects-to
 [[platform/openhome]]
@@ -24,5 +24,5 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

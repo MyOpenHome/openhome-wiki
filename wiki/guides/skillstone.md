@@ -1,25 +1,23 @@
 ```markdown
 ---
-title: Skillstone Community Guides
-entity_type: guides/
+title: guides/skillstone
+entity_type: guides
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
-### who-they-are
-Skillstone Community Guides comprise power users who leverage their extensive background and expertise to assist others in the community.
+## who-they-are
+Information on the individuals behind the guides for Skillstone is currently unavailable.
 
-### what-they-help-with
-These guides specialize in various aspects, including but not limited to skills, hardware configurations, and application programming interfaces (APIs). They provide insights and assistance to help users navigate technical challenges effectively.
+## what-they-help-with
+The Skillstone guides are intended to assist users with navigating and utilizing Skillstone's offerings. Details on specific areas of focus, such as abilities, hardware, or APIs, are currently not provided.
 
-### how-to-reach
-For inquiries or assistance, you can reach out to the Skillstone Community Guides via Discord.
+## how-to-reach
+Specific Discord handles for reaching out to the Skillstone guide contributors have not been disclosed.
 
 ## connects-to
-[[guides/]]
-[[guides/hardware]]
-[[guides/APIs]]
-[[guides/skills]]
+[[guides]]
+[[skillstone]]
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

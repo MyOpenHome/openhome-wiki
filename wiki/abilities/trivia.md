@@ -1,28 +1,30 @@
-```yaml
-title: abilities/trivia
+```markdown
+---
+title: Trivia
 entity_type: abilities
 status: live
-last_updated: 2026-12-18
-```
+last_updated: 2026-12-19
+---
 
-## what-it-does
-The Trivia ability provides users with random trivia questions and answers, enhancing conversational experiences and enriching knowledge through fun facts.
+### what-it-does
+The Trivia ability provides users with a fun, interactive way to test their knowledge on various topics by answering questions. Users can engage in trivia quizzes, competing against others or testing themselves in a solo format.
 
-## how-to-build
-To build the Trivia ability, utilize a trivia question API to fetch a variety of questions across different categories. Ensure to implement a user-friendly interface that allows users to request trivia questions and receive answers interactively.
+### how-to-build
+Developers can implement the Trivia ability by utilizing a question bank API that supports random trivia question generation, keeping track of user scores, and providing feedback after each question. Important aspects to consider include ensuring a diverse range of topics and difficulty levels for questions to keep the quizzes engaging.
 
-## category
+### category
 entertainment
 
-## built-by
-[[User:TriviaMaster]]
+### built-by
+[[abilities/trivia-builder]]
 
-## status
+### status
 live
 
-## connects-to
-[[abilities/aquaprime]]
-[[abilities/deadman-fm]]
+### connects-to
 [[abilities/news-brief]]
+[[abilities/deadman-fm]]
+[[abilities/aquaprime]]
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
+```

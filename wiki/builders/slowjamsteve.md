@@ -1,26 +1,29 @@
 ```markdown
 ---
-title: slowjamsteve
-entity_type: builders/
+title: builders/slowjamsteve
+entity_type: community_builder
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-Slowjamsteve is an active member of the builders community who focuses on developing integrations and abilities within the ecosystem. Further details about their background and specific projects are not yet available.
+SlowJamSteve is an active member of the community, involved in building and developing capacities within the ecosystem. Information regarding their specific background and the projects they are working on is currently limited.
 
 ### what-they-built
-Currently, there is no information available regarding the specific abilities or integrations that slowjamsteve has shipped.
+Details about the abilities or integrations shipped by SlowJamSteve are not available at this time.
 
 ### grant-status
-None
+none
 
 ### how-to-reach
-Information regarding how to reach slowjamsteve is not available at this time.
+Discord handle: Not specified  
+GitHub: Not specified  
+X: Not specified  
 
 ## connects-to
-[[abilities]]
-[[integrations]]
+[[builders/]]
+[[community_projects]]
+[[developer_tools]]
 
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```

@@ -1,25 +1,28 @@
 ```markdown
 ---
-title: Jagatfx
+title: jagatfx
 entity_type: builders
 status: stub
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 ### who-they-are
-Jagatfx is a community builder within the decentralized development ecosystem, particularly focused on projects involving devkit holders. Specific details about their background and the full scope of what they are currently building are not available.
+Jagatfx is a community builder actively engaged in the development of various integrations and abilities within the ecosystem. They participate as both a member of the Homie initiative and hold a User role while being a devkit holder.
 
 ### what-they-built
-Information regarding the abilities or integrations that Jagatfx has shipped is currently not documented.
+Details on specific abilities or integrations shipped by jagatfx are currently not available.
 
 ### grant-status
-No grant status has been recorded for Jagatfx.
+none
 
 ### how-to-reach
-Specific contact information such as Discord handle, GitHub, or presence on X (Twitter) is not provided.
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
-## connects-to
-[[wikilinks]]
-
-<!-- synthesized: 2026-12-18T16:31:06Z -->
+### connects-to
+[[builders]]
+[[community]]
+[[devkit]]
+<!-- synthesized: 2026-12-19T15:37:46Z -->
 ```
