@@ -1,28 +1,26 @@
-```markdown
----
-title: OpenHome
-entity_type: platform
+```yaml
+title: OpenHome Platform
+entity_type: platform/openhome
 status: live
-last_updated: 2026-12-19
----
+last_updated: 2026-12-20
+```
 
 ## what-it-is
-OpenHome is a platform designed for the seamless integration and management of smart home devices, particularly focusing on audio and media distribution across various devices within a home network.
+OpenHome is a multimedia platform designed for the seamless integration and control of smart home devices, providing users with a cohesive ecosystem for managing audio and other home entertainment systems.
 
 ## how-it-works
-OpenHome operates by creating a networked environment where compatible devices can communicate and coordinate the playback of audio content. It utilizes a framework that allows devices such as speakers and streaming services to discover each other automatically, facilitating a user-friendly experience for multi-room audio control and content synchronization. OpenHome ensures that devices can leverage APIs for controlling playback, volume, and other functionalities, streamlining the way users interact with their smart home ecosystems.
+The OpenHome architecture allows various devices, such as speakers and smart appliances, to communicate over a local network. It utilizes a set of APIs and protocols that facilitate network discovery, control, and content sharing among devices. Users can manage their devices through a unified interface, enabling features like voice commands and remote access.
 
 ## current-status
 live
 
 ## connects-to
-[[platform/speakers]]  
-[[platform/abilities]]  
-[[platform/dashboard]]  
-[[platform/voice-ai]]  
-[[platform/local-link]]  
-[[platform/marketplace]]  
-[[platform/live-editor]]  
+- [[platform/speakers]]
+- [[platform/abilities]]
+- [[platform/dashboard]]
+- [[platform/voice-ai]]
+- [[platform/local-link]]
+- [[platform/marketplace]]
+- [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-19T15:37:46Z -->
-```
+<!-- synthesized: 2026-12-20T15:53:19Z -->

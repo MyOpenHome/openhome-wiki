@@ -1,30 +1,28 @@
 ```markdown
 ---
-title: news-brief
+title: Abilities: News Brief
 entity_type: abilities
 status: stub
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
-### what-it-does
-The news-brief ability provides users with concise summaries of the latest news updates, helping them stay informed with minimal effort.
+## what-it-does
+The News Brief ability aggregates and summarizes news content, providing users with concise updates on current events.
 
-### how-to-build
-Building the news-brief ability involves creating an API that fetches news articles from various sources and summarizes them using natural language processing techniques. Integration with messaging platforms like Discord can be implemented to deliver updates to users.
+## how-to-build
+Builder notes and specifics on the API surface for creating the News Brief ability are currently not available.
 
-### category
+## category
 utility
 
-### built-by
-[builder-name]  
+## built-by
+[[builders/unknown]]
 
-### status
+## status
 stub
 
 ## connects-to
-[[abilities/aquaprime]]
-[[abilities/deadman-fm]]
-[[abilities/trivia]]
+[[abilities/aquaprime]], [[abilities/deadman-fm]], [[abilities/trivia]]
 
-<!-- synthesized: 2026-12-19T15:37:46Z -->  
+<!-- synthesized: 2026-12-20T15:53:19Z -->
 ```

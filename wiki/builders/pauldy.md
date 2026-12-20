@@ -1,26 +1,26 @@
 ```markdown
 ---
 title: builders/pauldy
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
-### who-they-are
-Pauldy is an active member of the community focused on building out functional capabilities within the ecosystem. They are known for their contributions as a devkit holder and engage with various projects aimed at enhancing user experience and integration.
+## who-they-are
+Pauldy is a community builder who is actively engaged with the Homie ecosystem. They are focused on developing and enhancing various aspects of user experience within the community.
 
-### what-they-built
-Details regarding specific abilities or integrations shipped by Pauldy are currently not available.
+## what-they-built
+As of now, there is no specific information available regarding the abilities or integrations Pauldy has shipped.
 
-### grant-status
-None
+## grant-status
+none
 
-### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+## how-to-reach
+No specific contact information is available for Pauldy, including Discord handle, GitHub, or social media platforms.
 
 ## connects-to
-[[abilities]]
-<!-- synthesized: 2026-12-19T15:37:46Z -->
+[[builders]]  
+[[Homie ecosystem]]  
+
+<!-- synthesized: 2026-12-20T15:53:19Z -->
 ```

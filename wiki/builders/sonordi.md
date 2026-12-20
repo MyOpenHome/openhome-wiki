@@ -3,26 +3,27 @@
 title: builders/sonordi
 entity_type: builders
 status: stub
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 ### who-they-are
-Sonordi is a community builder involved in the development of various integrations and capabilities within the ecosystem. Their background includes a focus on shipping abilities through the use of devkits.
+Sonordi is an active community builder involved in developing tools and integrations for the Homie platform.
 
 ### what-they-built
-Specific abilities or integrations developed by Sonordi are currently not documented.
+Information regarding specific abilities or integrations that Sonordi has shipped is currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Discord handle: Not specified  
+GitHub: Not specified  
+X (formerly Twitter): Not specified  
 
 ## connects-to
-[[abilities]]
-[[integrations]]
-[[community builders]]
-<!-- synthesized: 2026-12-19T15:37:46Z -->
+[[Homie]]
+[[Community Builders]]
+[[Integrations]]
+  
+<!-- synthesized: 2026-12-20T15:53:19Z -->
 ```

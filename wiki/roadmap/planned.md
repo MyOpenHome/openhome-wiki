@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: Roadmap
-entity_type: roadmap/planned
+title: roadmap/planned
+entity_type: roadmap
 status: stub
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 ### what-it-is
-The roadmap outlines features and milestones that are planned, in progress, or have been shipped for future updates.
+This page outlines the planned features and milestones in the roadmap. 
 
 ### status
-- Planned
+Stub
 
 ### why-it-matters
-The roadmap provides clarity on upcoming features, helps stakeholders understand priorities, and enhances community engagement by setting expectations for future developments.
+Having a clear roadmap is essential for aligning development efforts and stakeholder expectations. It provides insights on the future direction and upcoming enhancements.
 
 ### eta
-No specific estimated timeline is available at this time.
+Rough timelines are currently unspecified.
 
 ## connects-to
-[[features]]
-[[milestones]]
-[[development]]
-[[updates]]
+[[roadmap/in-progress]]
+[[roadmap/shipped]]
+[[roadmap/cancelled]]
 
-<!-- synthesized: 2026-12-19T15:37:46Z -->
+<!-- synthesized: 2026-12-20T15:53:19Z -->
 ```

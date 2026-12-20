@@ -1,26 +1,28 @@
-```yaml
-title: Emperormidas
+```markdown
+---
+title: builders/emperormidas
 entity_type: builders
 status: stub
-last_updated: 2026-12-19
-```
+last_updated: 2026-12-20
+---
 
 ### who-they-are
-Emperormidas is a developer and community builder focused on creating innovative solutions within the blockchain space. Their background includes experience in software development and community engagement.
+Emperormidas is a community builder actively engaged in the development of integrations and abilities related to the platform.
 
 ### what-they-built
-Information on specific abilities or integrations that Emperormidas has shipped is currently unavailable.
+Currently, there is no specific information regarding the exact abilities or integrations that emperormidas has shipped.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Unknown  
-GitHub: Unknown  
-X (Twitter): Unknown
+- Discord handle: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[abilities]]  
-[[community builders]]
+[[abilities]]
+[[integrations]]
 
-<!-- synthesized: 2026-12-19T15:37:46Z -->
+<!-- synthesized: 2026-12-20T15:53:19Z -->
+```
