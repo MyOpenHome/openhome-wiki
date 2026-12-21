@@ -3,24 +3,25 @@
 title: roadmap/shipped
 entity_type: roadmap
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### what-it-is
-Details regarding shipped features and milestones within the roadmap.
+Details regarding the shipped features or milestones from the roadmap are currently not available.
 
 ### status
-stub
+The status of shipped features or milestones is not documented.
 
 ### why-it-matters
-Understanding what's been shipped helps users appreciate the evolution of the platform and informs them about the value of recent updates.
+Understanding shipped features and milestones is essential for tracking the progress of the project and informing stakeholders of key developments.
 
 ### eta
-N/A
+No estimated timelines for shipped features or milestones are provided.
 
 ## connects-to
-[[roadmap/in-progress]]
-[[roadmap/planned]]
-[[updates]]
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+[[roadmap]]
+[[features]]
+[[milestones]]
+
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

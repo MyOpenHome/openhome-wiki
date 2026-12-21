@@ -1,17 +1,18 @@
-```yaml
+```markdown
+---
 title: platform/abilities
 entity_type: wiki_page
 status: stub
-last_updated: 2026-12-20
-```
+last_updated: 2026-12-21
+---
 
-## what-it-is
-The `platform/abilities` page provides an overview of the different functionalities and features that are available for use within the OpenHome platform.
+### what-it-is
+Platform abilities refer to the various functional capabilities integrated into the OpenHome ecosystem, allowing users to control and interact with devices and services effectively.
 
-## how-it-works
-Currently, there is insufficient detailed information regarding the specific features and functionalities available under the `platform/abilities`. Further descriptions of how users can interact with these abilities or how they integrate into the broader OpenHome ecosystem are not provided.
+### how-it-works
+While detailed mechanics of the platform abilities are not specified, the concept generally revolves around providing a seamless user experience by enabling interaction with various devices and services within the OpenHome framework. This may involve voice commands, application interfaces, or automated routines to enhance the usability and functionality of connected devices.
 
-## current-status
+### current-status
 stub
 
 ## connects-to
@@ -23,4 +24,5 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+<!-- synthesized: 2026-12-21T19:58:34Z -->
+```

@@ -1,26 +1,30 @@
 ```markdown
 ---
-title: Builders Mathieub
-entity_type: builders/
+title: builders/mathieub
+entity_type: builder
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### who-they-are
-Mathieub is an active member of the builders community, engaging in the development and enhancement of projects within the ecosystem. They are recognized for their involvement and contributions to building innovative solutions.
+Mathieu B. is a community builder and Homie along with User roles. Information about their background and specific projects they are working on is currently limited.
 
 ### what-they-built
-Details on specific abilities or integrations shipped by Mathieub are currently unavailable.
+Details about specific abilities or integrations that Mathieu B. has shipped are not available at this time.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Discord handle: Unknown  
+GitHub: Unknown  
+X: Unknown  
 
 ## connects-to
-[[wikilinks]]
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+[[builders]]
+[[community]]
+[[Homie]]
+[[User roles]]
+
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

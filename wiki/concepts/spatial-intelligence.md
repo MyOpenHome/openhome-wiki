@@ -3,17 +3,17 @@
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ## definition
-Spatial intelligence refers to the ability to visualize, manipulate, and comprehend spatial relationships and environments. It encompasses skills related to understanding how objects and spaces are arranged and how they relate to one another in a three-dimensional context.
+Spatial intelligence refers to the ability to visualize and manipulate spatial relationships in various contexts. It encompasses understanding how objects relate to one another in space, which is crucial in many fields, including navigation, architecture, and virtual environments.
 
 ## why-it-matters
-In the context of OpenHome, spatial intelligence is crucial as it enables users to interact with their environments in more intuitive and meaningful ways. By leveraging spatial intelligence, OpenHome can enhance user experiences through more effective navigation, augmented reality features, and the integration of spatial data into decision-making processes.
+In the context of OpenHome, spatial intelligence plays a significant role in enhancing user experiences by fostering interactions that are intuitive and context-aware. This capability supports the development of applications that require a nuanced understanding of user environments, making OpenHome more adaptable and user-friendly.
 
 ## how-it-manifests
-While specific implementations of spatial intelligence within OpenHome are not detailed, we can anticipate that it may appear through features related to location-based services, augmented reality applications, or systems that assist users in visualizing information spatially. This could involve tools for managing physical spaces, optimizing layouts, or enhancing collaborative environments.
+Spatial intelligence in OpenHome may manifest through features that enable users to interact with their physical and digital environments seamlessly. This could include applications that allow for augmented reality (AR) overlays, spatial mapping of user preferences, or tools that help users visualize complex data in a spatial format.
 
 ## connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +23,5 @@ While specific implementations of spatial intelligence within OpenHome are not d
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

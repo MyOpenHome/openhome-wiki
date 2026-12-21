@@ -1,16 +1,16 @@
 ```markdown
 ---
 title: builders/xtremegamer007
-entity_type: builder
+entity_type: builders
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### who-they-are
-Xtremegamer007 is a developer active in the community, engaged in creating various integrations and abilities for users within the ecosystem.
+XtremeGamer007 is an active participant in the builders community, known for their contributions as a developer and builder of various integrations and abilities.
 
 ### what-they-built
-Specific shipments of abilities or integrations by Xtremegamer007 have not been detailed in the available data.
+Detailed information about specific abilities or integrations that XtremeGamer007 has built is not currently available.
 
 ### grant-status
 none
@@ -23,6 +23,6 @@ none
 ## connects-to
 [[abilities]]
 [[integrations]]
-
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+[[builders]]
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

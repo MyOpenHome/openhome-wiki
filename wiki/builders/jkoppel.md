@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: builders/jkoppel
-entity_type: builder
+title: jkoppel
+entity_type: builders
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### who-they-are
-jkoppel is an active community builder known for engaging in the development of integrations and tools within the ecosystem. Further details on their background and the specific projects they are working on are currently unavailable.
+jkoppel is an active community builder involved in developing tools and abilities within the Homie ecosystem. Their background includes experience in software development and community engagement, focusing on creating enhancing integrations.
 
 ### what-they-built
-Information on specific abilities or integrations that jkoppel has shipped is not yet available.
+Details on specific abilities or integrations shipped by jkoppel are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
+- Discord handle: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
 [[builders]]
 [[integrations]]
-[[community]]
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

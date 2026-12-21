@@ -1,25 +1,27 @@
 ```markdown
 ---
-title: builders/pmckelvy
-entity_type: builders
+title: pmckelvy
+entity_type: builders/
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
-### who-they-are
-Information about the background and current projects of pmckelvy is not available.
+## who-they-are
+pmckelvy is an active community builder among the Homie and User roles, known for their involvement as a devkit holder.
 
-### what-they-built
-Details regarding specific abilities or integrations that pmckelvy has shipped are not provided.
+## what-they-built
+No specific shipped abilities or integrations have been documented for pmckelvy.
 
-### grant-status
-The grant status for pmckelvy is not specified.
+## grant-status
+none
 
-### how-to-reach
-Contact information such as Discord handle, GitHub, or X for pmckelvy is not available.
+## how-to-reach
+No contact information is currently available for pmckelvy.
 
 ## connects-to
-No related pages or abilities to connect to have been specified.
+[[builders]]
+[[devkit holders]]
+[[community builders]]
 
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

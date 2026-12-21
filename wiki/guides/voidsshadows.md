@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Guides/Voidsshadows
-entity_type: guides
+title: guides/voidsshadows
+entity_type: Community Guide
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### who-they-are
-Voidsshadows are recognized within the community for their expertise and contributions as a Community Guide. They have a background in supporting new users and facilitating knowledge transfer among power users.
+Information about who VoidShadows is and their background or expertise is currently unavailable.
 
 ### what-they-help-with
-Voidsshadows specialize in onboarding approaches, offering guidance on how to effectively use various community resources, tools, and practices. 
+VoidShadows' specialties, including any particular abilities, hardware, or APIs they focus on, have not been documented.
 
 ### how-to-reach
-You can reach Voidsshadows on Discord.
+VoidShadows' Discord handle is not provided.
 
 ## connects-to
 [[guides]]
 [[community]]
-[[onboarding]]
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+[[Discord]]
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

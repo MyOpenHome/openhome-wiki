@@ -1,21 +1,21 @@
 ```markdown
 ---
-title: Abilities as Apps
+title: concepts/abilities-as-apps
 entity_type: concepts
 status: live
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### definition
-Abilities as Apps refers to the concept of treating various functional capabilities of the OpenHome platform as standalone applications. This allows users to engage with, manage, and utilize different functionalities independently or in combination, enhancing the versatility and user experience of the platform.
+The concept of "abilities-as-apps" refers to the integration of various functionalities and skills into discrete applications within the OpenHome ecosystem. This allows users to easily access and utilize different features through a modular app-based approach.
 
 ### why-it-matters
-This concept is crucial for OpenHome as it promotes modularity and user customization. By allowing users to treat abilities like apps, they can tailor the platform to their specific needs and preferences, fostering deeper engagement and satisfaction.
+"Abilities-as-apps" is significant for OpenHome as it enhances user experience by allowing customization and personalization of functionalities. Users can choose to add, remove, or modify abilities according to their preferences, promoting a user-centric interface that evolves with individual needs.
 
 ### how-it-manifests
-In the OpenHome platform, abilities as apps can be seen in the user interface where users can add, remove, or customize different functionalities. Features such as voice commands, automated routines, and integrations with other services all exemplify how abilities can be modularly installed and used in various contexts.
+This concept manifests within the OpenHome platform by providing a marketplace or repository where developers can create and share applications that embody specific abilities. Users can install these apps to gain new functionalities, ranging from home automation features to lifestyle enhancements, all driven by the user's direct interaction with the interface.
 
-## connects-to
+### connects-to
 [[concepts/voice-first]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
@@ -23,5 +23,5 @@ In the OpenHome platform, abilities as apps can be seen in the user interface wh
 [[concepts/spatial-intelligence]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

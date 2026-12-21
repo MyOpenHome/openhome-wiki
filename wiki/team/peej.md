@@ -3,21 +3,21 @@
 title: Peej
 entity_type: team
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### who-they-are
-Peej is a member of the OpenHome team, though specific details about their role and background are currently unknown.
+Peej is a member of the OpenHome team. Details regarding their specific role and background are currently not available.
 
 ### what-they-own
-Information regarding the areas of the platform that Peej leads is also not available.
+The areas of the platform that Peej leads have not been specified.
 
 ### how-to-reach
-Peej's preferred contact information, including Discord handle or any social media accounts, is not currently documented.
+Peej's contact information, including Discord handle or social media profiles, is currently not provided.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```

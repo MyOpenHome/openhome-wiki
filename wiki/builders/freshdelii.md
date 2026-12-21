@@ -1,27 +1,27 @@
 ```markdown
 ---
-title: builders/freshdelii
+title: FreshDelii
 entity_type: builders
 status: stub
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 ---
 
 ### who-they-are
-Freshdelii is a community of active builders within the Homie ecosystem, focusing on creating innovative solutions and integrations.
+FreshDelii is a community builder focused on enhancing user experiences within the development ecosystem. Their background includes active participation in various community-driven initiatives, leveraging developer kits to create innovative solutions.
 
 ### what-they-built
-Details on specific shipped abilities or integrations are currently unavailable.
+Details regarding specific abilities or integrations shipped by FreshDelii are currently unavailable. More information might be needed to fully list their contributions.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
 ## connects-to
-[[abilities]]
-
-<!-- synthesized: 2026-12-20T15:53:19Z -->
+[[Abilities]]  <!-- Assuming there are general abilities related to community builders -->
+  
+<!-- synthesized: 2026-12-21T19:58:34Z -->
 ```
