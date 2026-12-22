@@ -1,26 +1,28 @@
 ```markdown
 ---
-title: Michael Gold
+title: builders/michaelgold
 entity_type: builders
 status: stub
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 ---
 
 ### who-they-are
-Michael Gold is an active community builder within the Homie ecosystem, engaged as a user role. Information regarding his background and specific projects he is working on is currently limited.
+Michael Gold is an active community builder engaged in creating innovative solutions and integrations within the developer ecosystem.
 
 ### what-they-built
-Details about the specific abilities or integrations that Michael Gold has shipped are not available.
+Information on specific abilities or integrations that Michael Gold has shipped is currently unavailable.
 
 ### grant-status
-Unknown
+none
 
 ### how-to-reach
-Contact information for Michael Gold is not provided.
+- Discord handle: Not provided
+- GitHub: Not provided
+- X: Not provided
 
 ## connects-to
-[[Ability Integrations]]
-[[Community Builders]]
+[[wikilink1]]
+[[wikilink2]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+<!-- synthesized: 2026-12-22T17:45:02Z -->
 ```

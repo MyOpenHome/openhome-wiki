@@ -1,27 +1,25 @@
-```markdown
----
-title: roadmap/shipped
+```yaml
+title: Roadmap: Shipped Features
 entity_type: roadmap
-status: stub
-last_updated: 2026-12-21
----
+status: live
+last_updated: 2026-12-22
+```
 
-### what-it-is
-Details regarding the shipped features or milestones from the roadmap are currently not available.
+## what-it-is
+This section outlines features or milestones that have already been successfully delivered.
 
-### status
-The status of shipped features or milestones is not documented.
+## status
+shipped
 
-### why-it-matters
-Understanding shipped features and milestones is essential for tracking the progress of the project and informing stakeholders of key developments.
+## why-it-matters
+The features and milestones listed in this roadmap provide enhancements to the user experience, improve functionality, and drive user engagement.
 
-### eta
-No estimated timelines for shipped features or milestones are provided.
+## eta
+The specific timelines for these shipped features are not detailed in the current information.
 
 ## connects-to
-[[roadmap]]
-[[features]]
-[[milestones]]
+[[roadmap/in-progress]]
+[[roadmap/planned]]
+[[roadmap/cancelled]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
-```
+<!-- synthesized: 2026-12-22T17:45:02Z -->

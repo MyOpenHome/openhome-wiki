@@ -1,19 +1,18 @@
-```markdown
----
+```yaml
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-21
----
+last_updated: 2026-12-22
+```
 
 ## definition
-Spatial intelligence refers to the ability to visualize and manipulate spatial relationships in various contexts. It encompasses understanding how objects relate to one another in space, which is crucial in many fields, including navigation, architecture, and virtual environments.
+Spatial intelligence refers to the ability to visualize and manipulate spatial relationships, including the awareness of the physical environment and understanding how objects relate to one another in space.
 
 ## why-it-matters
-In the context of OpenHome, spatial intelligence plays a significant role in enhancing user experiences by fostering interactions that are intuitive and context-aware. This capability supports the development of applications that require a nuanced understanding of user environments, making OpenHome more adaptable and user-friendly.
+In the context of OpenHome, spatial intelligence is crucial for enhancing user experiences through intuitive navigation and interaction within virtual and augmented environments. It allows users to engage with spatial data and applications effectively, making the platform more accessible and user-friendly.
 
 ## how-it-manifests
-Spatial intelligence in OpenHome may manifest through features that enable users to interact with their physical and digital environments seamlessly. This could include applications that allow for augmented reality (AR) overlays, spatial mapping of user preferences, or tools that help users visualize complex data in a spatial format.
+While specific applications of spatial intelligence within OpenHome may not be detailed, it can be inferred that features such as spatial navigation, augmented reality tools, and location-based services are influenced by this concept. These features enhance user engagement by providing a more interactive and immersive experience.
 
 ## connects-to
 [[concepts/abilities-as-apps]]
@@ -23,5 +22,4 @@ Spatial intelligence in OpenHome may manifest through features that enable users
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
-```
+<!-- synthesized: 2026-12-22T17:45:02Z -->

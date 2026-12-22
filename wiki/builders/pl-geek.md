@@ -1,25 +1,27 @@
-```yaml
+```markdown
+---
 title: builders/pl-geek
 entity_type: builders
 status: stub
-last_updated: 2026-12-21
-```
+last_updated: 2026-12-22
+---
 
-## who-they-are
-pl-geek is a member of the active community builders group, focusing on leveraging development kits to create and support various integrations and tools.
+### who-they-are
+Details about this builder's background and what they are building are currently unavailable.
 
-## what-they-built
-Specific details regarding what pl-geek has built or shipped are currently unavailable.
+### what-they-built
+Information on shipped abilities or integrations by this builder is not yet provided.
 
-## grant-status
-none
+### grant-status
+No grant status information is available for this builder.
 
-## how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+### how-to-reach
+Contact information for this builder is currently unknown.
 
 ## connects-to
-[[wikilink-to-abilities]]
+[[wikilink1]]  
+[[wikilink2]]  
+[[wikilink3]]  
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+<!-- synthesized: 2026-12-22T17:45:02Z -->
+```

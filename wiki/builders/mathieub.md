@@ -3,28 +3,25 @@
 title: builders/mathieub
 entity_type: builder
 status: stub
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 ---
 
-### who-they-are
-Mathieu B. is a community builder and Homie along with User roles. Information about their background and specific projects they are working on is currently limited.
+## who-they-are
+Mathieu is a builder within the active community of developers and innovators, holding development kit capabilities. Specific details regarding his background and what he is building are not available.
 
-### what-they-built
-Details about specific abilities or integrations that Mathieu B. has shipped are not available at this time.
+## what-they-built
+Information on specific abilities or integrations that Mathieu has shipped is currently unavailable.
 
-### grant-status
+## grant-status
 none
 
-### how-to-reach
-Discord handle: Unknown  
-GitHub: Unknown  
-X: Unknown  
+## how-to-reach
+Details on how to contact Mathieu are not provided.
 
 ## connects-to
 [[builders]]
-[[community]]
-[[Homie]]
-[[User roles]]
+[[community builders]]
+[[devkit holders]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+<!-- synthesized: 2026-12-22T17:45:02Z -->
 ```

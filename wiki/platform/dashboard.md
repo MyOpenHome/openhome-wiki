@@ -1,17 +1,18 @@
-```yaml
-title: platform/dashboard
+```markdown
+---
+title: Dashboard
 entity_type: platform
 status: stub
-last_updated: 2026-12-21
-```
+last_updated: 2026-12-22
+---
 
-## what-it-is
-The platform/dashboard serves as a central interface for users to interact with the OpenHome ecosystem, providing a visual representation of available features and functionalities.
+### what-it-is
+The dashboard is a user interface component of the OpenHome platform, designed to provide users with an overview and control of their connected devices and services.
 
-## how-it-works
-The dashboard allows users to manage their devices, monitor performance metrics, and configure settings for various connected services seamlessly. Its user-friendly design simplifies navigation between different components of the OpenHome platform, enhancing the overall user experience.
+### how-it-works
+The dashboard integrates with various elements of the OpenHome ecosystem, allowing users to manage their devices, monitor their status, and configure settings from a centralized location. It provides visual feedback and actionable controls for managing interactions among the connected devices, ensuring a seamless user experience.
 
-## current-status
+### current-status
 stub
 
 ## connects-to
@@ -23,4 +24,5 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+<!-- synthesized: 2026-12-22T17:45:02Z -->
+```

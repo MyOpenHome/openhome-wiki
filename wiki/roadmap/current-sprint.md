@@ -1,25 +1,27 @@
-```yaml
+```markdown
+---
 title: Roadmap Current Sprint
 entity_type: roadmap
-status: stub
-last_updated: 2026-12-21
-```
+status: live
+last_updated: 2026-12-22
+---
 
-# what-it-is
-The current sprint within the roadmap focuses on features and milestones aimed for development and deployment.
+### what-it-is
+This section outlines the current sprint in the development roadmap, detailing features and milestones under progress.
 
-# status
-stub
+### status
+in-progress
 
-# why-it-matters
-The current sprint is crucial for tracking the progression of new functionalities and enhancements, thereby ensuring teams are aligned with strategic goals.
+### why-it-matters
+The current sprint is crucial for aligning the development efforts with user needs and business objectives. Progress made during this sprint is expected to enhance overall functionality and user experience, leading to improved satisfaction and engagement.
 
-# eta
-Not available at this time.
+### eta
+Rough timelines for completion are not specified at this time.
 
 ## connects-to
-[[roadmap]]  
-[[features]]  
-[[milestones]]  
+[[roadmap]]
+[[sprint]]
+[[features]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+<!-- synthesized: 2026-12-22T17:45:02Z -->
+```

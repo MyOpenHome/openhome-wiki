@@ -1,25 +1,25 @@
-```markdown
----
-title: "Emperor Midas"
-entity_type: "builders"
-status: "stub"
-last_updated: 2026-12-21
----
+```yaml
+title: Emperormidas
+entity_type: builders
+status: stub
+last_updated: 2026-12-22
+```
 
-### who-they-are
-Emperor Midas is recognized in the community as an active builder and developer. Currently, their specific background and what they are building remains unclear due to lack of available information.
+## who-they-are
+Emperormidas is an active community builder within the devkit holder ecosystem, focusing on creating and shipping new capabilities for users.
 
-### what-they-built
-Details regarding abilities or integrations that Emperor Midas has shipped are not documented. There is a notable absence of any mentioned projects or contributions in the developer community.
+## what-they-built
+Currently, there are no specific abilities or integrations documented that Emperormidas has shipped.
 
-### grant-status
-There is no information available regarding grant applications or funding status for Emperor Midas.
+## grant-status
+none
 
-### how-to-reach
-Contact information, including Discord handle, GitHub, and X, are not provided or currently known.
+## how-to-reach
+Discord handle: Not available  
+GitHub: Not available  
+X: Not available  
 
 ## connects-to
-There are currently no specified links to recognized abilities or integrated projects associated with Emperor Midas.
+[[abilities]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
-```
+<!-- synthesized: 2026-12-22T17:45:02Z -->

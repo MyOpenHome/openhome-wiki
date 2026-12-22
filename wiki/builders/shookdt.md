@@ -3,24 +3,27 @@
 title: builders/shookdt
 entity_type: builder
 status: stub
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 ---
 
 ### who-they-are
-Shookdt is an active community builder recognized for their contributions in the field of technology. They are part of a collective of devkit holders focused on enhancing user experience and integration capabilities within their community.
+Shookdt is a community builder actively engaged in the development of tools and integrations that enhance user experience within the platform. The specifics of their background and motivation for building are currently not documented.
 
 ### what-they-built
-Details regarding specific abilities or integrations that Shookdt has shipped are currently unavailable.
+Details regarding the specific abilities or integrations that Shookdt has shipped are not available at this time.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-Information on how to reach Shookdt through Discord, GitHub, or other platforms is not present at this time.
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
 [[builders]]
-[[community builders]]
-[[devkit holders]]
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+[[community]]
+[[integrations]]
+
+<!-- synthesized: 2026-12-22T17:45:02Z -->
 ```

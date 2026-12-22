@@ -3,24 +3,25 @@
 title: jagatfx
 entity_type: builders
 status: stub
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 ---
 
-### who-they-are
-Jagatfx is a member of the active community of builders involved in creating and developing new abilities within the ecosystem. As a holder of the devkit, they are focused on leveraging this toolset to contribute effectively to the community.
+## who-they-are
+Jagatfx is part of the active community of builders, leveraging their skills as a devkit holder to create innovative solutions and integrations within their ecosystem.
 
-### what-they-built
-Details on specific abilities or integrations that jagatfx has shipped are currently unavailable.
+## what-they-built
+Specific details about the abilities or integrations that Jagatfx has shipped are currently not available.
 
-### grant-status
-None
+## grant-status
+none
 
-### how-to-reach
-Currently, there is no public information available regarding jagatfx's contact details or social media presence.
+## how-to-reach
+Discord: Not provided  
+GitHub: Not provided  
+X: Not provided  
 
 ## connects-to
-[[builder abilities]]
-[[community builders]]
-[[devkit]]
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+[[abilities]]
+
+<!-- synthesized: 2026-12-22T17:45:02Z -->
 ```

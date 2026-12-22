@@ -3,14 +3,14 @@
 title: platform/speakers
 entity_type: platform
 status: stub
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 ---
 
 ### what-it-is
-The Speakers platform in OpenHome facilitates the integration and management of audio playback systems within the OpenHome architecture, allowing devices to interact and communicate seamlessly.
+The Speakers platform is part of the OpenHome ecosystem that allows for interactive audio experiences across various devices.
 
 ### how-it-works
-The Speakers platform enables devices to connect to various audio sources, manage playback, and communicate with each other over a network. It supports multiple audio formats and can integrate with different audio services, allowing for a versatile listening experience across multiple devices. 
+The Speakers platform enables devices to communicate and synchronize audio playback, creating a cohesive sound experience within connected environments. It leverages a network of smart speakers to deliver content and facilitate user interaction through voice commands and other interfaces.
 
 ### current-status
 stub
@@ -24,5 +24,5 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-21T19:58:34Z -->
+<!-- synthesized: 2026-12-22T17:45:02Z -->
 ```
