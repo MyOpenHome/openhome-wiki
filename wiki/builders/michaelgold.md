@@ -3,26 +3,23 @@
 title: builders/michaelgold
 entity_type: builders
 status: stub
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 ---
 
 ### who-they-are
-Michael Gold is an active community builder engaged in creating innovative solutions and integrations within the developer ecosystem.
+Michael Gold is an active participant in the community, focusing on development and innovation within the ecosystem. Details regarding his background and specific projects are currently unavailable.
 
 ### what-they-built
-Information on specific abilities or integrations that Michael Gold has shipped is currently unavailable.
+Information on the abilities or integrations that Michael Gold has shipped is not provided at this time.
 
 ### grant-status
-none
+The grant status for Michael Gold is currently unknown.
 
 ### how-to-reach
-- Discord handle: Not provided
-- GitHub: Not provided
-- X: Not provided
+No contact information is available for reaching Michael Gold, including Discord handle, GitHub, or X.
 
 ## connects-to
-[[wikilink1]]
-[[wikilink2]]
+No relevant connects-to links can be established due to insufficient information.
 
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```

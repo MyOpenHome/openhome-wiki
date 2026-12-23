@@ -3,25 +3,23 @@
 title: builders/pl-geek
 entity_type: builders
 status: stub
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 ---
 
 ### who-they-are
-Details about this builder's background and what they are building are currently unavailable.
+Information about the background of pl-geek and what they are building is currently unavailable.
 
 ### what-they-built
-Information on shipped abilities or integrations by this builder is not yet provided.
+Details regarding the abilities or integrations shipped by pl-geek are not provided.
 
 ### grant-status
-No grant status information is available for this builder.
+The grant status for pl-geek is not documented.
 
 ### how-to-reach
-Contact information for this builder is currently unknown.
+Contact information, including Discord handle, GitHub, or X, for pl-geek is not available.
 
 ## connects-to
-[[wikilink1]]  
-[[wikilink2]]  
-[[wikilink3]]  
+[[wikilinks]]
 
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```

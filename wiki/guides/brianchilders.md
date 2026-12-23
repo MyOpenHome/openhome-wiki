@@ -1,23 +1,24 @@
 ```markdown
 ---
-title: guides/brianchilders
-entity_type: Community Guide
-status: stub
-last_updated: 2026-12-22
+title: "Brian Childers"
+entity_type: "guides/"
+status: "stub"
+last_updated: 2026-12-23
 ---
 
 ### who-they-are
-Brian Childers is a power user known for his expertise in providing assistance to newcomers in the community. His background includes extensive experience in various technical domains, making him a reliable source for guidance.
+Brian Childers is a community guide known for his expertise in onboarding new users within the community. His background includes extensive experience with various hardware setups and software tools.
 
 ### what-they-help-with
-Brian specializes in onboarding new users, particularly in navigating community resources and utilizing APIs effectively. He is equipped to assist with hardware inquiries and troubleshooting as well.
+Brian specializes in assisting users with technical setup, troubleshooting, and utilizing APIs effectively. He provides guidance on optimizing hardware for better performance in community applications.
 
 ### how-to-reach
-You can reach Brian on Discord, although specific contact details are not provided.
+Discord handle: @brianchilders
 
 ## connects-to
 [[guides]]
-[[Discord]]
+[[community]]
+[[hardware_setup]]
 [[APIs]]
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```

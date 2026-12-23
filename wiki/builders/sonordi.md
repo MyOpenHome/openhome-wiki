@@ -1,24 +1,29 @@
 ```markdown
 ---
-title: builders/sonordi
-entity_type: builders
-status: stub
-last_updated: 2026-12-22
+title: "builders/sonordi"
+entity_type: "builders"
+status: "stub"
+last_updated: 2026-12-23
 ---
 
-## who-they-are
-Sonordi is an active community builder, engaged in initiatives related to Homie and User roles. 
+### who-they-are
+Sonordi is an emerging builder in the community, focusing on creating and shipping innovative solutions using their devkit.
 
-## what-they-built
-Details about specific shipped abilities or integrations are currently unavailable.
+### what-they-built
+As of now, there are no specific details available regarding the abilities or integrations that Sonordi has shipped.
 
-## grant-status
+### grant-status
 none
 
-## how-to-reach
-Information about Sonordi's Discord handle, GitHub, or X is currently not available.
+### how-to-reach
+Discord handle: Not specified  
+GitHub: Not specified  
+X: Not specified  
 
 ## connects-to
-[[wikilink]]
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+[[builders]]
+[[devkit]]
+[[community builders]]
+
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```

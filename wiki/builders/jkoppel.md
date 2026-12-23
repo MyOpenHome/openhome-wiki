@@ -1,27 +1,23 @@
-```markdown
----
-title: "jkoppel"
-entity_type: "builders"
-status: "stub"
-last_updated: "2026-12-22"
----
+```yaml
+title: jkoppel
+entity_type: builders
+status: stub
+last_updated: 2026-12-23
+```
 
-### who-they-are
-jkoppel is part of the active community of builders engaged in the development and shipping of new integrations and abilities within their ecosystem.
+## who-they-are
+Background information and details about what jkoppel is building are currently not available.
 
-### what-they-built
-Information on specific abilities or integrations shipped by jkoppel is currently unavailable.
+## what-they-built
+Details regarding the specific shipped abilities or integrations by jkoppel are not provided.
 
-### grant-status
-None
+## grant-status
+grant-status information for jkoppel is not available.
 
-### how-to-reach
-- Discord: Unspecified
-- GitHub: Unspecified
-- X: Unspecified
+## how-to-reach
+Contact details such as Discord handle, GitHub, or X for jkoppel are not provided.
 
 ## connects-to
-[[builders]]
+No related abilities to link to are identified at this time.
 
-<!-- synthesized: 2026-12-22T17:45:02Z -->
-```
+<!-- synthesized: 2026-12-23T17:39:09Z -->

@@ -1,25 +1,28 @@
-```yaml
+```markdown
+---
 title: Spatial Intelligence
 entity_type: concepts
 status: stub
-last_updated: 2026-12-22
-```
+last_updated: 2026-12-23
+---
 
-## definition
-Spatial intelligence refers to the ability to visualize and manipulate spatial relationships, including the awareness of the physical environment and understanding how objects relate to one another in space.
+### definition
+Spatial intelligence refers to the ability to visualize and manipulate spatial information, allowing individuals to understand and navigate physical spaces effectively.
 
-## why-it-matters
-In the context of OpenHome, spatial intelligence is crucial for enhancing user experiences through intuitive navigation and interaction within virtual and augmented environments. It allows users to engage with spatial data and applications effectively, making the platform more accessible and user-friendly.
+### why-it-matters
+In the context of OpenHome, spatial intelligence is crucial for creating intuitive user experiences that leverage physical environments. It helps in the design of applications that can respond to users' locations and orientations, enhancing interaction with the platform.
 
-## how-it-manifests
-While specific applications of spatial intelligence within OpenHome may not be detailed, it can be inferred that features such as spatial navigation, augmented reality tools, and location-based services are influenced by this concept. These features enhance user engagement by providing a more interactive and immersive experience.
+### how-it-manifests
+At present, specific implementations of spatial intelligence within the OpenHome platform are not detailed. However, the concept is likely to influence features related to augmented reality, navigation, and environment-aware applications that require a deep understanding of spatial relationships.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]
 [[concepts/voice-first]]
 [[concepts/local-first]]
 [[concepts/web3-native]]
 [[concepts/dead-mans-switch]]
 [[concepts/grant-program]]
+[[concepts/spatial-intelligence]]
 
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+<!-- synthesized: 2026-12-23T17:39:09Z -->
+```

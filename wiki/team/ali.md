@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Team Ali
+title: team/ali
 entity_type: team
 status: stub
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 ---
 
 ### who-they-are
-Ali is a core team member at OpenHome. Further details about their role and background are currently unavailable.
+Ali is a member of the OpenHome team in an unspecified role, contributing to the organization's mission. Background details are currently unavailable.
 
 ### what-they-own
-Ali leads specific areas of the OpenHome platform, but detailed information about their ownership and responsibilities is not provided.
+Ali oversees areas of the OpenHome platform but specific responsibilities have not been detailed.
 
 ### how-to-reach
-Contact information, including Discord handle and any social media accounts such as X/Twitter, has not been specified.
+Contact methods for Ali have not been provided.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```

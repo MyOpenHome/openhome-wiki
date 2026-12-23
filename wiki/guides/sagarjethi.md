@@ -1,24 +1,23 @@
 ```markdown
 ---
-title: "sagarjethi"
-entity_type: "guides/"
-status: "stub"
-last_updated: "2026-12-22"
+title: Sagarjethi
+entity_type: guides/
+status: stub
+last_updated: 2026-12-23
 ---
 
-## who-they-are
-Sagarjethi is a community guide known for their contributions to helping onboard new users within the community. Their background includes extensive experience and knowledge relevant to community support.
+### who-they-are
+Sagarjethi is a community member known for contributing valuable insights and support to fellow users in the community. Their expertise lies in assisting new and existing users in understanding various aspects of the system.
 
-## what-they-help-with
-Sagarjethi specializes in providing assistance with community onboarding processes, helping users navigate different tools, services, and APIs that are essential for new members.
+### what-they-help-with
+Sagarjethi specializes in providing guidance related to community engagement, helping users navigate through challenges, and offering strategies for effective usage of available resources. 
 
-## how-to-reach
-You can reach Sagarjethi on Discord under the handle `sagarjethi`.
+### how-to-reach
+Discord handle: Not available
 
 ## connects-to
-[[Community Guides]]
-[[Onboarding Support]]
-[[User Assistance]]
-
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+[[guides]]
+[[community]]
+[[support]]
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```

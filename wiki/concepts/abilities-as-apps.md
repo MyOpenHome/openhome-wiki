@@ -1,27 +1,27 @@
 ```markdown
 ---
-title: concepts/abilities-as-apps
+title: "Abilities as Apps"
 entity_type: concepts
 status: live
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 ---
 
 ## definition
-Abilities-as-apps refer to a modular approach to functionalities within the OpenHome platform, where different abilities can be developed and deployed as independent applications. This enables users to customize their experience by selecting specific capabilities that meet their personal or functional needs.
+Abilities as Apps refers to the concept of modular functionalities within a platform that can be easily accessed and utilized like applications. This allows users to leverage specific capabilities as needed rather than being locked into a monolithic system.
 
 ## why-it-matters
-This concept is crucial for enhancing user engagement and flexibility in OpenHome. By allowing users to choose and combine various abilities, it fosters personalization and ensures that the platform can adapt to evolving user requirements without being confined to a single monolithic application.
+This concept is significant to OpenHome as it enables a flexible, user-driven environment where individuals can select and integrate functionalities that best suit their needs. It fosters a more personalized experience and encourages innovation by allowing developers to create and share new abilities seamlessly.
 
 ## how-it-manifests
-Abilities-as-apps are integrated throughout the OpenHome ecosystem, appearing as distinct functionalities that users can install and utilize. This includes voice control features, scheduling tasks, or connecting to smart devices, all functioning as separate apps that can be managed independently within the platform.
+In the OpenHome platform, this concept appears as various functionalities that users can activate or deactivate at will. These abilities can range from simple tasks like managing home automation to more complex interactions involving data processing or visualization, functioning much like standalone apps within a larger ecosystem.
 
 ## connects-to
-[[concepts/voice-first]]  
-[[concepts/local-first]]  
-[[concepts/web3-native]]  
-[[concepts/dead-mans-switch]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]
+- [[concepts/voice-first]]
+- [[concepts/local-first]]
+- [[concepts/web3-native]]
+- [[concepts/dead-mans-switch]]
+- [[concepts/spatial-intelligence]]
+- [[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-22T17:45:02Z -->
+<!-- synthesized: 2026-12-23T17:39:09Z -->
 ```
