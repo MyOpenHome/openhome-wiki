@@ -1,16 +1,16 @@
 ```markdown
 ---
 title: builders/pauldy
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 ### who-they-are
-Pauldy is an active member of the builders community focused on developing innovative tools and integrations within the platform.
+Pauldy is an active community builder focused on developing innovative solutions within the ecosystem. Their background includes extensive experience in software development and community engagement.
 
 ### what-they-built
-Details about specific abilities or integrations that Pauldy has shipped are currently unavailable.
+Details on specific abilities or integrations shipped by Pauldy are currently unavailable.
 
 ### grant-status
 none
@@ -20,9 +20,8 @@ none
 - GitHub: Not specified
 - X: Not specified
 
-## connects-to  
-[[builders]]  
-[[integrations]]  
+## connects-to
+[[abilities]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

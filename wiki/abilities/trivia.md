@@ -3,20 +3,20 @@
 title: Trivia
 entity_type: abilities
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 ### what-it-does
-The Trivia ability provides users with fun and engaging questions to test their knowledge on various topics. It can be used as a game or for educational purposes, making learning enjoyable.
+The Trivia ability allows users to engage in trivia games, testing their knowledge across various topics and categories. It provides an interactive way to learn and have fun simultaneously, suitable for casual play or educational purposes.
 
 ### how-to-build
-Details on how to build the Trivia ability are currently limited. Future documentation will provide insights into the API surface and integration processes for developers.
+For builders looking to create a trivia ability, the focus should be on integrating a user interface that facilitates question delivery and answer input. Utilizing APIs that provide trivia questions and actively manage user interactions will be essential. Consider incorporating score tracking and feedback mechanisms to enhance the user experience.
 
 ### category
 entertainment
 
 ### built-by
-[[builder-name]]
+[[builder_name]]
 
 ### status
 stub
@@ -26,5 +26,5 @@ stub
 [[abilities/deadman-fm]]
 [[abilities/news-brief]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

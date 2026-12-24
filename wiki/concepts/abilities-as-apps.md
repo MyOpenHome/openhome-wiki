@@ -1,27 +1,27 @@
 ```markdown
 ---
-title: "Abilities as Apps"
+title: concepts/abilities-as-apps
 entity_type: concepts
-status: live
-last_updated: 2026-12-23
+status: stub
+last_updated: 2026-12-24
 ---
 
-## definition
-Abilities as Apps refers to the concept of modular functionalities within a platform that can be easily accessed and utilized like applications. This allows users to leverage specific capabilities as needed rather than being locked into a monolithic system.
+### definition
+Abilities-as-apps is a concept in OpenHome that allows various functionalities and features to be expressed and utilized as independent applications. This modular approach enables users to select and integrate specific abilities tailored to their needs.
 
-## why-it-matters
-This concept is significant to OpenHome as it enables a flexible, user-driven environment where individuals can select and integrate functionalities that best suit their needs. It fosters a more personalized experience and encourages innovation by allowing developers to create and share new abilities seamlessly.
+### why-it-matters
+This concept is essential to OpenHome as it enhances user experience and customization, allowing users to assemble a personalized suite of capabilities. By treating abilities as discrete apps, the platform can evolve and adapt more swiftly to user demands and technological changes.
 
-## how-it-manifests
-In the OpenHome platform, this concept appears as various functionalities that users can activate or deactivate at will. These abilities can range from simple tasks like managing home automation to more complex interactions involving data processing or visualization, functioning much like standalone apps within a larger ecosystem.
+### how-it-manifests
+Abilities-as-apps appears throughout the OpenHome platform as individual modules or applications that can be added or removed according to user preferences. This modularity promotes flexibility and a user-centric design, enabling more seamless interactions.
 
-## connects-to
-- [[concepts/voice-first]]
-- [[concepts/local-first]]
-- [[concepts/web3-native]]
-- [[concepts/dead-mans-switch]]
-- [[concepts/spatial-intelligence]]
-- [[concepts/grant-program]]
+### connects-to
+[[concepts/voice-first]]  
+[[concepts/local-first]]  
+[[concepts/web3-native]]  
+[[concepts/dead-mans-switch]]  
+[[concepts/spatial-intelligence]]  
+[[concepts/grant-program]]  
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

@@ -1,25 +1,26 @@
 ```markdown
 ---
 title: builders/pl-geek
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
-### who-they-are
-Information about the background of pl-geek and what they are building is currently unavailable.
+## who-they-are
+pl-geek is an active member of the community focusing on building innovative applications and tools within the developer ecosystem. They are involved in leveraging their skills and resources to create impactful projects.
 
-### what-they-built
-Details regarding the abilities or integrations shipped by pl-geek are not provided.
+## what-they-built
+Currently, there is no specific information available regarding the abilities or integrations that pl-geek has shipped.
 
-### grant-status
-The grant status for pl-geek is not documented.
+## grant-status
+None
 
-### how-to-reach
-Contact information, including Discord handle, GitHub, or X, for pl-geek is not available.
+## how-to-reach
+No contact information is available for pl-geek at this time.
 
 ## connects-to
-[[wikilinks]]
+* [[builders/]]
+* [[abilities/]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

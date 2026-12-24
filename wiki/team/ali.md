@@ -1,23 +1,21 @@
-```markdown
----
+```yaml
 title: team/ali
 entity_type: team
 status: stub
-last_updated: 2026-12-23
----
+last_updated: 2026-12-24
+```
 
-### who-they-are
-Ali is a member of the OpenHome team in an unspecified role, contributing to the organization's mission. Background details are currently unavailable.
+## who-they-are
+Ali is a member of the OpenHome team, serving in a significant role that contributes to the platform's development.
 
-### what-they-own
-Ali oversees areas of the OpenHome platform but specific responsibilities have not been detailed.
+## what-they-own
+Ali leads several areas of the OpenHome platform, though specific details regarding those areas are not available.
 
-### how-to-reach
-Contact methods for Ali have not been provided.
+## how-to-reach
+Contact information for Ali is currently unspecified.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
-```
+<!-- synthesized: 2026-12-24T17:28:25Z -->

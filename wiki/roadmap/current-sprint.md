@@ -2,26 +2,26 @@
 ---
 title: Roadmap Current Sprint
 entity_type: roadmap
-status: stub
-last_updated: 2026-12-23
+status: live
+last_updated: 2026-12-24
 ---
 
 ### what-it-is
-The current sprint in the roadmap is focused on ongoing development efforts, although specific features or milestones have not been disclosed.
+The current sprint involves ongoing development efforts related to various features and milestones.
 
 ### status
 in-progress
 
 ### why-it-matters
-Understanding the current sprint helps stakeholders stay informed about the development trajectory and upcoming releases.
+The current sprint is essential for advancing our development timeline and ensuring that key features are rolled out effectively to improve user experience and functionality.
 
 ### eta
-Rough timeline information is not available at this time.
+Rough timelines for the ongoing features will be determined as the sprint progresses.
 
 ## connects-to
-[[roadmap/]]
-[[roadmap/planned]]
-[[roadmap/shipped]]
+[[roadmap]]
+[[features]]
+[[milestones]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

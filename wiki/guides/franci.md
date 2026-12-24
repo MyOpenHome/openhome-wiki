@@ -1,24 +1,21 @@
 ```markdown
 ---
-title: guides/franci
-entity_type: Community Guide
+title: Franci
+entity_type: guides/
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
-## who-they-are
-Franci is a power user in the community, recognized for their contributions and ability to assist newcomers.
+### who-they-are
+Franci is a community guide known for supporting and onboarding users within the community.
 
-## what-they-help-with
-Franci specializes in onboarding users and providing guidance on using various community tools and resources.
+### what-they-help-with
+Franci specializes in providing assistance with various tools and resources that facilitate user engagement and technical support.
 
-## how-to-reach
-You can reach Franci on Discord under the handle **Franci**.
+### how-to-reach
+You can reach Franci on Discord.
 
 ## connects-to
-[[guides]]
-[[community]]
-[[user_support]]
-
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+[[guides/]]
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

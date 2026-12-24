@@ -3,27 +3,26 @@
 title: bradymck
 entity_type: builders
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 ### who-they-are
-bradymck is an active community builder within the developers' ecosystem, recognized for engaging with users who hold development kits (devkits). 
+Brady McK is an active community builder in the Homie + User roles, utilizing devkit tools to enhance his projects.
 
 ### what-they-built
-Specific details regarding the abilities or integrations that bradymck has shipped are currently unavailable.
+Details on specific abilities or integrations that Brady has shipped are currently unavailable.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Unknown  
-GitHub: Unknown  
-X: Unknown  
+Discord: Not specified  
+GitHub: Not specified  
+X: Not specified  
 
 ## connects-to
 [[builders]]
 [[devkit]]
-[[community builders]]
-
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+[[community]]
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

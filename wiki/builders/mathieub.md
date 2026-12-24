@@ -3,28 +3,28 @@
 title: builders/mathieub
 entity_type: builders
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
-### who-they-are
-Mathieu B is an active community builder focused on developing abilities and integrations within the Homie framework. He is a devkit holder and contributes to enhancing the capabilities available to users in the community.
+## who-they-are
+Mathieu B. is a member of the builders community actively involved in developing innovative solutions and capabilities within the ecosystem.
 
-### what-they-built
-Information on specific abilities or integrations that Mathieu B has shipped is currently unavailable.
+## what-they-built
+As of now, specific abilities or integrations built by Mathieu B. are not documented or available.
 
-### grant-status
+## grant-status
 none
 
-### how-to-reach
+## how-to-reach
 - Discord: Not specified
 - GitHub: Not specified
 - X: Not specified
 
 ## connects-to
 [[builders]]
-[[Homie]]
-[[developer]]
-[[integrations]]
+[[community]]
+[[integration]]
+[[ecosystem]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

@@ -1,25 +1,28 @@
 ```markdown
 ---
-title: builders/emperormidas
-entity_type: builders
+title: Emperormidas
+entity_type: builders/
 status: stub
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 ### who-they-are
-Emperormidas is an active member of the community, contributing as a developer in the ecosystem. The specifics of their background and the nature of what they are building have not been detailed in the available sources.
+Emperormidas is a member of the active community of builders focused on developing capabilities within the ecosystem. Their specific background and the projects they are currently building have not been detailed yet.
 
 ### what-they-built
-There is currently no information available on specific abilities or integrations that Emperormidas has shipped.
+There is currently no information available regarding any specific abilities or integrations that Emperormidas has shipped.
 
 ### grant-status
-none
+Unknown
 
 ### how-to-reach
-No contact information such as Discord handle, GitHub profile, or social media links have been provided.
+Contact via Discord: Not specified  
+GitHub: Not specified  
+X: Not specified  
 
 ## connects-to
-[[builders]]
+[[abilities]]
+[[integrations]]
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```

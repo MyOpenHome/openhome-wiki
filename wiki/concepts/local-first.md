@@ -1,21 +1,21 @@
 ```markdown
 ---
-title: Local First
+title: Local-First
 entity_type: concepts
-status: stub
-last_updated: 2026-12-23
+status: live
+last_updated: 2026-12-24
 ---
 
-## definition
-Local First refers to a design philosophy that emphasizes the importance of local data storage and processing to enhance user experience, reduce latency, and increase privacy and control over personal data.
+### definition
+Local-First is a design philosophy that prioritizes local data storage and processing on user devices before syncing with cloud services. This approach enhances performance, increases control over personal data, and promotes resilience in connectivity.
 
-## why-it-matters
-This concept is relevant to OpenHome as it aligns with the core values of providing users with greater autonomy over their personal data and ensuring fast, reliable access to their information regardless of network conditions. By prioritizing local data, OpenHome can create more resilient applications that continue to function even in offline environments.
+### why-it-matters
+In the context of OpenHome, Local-First is crucial as it empowers users to maintain ownership and control over their data. By reducing reliance on cloud services, it mitigates risks associated with data privacy and dependency on internet connectivity, making experiences more reliable and efficient.
 
-## how-it-manifests
-In the OpenHome platform, Local First can manifest through features that allow users to store data locally on their devices. This includes the ability to interact with applications without requiring a constant internet connection, enabling smoother and faster user experiences. Additionally, local data processing contributes to enhanced privacy, as sensitive information can remain on the user's device instead of being transmitted to remote servers.
+### how-it-manifests
+Local-First manifests within the OpenHome platform through features that enable applications to function primarily on local devices. This includes functionalities such as offline access to data, synchronization mechanisms that work seamlessly when connectivity is available, and user interfaces that allow for direct interaction without immediate cloud dependencies.
 
-## connects-to
+### connects-to
 [[concepts/abilities-as-apps]]  
 [[concepts/voice-first]]  
 [[concepts/web3-native]]  
@@ -23,5 +23,5 @@ In the OpenHome platform, Local First can manifest through features that allow u
 [[concepts/spatial-intelligence]]  
 [[concepts/grant-program]]  
 
-<!-- synthesized: 2026-12-23T17:39:09Z -->
+<!-- synthesized: 2026-12-24T17:28:25Z -->
 ```
