@@ -1,28 +1,25 @@
 ```markdown
 ---
-title: bradymck
-entity_type: builders
+title: builders/bradymck
+entity_type: builder
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 ### who-they-are
-Brady McK is an active community builder in the Homie + User roles, utilizing devkit tools to enhance his projects.
+No detailed background information available about bradymck or what they are building.
 
 ### what-they-built
-Details on specific abilities or integrations that Brady has shipped are currently unavailable.
+No specific information is available regarding abilities or integrations that bradymck has shipped.
 
 ### grant-status
-none
+No information on grant status is available.
 
 ### how-to-reach
-Discord: Not specified  
-GitHub: Not specified  
-X: Not specified  
+No contact information is available for reaching bradymck via Discord, GitHub, or X.
 
 ## connects-to
-[[builders]]
-[[devkit]]
-[[community]]
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+No related [[wikilinks]] are available.
+
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```

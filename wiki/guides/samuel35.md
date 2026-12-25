@@ -3,21 +3,22 @@
 title: guides/samuel35
 entity_type: Community Guide
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 ### who-they-are
-Samuel35 is recognized as a power user in the community, actively engaging in helping others through their expertise and knowledge.
+Samuel35 is a power user known within the community for their extensive experience and expertise.
 
 ### what-they-help-with
-Samuel35 specializes in onboarding new users, providing guidance on various community tools and resources.
+Samuel35 specializes in onboarding new users, providing assistance with various tools and technologies relevant to the community.
 
 ### how-to-reach
-Discord handle: @samuel35
+You can reach Samuel35 on Discord.
 
 ## connects-to
 [[guides]]
 [[community]]
 [[onboarding]]
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+
+<!-- synthesized: 2026-12-25T17:25:30Z -->  
 ```

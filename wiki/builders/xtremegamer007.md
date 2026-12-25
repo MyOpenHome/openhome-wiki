@@ -1,27 +1,29 @@
 ```markdown
 ---
-title: builders/xtremegamer007
-entity_type: builder
+title: xtremegamer007
+entity_type: builders/
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 ### who-they-are
-xtremegamer007 is a member of the active builder community with a focus on developing engaging integrations and capabilities within the platform. Specifics about their background or expertise have not been provided.
+xtremegamer007 is recognized within the community as a builder holding a devkit, actively participating in the development of innovative solutions and integrations.
 
 ### what-they-built
-As of now, there are no documented shipped abilities or integrations attributed to xtremegamer007.
+Details about specific abilities or integrations shipped by xtremegamer007 are currently not available.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord handle: Not specified
-- GitHub: Not specified
-- X (formerly Twitter): Not specified
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
 ## connects-to
-[[builders]]
+[[abilities]]
+[[developers]]
+[[community builders]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```

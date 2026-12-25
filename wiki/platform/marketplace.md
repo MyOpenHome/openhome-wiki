@@ -1,28 +1,25 @@
 ```markdown
 ---
 title: Platform Marketplace
-entity_type: platform
+entity_type: platform/marketplace
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
-## what-it-is
-The marketplace is a component of the OpenHome platform that allows users to discover, purchase, and manage various digital products and services designed for enhanced home automation experiences.
+### what-it-is
+The platform marketplace is an online space designed for users to discover, purchase, and manage various applications, services, or enhancements that are compatible with the OpenHome ecosystem.
 
-## how-it-works
-The marketplace integrates seamlessly with the OpenHome ecosystem, enabling users to browse available products and services from third-party developers. It provides an intuitive interface for users to access various offerings, including smart home devices, applications, and content that can be connected to their OpenHome systems.
+### how-it-works
+The marketplace allows users to browse through a curated selection of offerings specifically designed to integrate with the OpenHome platform. Users can search for applications based on their preferences, read descriptions, and view user ratings. Once an application is selected, it can be purchased or downloaded directly from the marketplace for seamless integration into the OpenHome system.
 
-## current-status
+### current-status
 stub
 
 ## connects-to
 [[platform/openhome]]
-[[platform/speakers]]
-[[platform/abilities]]
 [[platform/dashboard]]
-[[platform/voice-ai]]
-[[platform/local-link]]
+[[platform/abilities]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z --> 
+<!-- synthesized: 2026-12-25T17:25:30Z --> 
 ```

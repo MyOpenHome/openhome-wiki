@@ -1,29 +1,28 @@
 ```markdown
 ---
 title: illectric-co
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 ### who-they-are
-Illectric-Co is an active community builder engaged in various projects within the development kit ecosystem. They focus on fostering innovation and collaboration among developers who hold devkits.
+Illectric-co is a community-oriented builder focused on developing applications and integrations that leverage decentralized technologies. They are actively engaged in the builder community, working on projects that enhance user experience and capabilities within decentralized ecosystems.
 
 ### what-they-built
-As of now, specific shipped abilities or integrations related to illectric-co have not been documented.
+Currently, there are no specific abilities or integrations publicly documented as completed by illectric-co. Further updates are needed to outline their shipped projects and contributions.
 
 ### grant-status
 none
 
 ### how-to-reach
-- Discord handle: Not specified
-- GitHub: Not specified
-- X: Not specified
+- Discord: Not available
+- GitHub: Not available
+- X: Not available
 
 ## connects-to
-[[wikilink1]]
-[[wikilink2]]
-[[wikilink3]]
-
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+[[builders]]
+[[decentralized_technologies]]
+[[community_builders]]
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```

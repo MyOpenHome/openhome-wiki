@@ -1,18 +1,17 @@
-```markdown
----
-title: OpenHome
-entity_type: platform
+```yaml
+title: OpenHome Platform
+entity_type: platform/openhome
 status: stub
-last_updated: 2026-12-24
----
+last_updated: 2026-12-25
+```
 
-### what-it-is
-OpenHome is a platform designed to facilitate seamless integration and interaction among smart devices, particularly focusing on audio and multimedia applications.
+## what-it-is
+OpenHome is a platform designed to facilitate interoperability among smart home devices, enabling users to seamlessly connect and control a variety of devices across different manufacturers.
 
-### how-it-works
-OpenHome operates by enabling devices to communicate over a shared network, allowing users to control various functionalities such as audio playback and device management through a unified interface. The architecture is built around interoperability standards that support diverse device types and manufacturers, promoting a user-friendly experience for managing home multimedia systems.
+## how-it-works
+While specific technical details are limited, OpenHome works by providing a unified architecture that allows devices like speakers, lights, and other smart home appliances to communicate and function together. This platform aids in managing home automation scenarios, making it easier for users to integrate and operate their smart devices through a centralized interface.
 
-### current-status
+## current-status
 stub
 
 ## connects-to
@@ -24,5 +23,4 @@ stub
 [[platform/marketplace]]
 [[platform/live-editor]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z -->
-```
+<!-- synthesized: 2026-12-25T17:25:30Z -->

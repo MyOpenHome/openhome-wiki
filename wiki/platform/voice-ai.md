@@ -1,28 +1,28 @@
 ```markdown
 ---
-title: Voice AI
-entity_type: platform/voice-ai
+title: platform/voice-ai
+entity_type: platform
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
-### what-it-is
-Voice AI is a component of the OpenHome platform that enables voice interaction capabilities. It leverages artificial intelligence to facilitate natural language processing and voice recognition, allowing users to control devices and access information through voice commands.
+## what-it-is
+Voice AI refers to the capabilities within the OpenHome platform that enable voice recognition and natural language processing, allowing users to interact with devices using spoken commands.
 
-### how-it-works
-Voice AI operates by using machine learning algorithms trained on a variety of speech patterns and language contexts. When a user issues a voice command, the system converts the sound into digital signals that are then analyzed to understand intent. This interpretation can trigger actions, such as playing music, adjusting settings on a device, or providing information, enhancing user experience through hands-free operation.
+## how-it-works
+The Voice AI module operates by utilizing machine learning algorithms to analyze and understand spoken language. It processes input through microphones in connected devices, interprets the commands, and triggers appropriate responses or actions through the OpenHome ecosystem. This allows for hands-free control and seamless interaction with various smart home functions.
 
-### current-status
+## current-status
 stub
 
-### connects-to
-[[platform/openhome]]  
-[[platform/speakers]]  
-[[platform/abilities]]  
-[[platform/dashboard]]  
-[[platform/local-link]]  
-[[platform/marketplace]]  
-[[platform/live-editor]]  
+## connects-to
+[[platform/openhome]]
+[[platform/speakers]]
+[[platform/abilities]]
+[[platform/dashboard]]
+[[platform/local-link]]
+[[platform/marketplace]]
+[[platform/live-editor]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```

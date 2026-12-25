@@ -1,28 +1,28 @@
 ```markdown
 ---
 title: builders/sonordi
-entity_type: builder
+entity_type: builders
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 ### who-they-are
-Sonordi is a community builder focused on collaborating to enhance user experiences and create innovative solutions within their ecosystem.
+Sonordi is a community builder involved in developing integrated solutions for various applications. They hold devkits that allow them to ship abilities in collaboration with the broader community.
 
 ### what-they-built
-Information on specific abilities or integrations that Sonordi has shipped is currently unavailable.
+Specific abilities or integrations that Sonordi has shipped are currently not documented.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord: Not specified  
-GitHub: Not specified  
-X: Not specified  
+- Discord handle: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-[[abilities]]  
-[[community builders]]  
+[[abilities]]
+[[integrations]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```

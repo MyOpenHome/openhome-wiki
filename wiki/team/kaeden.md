@@ -1,23 +1,26 @@
 ```markdown
 ---
-title: Kaeden
+title: "Kaeden"
 entity_type: team
 status: stub
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 ### who-they-are
-Role at OpenHome: Information not available. Background: Information not available.
+Role at OpenHome: Unknown  
+Background: Unknown
 
 ### what-they-own
-Areas of the platform they lead: Information not available.
+Areas of the platform they lead: Unknown
 
 ### how-to-reach
-Discord handle: Information not available. X/Twitter: Information not available. Preferred contact: Information not available.
+Discord handle: Unknown  
+X/Twitter: Unknown  
+Preferred contact: Unknown
 
 ## connects-to
-[[team/jesse]]
+[[team/jesse]]  
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```

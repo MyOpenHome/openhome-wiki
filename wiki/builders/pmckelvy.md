@@ -1,25 +1,27 @@
-```yaml
+```markdown
+---
 title: pmckelvy
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-24
-```
+last_updated: 2026-12-25
+---
 
-## who-they-are
-pmckelvy is a community builder actively engaged in enhancing the developer ecosystem. They hold development kit capabilities and are focused on creating innovative solutions within the community.
+### who-they-are
+pmckelvy is an active community builder involved in developing tools and resources for the builder community. Their focus is on enhancing collaboration and productivity within the ecosystem.
 
-## what-they-built
-Specific details on the abilities or integrations shipped by pmckelvy are currently unavailable.
+### what-they-built
+Currently, there are no specific shipped abilities or integrations documented for pmckelvy.
 
-## grant-status
-unknown
+### grant-status
+none
 
-## how-to-reach
-- Discord: not specified
-- GitHub: not specified
-- X: not specified
+### how-to-reach
+- Discord: pmckelvy
+- GitHub: [pmckelvy](https://github.com/pmckelvy)
+- X: [pmckelvy](https://twitter.com/pmckelvy)
 
 ## connects-to
-[[abilities]]
-
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+[[builders/]]
+[[community builders]]
+<!-- synthesized: 2026-12-25T17:25:30Z -->
+```

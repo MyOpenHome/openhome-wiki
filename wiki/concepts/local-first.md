@@ -1,27 +1,25 @@
 ```markdown
 ---
-title: Local-First
+title: Local First
 entity_type: concepts
-status: live
-last_updated: 2026-12-24
+status: stub
+last_updated: 2026-12-25
 ---
 
-### definition
-Local-First is a design philosophy that prioritizes local data storage and processing on user devices before syncing with cloud services. This approach enhances performance, increases control over personal data, and promotes resilience in connectivity.
+## definition
+Local First refers to a design principle in technology where applications prioritize local data storage and processing on the user's device over relying on remote servers. This approach aims to enhance user experience, speed, and data privacy.
 
-### why-it-matters
-In the context of OpenHome, Local-First is crucial as it empowers users to maintain ownership and control over their data. By reducing reliance on cloud services, it mitigates risks associated with data privacy and dependency on internet connectivity, making experiences more reliable and efficient.
+## why-it-matters
+In the context of OpenHome, Local First is significant as it supports user autonomy and data sovereignty, allowing individuals to control their own data and interactions without being dependent on centralized services. This principle aligns with the broader goals of a decentralized network, enhancing resilience and reliability.
 
-### how-it-manifests
-Local-First manifests within the OpenHome platform through features that enable applications to function primarily on local devices. This includes functionalities such as offline access to data, synchronization mechanisms that work seamlessly when connectivity is available, and user interfaces that allow for direct interaction without immediate cloud dependencies.
+## how-it-manifests
+Local First is manifested in OpenHome through applications that store user data locally and synchronize with the cloud only as needed. This ensures that even in the absence of an internet connection, users can access their data and utilize functionalities effectively. This approach also facilitates faster response times and a more responsive user interface.
 
-### connects-to
-[[concepts/abilities-as-apps]]  
-[[concepts/voice-first]]  
-[[concepts/web3-native]]  
-[[concepts/dead-mans-switch]]  
-[[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]  
+## connects-to
+[[concepts/abilities-as-apps]]
+[[concepts/web3-native]]
+[[concepts/dead-mans-switch]]
+[[concepts/spatial-intelligence]]
 
-<!-- synthesized: 2026-12-24T17:28:25Z -->
+<!-- synthesized: 2026-12-25T17:25:30Z -->
 ```
