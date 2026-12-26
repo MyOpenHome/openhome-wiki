@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: builders/shookdt
-entity_type: community builder
+title: "builders/shookdt"
+entity_type: builders
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
-### who-they-are
-Shookdt is an active member of the community involved in building integrations for the platform. They are a devkit holder.
+## who-they-are
+Shookdt is an active community builder within the devkit holder ecosystem, focusing on developing and shipping various integrations and abilities.
 
-### what-they-built
-Information on specific abilities or integrations shipped by Shookdt is currently not available.
+## what-they-built
+Details on specific abilities or integrations that Shookdt has shipped are currently not available.
 
-### grant-status
-none
+## grant-status
+unknown
 
-### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+## how-to-reach
+Contact information for Shookdt is not provided.
 
 ## connects-to
-[[builders]]
+[[abilities]]
+[[community_builders]]
 [[devkit]]
-[[community builders]]
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

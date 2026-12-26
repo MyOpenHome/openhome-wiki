@@ -1,23 +1,25 @@
-```markdown
----
+```yaml
 title: Doogriss
 entity_type: team
 status: stub
-last_updated: 2026-12-25
----
+last_updated: 2026-12-26
+```
 
 ### who-they-are
-Role at OpenHome: Information not available. Background information is not provided.
+Role at OpenHome: Information not available.
+
+Background: Information not available.
 
 ### what-they-own
-Areas of the platform they lead: Information not available. Specific responsibilities are not mentioned.
+Areas of the platform they lead: Information not available.
 
 ### how-to-reach
-Contact information: Not available.
+Discord handle: Information not available.  
+X/Twitter: Information not available.  
+Preferred contact: Information not available.
 
 ## connects-to
-[[team/jesse]]
-[[team/shannon]]
+[[wikilinks]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

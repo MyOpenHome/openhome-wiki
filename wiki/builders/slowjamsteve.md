@@ -1,27 +1,24 @@
 ```markdown
 ---
 title: SlowJamSteve
-entity_type: builders
+entity_type: builders/
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-SlowJamSteve is a member of the active community focused on developing and enhancing capabilities within the Homie and User roles. They are recognized for their contributions and involvement in the community as a devkit holder.
+SlowJamSteve is acknowledged as a builder actively engaged in developing capabilities within the community. However, detailed background information and specific projects currently under construction are not available.
 
 ### what-they-built
-Currently, there are no specific shipped abilities or integrations documented for SlowJamSteve.
+Information regarding specific abilities or integrations that SlowJamSteve has shipped is currently not available.
 
 ### grant-status
-none
+None
 
 ### how-to-reach
-- Discord: Not specified
-- GitHub: Not specified
-- X: Not specified
+Currently, there is no available information on how to reach SlowJamSteve through Discord, GitHub, or X.
 
 ## connects-to
-[[abilities]]
-[[community]]
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+[[wikilinks]]
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

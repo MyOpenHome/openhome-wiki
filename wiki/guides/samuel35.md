@@ -1,24 +1,23 @@
 ```markdown
 ---
-title: guides/samuel35
-entity_type: Community Guide
-status: stub
-last_updated: 2026-12-25
+title: "Samuel35"
+entity_type: "guides/"
+status: "stub"
+last_updated: 2026-12-26
 ---
 
-### who-they-are
-Samuel35 is a power user known within the community for their extensive experience and expertise.
+## who-they-are
+Samuel35 is a community guide known for their contributions to helping users navigate various aspects of technology and software.
 
-### what-they-help-with
-Samuel35 specializes in onboarding new users, providing assistance with various tools and technologies relevant to the community.
+## what-they-help-with
+Samuel35 specializes in providing support and guidance related to software usage, troubleshooting, and best practices. They are adept at helping users with hardware setups and API integrations.
 
-### how-to-reach
+## how-to-reach
 You can reach Samuel35 on Discord.
 
 ## connects-to
 [[guides]]
 [[community]]
-[[onboarding]]
-
-<!-- synthesized: 2026-12-25T17:25:30Z -->  
+[[software]] 
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

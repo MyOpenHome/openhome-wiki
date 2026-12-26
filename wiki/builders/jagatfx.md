@@ -1,16 +1,16 @@
 ```markdown
 ---
-title: jagatfx
+title: JagatFX
 entity_type: builders
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-Jagatfx is an active community builder within the Homie environment. They hold devkit and are focused on developing innovative solutions for the community.
+JagatFX is a community builder within the devkit holder ecosystem. They are focused on developing integrations and tools that enhance the user experience and functionality of existing frameworks.
 
 ### what-they-built
-No specific abilities or integrations have been documented as shipped by jagatfx at this time.
+As of the latest update, specific abilities or integrations that JagatFX has shipped are not documented.
 
 ### grant-status
 none
@@ -21,7 +21,8 @@ none
 - X: Not specified
 
 ## connects-to
-[[abilities]]
+[[developers]]
+[[community builders]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

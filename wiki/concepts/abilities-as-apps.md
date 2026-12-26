@@ -1,20 +1,21 @@
-```yaml
+```markdown
+---
 title: concepts/abilities-as-apps
 entity_type: concepts
 status: stub
-last_updated: 2026-12-25
-```
+last_updated: 2026-12-26
+---
 
-## definition
-The concept of "abilities-as-apps" refers to the practice of treating functional abilities or services as modular applications that can be easily integrated, deployed, or upgraded within a platform.
+### definition
+The concept of abilities-as-apps refers to the idea of encapsulating functionalities and skills as discrete applications that can be easily managed, deployed, and integrated within a larger system or platform.
 
-## why-it-matters
-This concept is crucial to OpenHome as it promotes flexibility and efficiency in how users interact with various functionalities. By allowing abilities to be treated as separate applications, OpenHome can enhance user experience through seamless integration and customization of services, enabling users to tailor their environment to their specific needs.
+### why-it-matters
+This concept is significant to OpenHome as it allows for the modularization of features, making it easier for developers and users to access specific capabilities on demand. It enhances user experience by enabling seamless interactions and customization of services according to preferences.
 
-## how-it-manifests
-In the OpenHome platform, "abilities-as-apps" manifests in the form of discrete functionalities that users can enable or disable at will. This modularity allows for more dynamic interaction with the platform, as users can assemble a personalized suite of applications that fit their lifestyle or preferences.
+### how-it-manifests
+While specific examples within the OpenHome platform are not provided, the abilities-as-apps concept likely manifests through a range of self-contained applications or modules that users can interact with. These modules would facilitate various tasks or services, symbolizing the shift towards a more flexible and user-adaptable environment.
 
-## connects-to
+### connects-to
 [[concepts/voice-first]]  
 [[concepts/local-first]]  
 [[concepts/web3-native]]  
@@ -22,4 +23,5 @@ In the OpenHome platform, "abilities-as-apps" manifests in the form of discrete 
 [[concepts/spatial-intelligence]]  
 [[concepts/grant-program]]  
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
+```

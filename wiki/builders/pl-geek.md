@@ -1,28 +1,27 @@
 ```markdown
 ---
-title: builders/pl-geek
+title: pl-geek
 entity_type: builders
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-pl-geek is an active member of the community focusing on building innovative tools and integrations within the developer ecosystem. Their background includes involvement in various projects that enhance user experience and functionality in software development.
+Pl-geek is a member of an active community of builders focusing on the development of tools and integrations within the ecosystem. They are a devkit holder working to enhance user experiences through various shipping abilities.
 
 ### what-they-built
-As of now, specific abilities or integrations that pl-geek has shipped are not detailed in the available information.
+Currently, there are no specific shipped abilities or integrations documented for pl-geek.
 
 ### grant-status
 none
 
 ### how-to-reach
-Discord handle: Not specified  
-GitHub: Not specified  
-X: Not specified  
+No contact information available.
 
 ## connects-to
-[[wikilink-to-ability]]
-[[another-wikilink-to-ability]]
+[[builders]]
+[[community builders]]
+[[devkit holders]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

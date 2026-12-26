@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: Brianchilders
-entity_type: guides
+title: guides/brianchilders
+entity_type: Community Guide
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-Brianchilders is an experienced community guide known for their expertise in various technical fields and for assisting new users in navigating complex systems.
+Information about brianchilders' background and expertise is currently unavailable.
 
 ### what-they-help-with
-Brianchilders specializes in onboarding new community members, providing insights on best practices, and guiding users through the use of various tools and APIs.
+Details regarding the specialties or abilities of brianchilders are not specified.
 
 ### how-to-reach
-Discord Handle: Brianchilders
+Brianchilders can be reached via Discord, but their specific handle is not provided.
 
 ## connects-to
-[[guides/]]
+[[guides]]
 [[community-guides]]
-[[support]]
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

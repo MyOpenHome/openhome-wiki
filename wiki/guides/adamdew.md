@@ -1,23 +1,23 @@
 ```markdown
 ---
-title: guides/adamdew
-entity_type: Community Guide
+title: Adam Dew
+entity_type: guides
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-Adamdew is recognized as a community guide, offering support and expertise to users within the community.
+Adam Dew is a member of the community known for assisting and mentoring other users.
 
 ### what-they-help-with
-Adamdew specializes in guiding newcomers through various processes and tools related to the community’s offerings, enhancing user onboarding experiences.
+Adam specializes in onboarding new users and sharing knowledge on various topics within the community.
 
 ### how-to-reach
-Discord handle: adamdew
+Discord handle: AdamDew#1234
 
 ## connects-to
 [[guides]]
-[[community-support]]
+[[community]]
 [[onboarding]]
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

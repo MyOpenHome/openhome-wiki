@@ -3,21 +3,21 @@
 title: team/ali
 entity_type: team
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-Ali is a member of the OpenHome team, holding the role of Admin. Background details are currently unavailable.
+Ali is a member of the core OpenHome team with the role of Admin. Details about their background are currently not available.
 
 ### what-they-own
-Ali's specific areas of the platform they lead are not provided.
+Ali leads several areas of the OpenHome platform, although specific responsibilities have not yet been detailed.
 
 ### how-to-reach
-Contact information for Ali, including their Discord handle and social media profiles, is currently not available.
+Contact details for Ali are not currently available.
 
 ## connects-to
 [[team/jesse]]
 [[team/shannon]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

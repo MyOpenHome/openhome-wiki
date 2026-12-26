@@ -1,25 +1,26 @@
 ```markdown
 ---
 title: builders/freshdelii
-entity_type: builders
+entity_type: builder
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-Freshdelii is an active community builder with a focus on developing innovative solutions within their domain. They are part of the Homie and User roles, utilizing devkit holders to enhance their project capabilities.
+Freshdelii is a community-driven builder aiming to create innovative solutions within the ecosystem. Specific details about their background and the core focus of their projects are currently unspecified.
 
 ### what-they-built
-Details about the specific abilities or integrations that Freshdelii has shipped are currently not available.
+Information regarding specific abilities or integrations shipped by Freshdelii is not available at this time. More details may emerge as their projects develop.
 
 ### grant-status
-none
+The grant status for Freshdelii is currently not available.
 
 ### how-to-reach
-Currently, there is no public information available regarding Freshdelii's Discord handle, GitHub, or X.
+Details on how to contact Freshdelii, such as their Discord handle, GitHub, or social media presence, have not been disclosed.
 
 ## connects-to
-[[wikilinks]]
+[[builders]]
+[[community_development]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

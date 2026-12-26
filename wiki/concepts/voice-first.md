@@ -1,27 +1,27 @@
 ```markdown
 ---
-title: "Voice-First"
-entity_type: "concepts"
-status: "stub"
-last_updated: "2026-12-25"
+title: concepts/voice-first
+entity_type: concepts
+status: stub
+last_updated: 2026-12-26
 ---
 
-### definition
-Voice-first refers to a design and interaction paradigm that prioritizes voice as the primary means of communication and command input, rather than traditional input methods such as touch screens or keyboards.
+## definition
+Voice-first refers to a design approach that prioritizes voice interactions as the primary means of communication with technology, focusing on spoken language instead of traditional input methods like keyboards or touchscreens.
 
-### why-it-matters
-This concept is relevant to OpenHome as it aligns with the increasing trend towards hands-free, convenient interaction in digital environments. By integrating voice-first technologies, OpenHome can enhance user accessibility and engagement, making it more intuitive for users to interact with the platform.
+## why-it-matters
+This concept is significant to OpenHome as it enhances user engagement by providing a more natural, intuitive interaction method. Voice-first technology can increase accessibility, allowing users to perform tasks hands-free and cater to those with disabilities or limited technology skills.
 
-### how-it-manifests
-While specific applications and features of voice-first technologies within OpenHome's ecosystem are not detailed, this concept may manifest in voice-controlled functionalities, voice assistants, or conversational interfaces that allow users to execute commands and navigate the platform using spoken language.
+## how-it-manifests
+Though specific implementations of voice-first technology within OpenHome are not detailed, it is likely represented in features that allow users to control services or access information through voice commands, thus streamlining user experiences.
 
-### connects-to
+## connects-to
 [[concepts/abilities-as-apps]]  
 [[concepts/local-first]]  
 [[concepts/web3-native]]  
 [[concepts/dead-mans-switch]]  
 [[concepts/spatial-intelligence]]  
-[[concepts/grant-program]]  
+[[concepts/grant-program]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

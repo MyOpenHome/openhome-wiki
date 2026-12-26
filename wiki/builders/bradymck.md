@@ -1,25 +1,28 @@
 ```markdown
 ---
-title: builders/bradymck
-entity_type: builder
+title: bradymck
+entity_type: builders
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 ### who-they-are
-No detailed background information available about bradymck or what they are building.
+Brady McK (bradymck) is an active member of the community, participating in various development initiatives and collaborating with other builders. He is focused on creating innovative solutions and integrations within the ecosystem.
 
 ### what-they-built
-No specific information is available regarding abilities or integrations that bradymck has shipped.
+Currently, there is no detailed information available regarding specific abilities or integrations that Brady McK has shipped.
 
 ### grant-status
-No information on grant status is available.
+none
 
 ### how-to-reach
-No contact information is available for reaching bradymck via Discord, GitHub, or X.
+- Discord: Not specified
+- GitHub: Not specified
+- X: Not specified
 
 ## connects-to
-No related [[wikilinks]] are available.
+[[builders]]
+[[community]]
 
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```

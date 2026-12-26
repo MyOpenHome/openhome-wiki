@@ -3,24 +3,23 @@
 title: builders/michaelgold
 entity_type: builder
 status: stub
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
-## who-they-are
-Michael Gold is an active community builder within the DevKit ecosystem, focusing on developing and enhancing community-driven projects.
+### who-they-are
+Michael Gold is a community builder involved in developing innovative solutions within the ecosystem. The specifics of his background and what he is building are currently unlisted.
 
-## what-they-built
-Details on the specific abilities or integrations that Michael Gold has shipped are currently unavailable.
+### what-they-built
+Details regarding the abilities or integrations that Michael Gold has shipped are not provided.
 
-## grant-status
-Current grant status is unknown.
+### grant-status
+Status on grants is not available at this time.
 
-## how-to-reach
-Contact Michael Gold via Discord; specific handle not listed. Additional contact methods include GitHub and X, but details are not provided.
+### how-to-reach
+Specific contact information for Michael Gold, including Discord handle, GitHub, or X, is currently unavailable.
 
 ## connects-to
-[[builders]]
-[[community project]]
-[[DevKit]]
-<!-- synthesized: 2026-12-25T17:25:30Z -->
+No specific connections or related abilities have been documented as of now.
+
+<!-- synthesized: 2026-12-26T16:41:31Z -->
 ```
